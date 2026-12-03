@@ -5,111 +5,111 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:29:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:37:02 +0000</lastBuildDate>
     <item>
-      <title>NSA Advises Immediate Transition to Post-Quantum Cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <title>Prelude 9B open European model</title>
+      <link>https://openeurollm.eu/blog/prelude-announcement</link>
+      <guid isPermaLink="false">https://openeurollm.eu/blog/prelude-announcement</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
     </item>
     <item>
-      <title>AI 'Prepping' for the Medium Term</title>
-      <link>https://anil.recoil.org/notes/ai-prepping</link>
-      <guid isPermaLink="false">https://anil.recoil.org/notes/ai-prepping</guid>
+      <title>NixOS 26.11</title>
+      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
+      <guid isPermaLink="false">https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 16:04:33 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 19:24:34 +0000</pubDate>
     </item>
     <item>
-      <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
-      <link>https://deepmind.google/models/gemma/cellgemma/</link>
-      <guid isPermaLink="false">https://deepmind.google/models/gemma/cellgemma/</guid>
+      <title>How Far Behind Are Open-Weight Models?</title>
+      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 08:41:23 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
     </item>
     <item>
-      <title>GameMaker adopts Godot's AI policy, hoping to establish consistency</title>
-      <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
-      <guid isPermaLink="false">https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid isPermaLink="false">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 14:48:05 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
     </item>
     <item>
-      <title>Don't Trust People Who Talk Like This</title>
-      <link>https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this</link>
-      <guid isPermaLink="false">https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this</guid>
+      <title>Post-quantum key exchange in Tailscale v1.106</title>
+      <link>https://tailscale.com/blog/pqc-key-exchange</link>
+      <guid isPermaLink="false">https://tailscale.com/blog/pqc-key-exchange</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 12:37:23 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 18:29:02 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
-      <link>https://www.aboutamazon.com/amazon-ergo</link>
-      <guid isPermaLink="false">https://www.aboutamazon.com/amazon-ergo</guid>
+      <title>Laravel for COBOL</title>
+      <link>https://github.com/pihedy/laravel-cobol</link>
+      <guid isPermaLink="false">https://github.com/pihedy/laravel-cobol</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 16:37:44 +0000</pubDate>
     </item>
     <item>
-      <title>B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP</title>
-      <link>https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</guid>
+      <title>Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency</title>
+      <link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link>
+      <guid isPermaLink="false">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 16:35:22 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
     </item>
     <item>
-      <title>TinyGo 0.45.0</title>
-      <link>https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</link>
-      <guid isPermaLink="false">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</guid>
+      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model</title>
+      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
+      <guid isPermaLink="false">https://github.com/MiniMax-AI/MiniMax-M4</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 02 Dec 2026 03:49:59 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
     </item>
     <item>
-      <title>2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ</title>
-      <link>https://zenn.dev/bitkey_dev/articles/14e14a3f223874</link>
-      <guid isPermaLink="false">https://zenn.dev/bitkey_dev/articles/14e14a3f223874</guid>
+      <title>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</link>
+      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 02 Dec 2026 01:00:10 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 08:17:22 +0000</pubDate>
     </item>
     <item>
-      <title>マネジメントされる側の仕事は「文句」を言うこと</title>
-      <link>https://zenn.dev/dinii/articles/890aaffdf0dfeb</link>
-      <guid isPermaLink="false">https://zenn.dev/dinii/articles/890aaffdf0dfeb</guid>
+      <title>LLM RL 学習が崩壊する場合にまず調査すべきこと</title>
+      <link>https://zenn.dev/noetra_techblog/articles/3a812979343f05</link>
+      <guid isPermaLink="false">https://zenn.dev/noetra_techblog/articles/3a812979343f05</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 02 Dec 2026 01:00:09 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 08:00:33 +0000</pubDate>
     </item>
     <item>
-      <title>状態を上書きするか、操作を記録するかで変わるデータモデリング</title>
-      <link>https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</link>
-      <guid isPermaLink="false">https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling</guid>
+      <title>Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition</title>
+      <link>https://zenn.dev/rktm/articles/bc8bcc604d431c</link>
+      <guid isPermaLink="false">https://zenn.dev/rktm/articles/bc8bcc604d431c</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 02 Dec 2026 00:30:05 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 07:57:26 +0000</pubDate>
     </item>
     <item>
-      <title>android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する</title>
-      <link>https://zenn.dev/syarihu/articles/0fc1c752ced34b</link>
-      <guid isPermaLink="false">https://zenn.dev/syarihu/articles/0fc1c752ced34b</guid>
+      <title>npm・pnpm・Bun、2026年末の自分ならどれを選ぶか</title>
+      <link>https://zenn.dev/mavericks/articles/e56d1c99eaeedf</link>
+      <guid isPermaLink="false">https://zenn.dev/mavericks/articles/e56d1c99eaeedf</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:06 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 07:42:32 +0000</pubDate>
     </item>
     <item>
-      <title>NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す</title>
-      <link>https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code</link>
-      <guid isPermaLink="false">https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code</guid>
+      <title>身体 Reliability Engineering</title>
+      <link>https://zenn.dev/knowledgework/articles/body-reliability-engineering</link>
+      <guid isPermaLink="false">https://zenn.dev/knowledgework/articles/body-reliability-engineering</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 01 Dec 2026 23:00:07 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
-      <link>https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>お前らが AI と書いた記事がクソつまらん理由。</title>
+      <link>https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Mon, 30 Nov 2026 22:04:05 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 17:03:05 +0000</pubDate>
     </item>
     <item>
-      <title>Muse飲みやってみた【人間主権喪失】</title>
-      <link>https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>dotsと音声会話で開発 ~社内で独り言を言ってるヤバいやつになってみた~</title>
+      <link>https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 01 Dec 2026 22:06:55 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 22:09:49 +0000</pubDate>
     </item>
     <item>
       <title>AI使いすぎてアホになってないか心配だった私の振り返り</title>
@@ -119,32 +119,32 @@
       <pubDate>Tue, 01 Dec 2026 13:08:43 +0000</pubDate>
     </item>
     <item>
-      <title>AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました</title>
-      <link>https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
+      <link>https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 01 Dec 2026 22:08:04 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 22:04:05 +0000</pubDate>
     </item>
     <item>
-      <title>Obsidianを何に使ってんの？</title>
-      <link>https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>空気が重かったチームを、愚者のふりをして立て直した話</title>
+      <link>https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 01:09:02 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 02:44:32 +0000</pubDate>
     </item>
     <item>
-      <title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
-      <link>https://wirelesswire.jp/2026/12/95023/</link>
-      <guid isPermaLink="false">https://wirelesswire.jp/2026/12/95023/</guid>
+      <title>「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
+      <guid isPermaLink="false">https://www.itmedia.co.jp/news/article/2612/03/2000003702/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 02 Dec 2026 07:37:22 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 08:37:10 +0000</pubDate>
     </item>
     <item>
-      <title>人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える</title>
-      <link>https://forest.watch.impress.co.jp/docs/news/2161046.html</link>
-      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2161046.html</guid>
+      <title>放置サイトはMuseにまかせよう - ぼくはまちちゃん！</title>
+      <link>https://blog.hamachiya.jp/entry/muse</link>
+      <guid isPermaLink="false">https://blog.hamachiya.jp/entry/muse</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 02 Dec 2026 08:29:15 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 08:55:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
