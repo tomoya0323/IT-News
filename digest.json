@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-22T11:11:16.528160+09:00",
-  "week_start": "2026-11-16",
-  "week_end": "2026-11-22",
-  "article_count": 211,
-  "overview": "今週は、リーマン予想の形式的検証や基礎科学研究への応用など、AIと形式手法が未踏の学術フロンティアを切り拓く歴史的な成果が注目を集めました。同時に、OpenSSLにCVSS 9.8の重大な脆弱性が報告されるなど、基盤インフラのセキュリティリスクへの警戒も高まっています。また、AIエージェントの本格的な実務適用を見据えたプロトコル策定や開発・テスト手法の再設計に関する議論が大きく加速した1週間でした。",
+  "generated_at": "2026-12-06T12:07:45.291486+09:00",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "article_count": 201,
+  "overview": "今週は、AnthropicとOpenAIによる暗号技術に関する共同声明やAWSとの大型提携など、フロンティアAI企業とクラウド巨頭を巡る重要な発表が相次ぎました。また、AWSの独自推論モデル「Amazon Ergo」の公開やマルチクラウド対応のエージェント管理ツールなど、AIエージェントの実装とガバナンスに関する基盤整備が急速に進展しています。開発現場においては、AIの高速なコード生成に対する検証プロセスの構築やセキュリティ確保など、実運用における実践的な課題と設計論に注目が集まりました。",
   "trends": [
-    "AI・形式手法による数学・科学フロンティアの解明",
-    "基盤インフラにおける重大セキュリティ脆弱性",
-    "AIエージェントの実用化に向けた標準化と運用ハーネス設計",
-    "AI開発時代における自動テストと品質保証の再定義"
+    "AIエージェントの実践的アーキテクチャとガバナンス",
+    "クラウド大手とフロンティアAI企業の提携深化",
+    "AI生成コード急増に伴うセキュリティと品質検証",
+    "暗号技術や計算機科学へのAIモデルの影響力拡大"
   ],
   "highlights": [
     {
-      "title": "リーマン予想のLeanによる形式検証",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "comment": "数学史上最大の難問が形式的定理証明系によって完全に検証された、計算機科学と数学の歴史に残る金字塔です。"
+      "title": "暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "comment": "最先端AIモデルが既存暗号の数学的弱点を発見したことで、耐量子暗号への移行が業界規模で前倒しされる極めて影響力の大きい発表です。"
     },
     {
-      "title": "OpenSSLのEVP_EncodeBlock()にバッファオーバーフロー脆弱性（CVE-2026-121481、CVSS 9.8）",
-      "url": "https://github.com/openssl/openssl/pull/33652",
-      "comment": "世界中の基盤インフラを支える重要ライブラリに致命的な脆弱性が発覚し、極めて広範かつ迅速な対応が求められるため選定しました。"
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "comment": "クラウド最大手とOpenAIの協業深化により、顧客の本番稼働を支える次期AIモデルの迅速な提供と手厚い導入支援が期待されます。"
     },
     {
-      "title": "デバイスをまたいでセッションを継続する「Agent Host Protocol」の構築",
-      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "comment": "長時間自律稼働するAIエージェントが単一エディタを超えて協調・継続作業するための基盤オープン規格として重要です。"
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "comment": "AWSがソフトウェア開発やAIエージェント向けに特化した高性能な推論モデルをオープンウェイトとして無償公開した注目の動向です。"
     },
     {
-      "title": "Anthropicがナスダックへ新規上場",
-      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-      "comment": "生成AIフロンティア企業の株式市場参入は、今後のテクノロジー業界全体の投資判断と評価基準を大きく左右する象徴的な出来事です。"
+      "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
+      "comment": "AIエージェント時代のボトルネックがコード生成から検証プロセスへと変化する本質を捉え、実務での活用指針を提示しています。"
     },
     {
-      "title": "【TLA+】AIにテストケースを書かせるな。ルールを書け",
-      "url": "https://zenn.dev/karamage/articles/73027ee36796dc",
-      "comment": "AI生成コードの自作自演テストを防ぐため、仕様記述言語による不変条件定義という根本的アプローチを提起しており示唆に富んでいます。"
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "comment": "急増する自律型AIエージェントをマルチクラウド環境で一元監視・可視化し、組織のセキュリティとガバナンス課題に対処する重要な取り組みです。"
     }
   ]
 }

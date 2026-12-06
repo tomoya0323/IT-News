@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:34:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:07:45 +0000</lastBuildDate>
     <item>
-      <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
-      <link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</guid>
-      <description>[Score: 88] AWSは顧客データセンター向けAI基盤「AWS AI Factories」において、OpenAIおよびAnthropicのモデル提供を発表した。 / TrainiumやNVIDIA製GPUを備えた高性能AI基盤をオンプレミスに導入し、データを社外に出さずに最先端LLMを運用できる。 / 機密データ保護やデータ主権の要件が厳しいエンタープライズ企業における商用AIモデルの導入を後押しする。 (Source: Publickey)</description>
-      <pubDate>Thu, 03 Dec 2026 15:29:28 +0000</pubDate>
+      <title>暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <description>[Score: 95] AnthropicとOpenAIの研究者が未公開モデルのテスト中に既存のインターネット暗号の数学的弱点を発見しました。 / 米政府に迅速に報告され、現行の耐量子暗号標準には影響せず即時の脅威ではないことが確認されています。 / 両社は耐量子暗号への移行計画を大幅に前倒しし、業界全体へも早期の移行を促しています。 (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
     </item>
     <item>
-      <title>マルチエージェントで死角を減らす：GitHub Copilot コードレビューの内幕</title>
+      <title>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
+      <link>https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</guid>
+      <description>[Score: 90] AWSとOpenAIが提携し顧客のコード本番稼働を支援するFDEを共同展開することを発表しました。 / 次期AIモデル「GPT 6.2 Cyber」などがOpenAIの発表と同日にAWS Bedrockでも提供予定です。 / 対象顧客には最新AIモデルの活用支援として最大2500万ドルのAWSクレジットが提供されます。 (Source: Publickey)</description>
+      <pubDate>Wed, 02 Dec 2026 15:55:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
+      <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
+      <description>[Score: 88] AWSが独自開発した推論モデル「Amazon Ergo」をオープンウェイトとしてHugging Faceで無料公開しました。 / ソフトウェア開発やAIエージェント用途に最適化され、大手ベンダーの最先端モデルに匹敵する性能を示します。 / Trainium 3とBedrockに最適化されており、秒間400トークンの高速生成と低コストを両立しています。 (Source: Publickey)</description>
+      <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skill / MCP と計測でたわむれる</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/8a7c677525092b</link>
+      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/8a7c677525092b</guid>
+      <description>[Score: 86] AIエージェント開発におけるAgent SkillsやMCPの導入に伴うコンテキスト肥大化とトークン消費の課題を検証しています。 / Agent Development Kit（ADK）を用いて内部挙動を可視化し、ツール定義が毎ターン再送されるコストを分析しています。 / 「推測するな、計測せよ」の精神で、エージェントのパフォーマンスと精度をCIで継続計測・最適化する手法を解説しています。 (Source: Zenn)</description>
+      <pubDate>Sat, 05 Dec 2026 01:00:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>エージェントを増やし死角を減らす：GitHub Copilotコードレビューの内部構造</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
-      <description>[Score: 88] GitHub Copilotのコードレビューでは、複数の独立したAIエージェントを並列実行して検知精度を高めている。 / 単一の高性能モデルより、相補的な軽量モデルを複数組み合わせる方が低コストでバグ発見率が向上する。 / 誤検知を抑えつつ実用的な不具合を検出するためのアンサンブル手法と新プランの設計思想を解説する。 (Source: GitHub Blog)</description>
+      <description>[Score: 86] 単一の高性能モデルよりも、複数の補完的な小規模モデルを並行稼働させる方がバグ検出精度を向上させやすい知見を紹介。 / 複数レビュアーの出力を統合し、誤検知を抑えつつ検知漏れを防ぎ、コストとレイテンシのバランスを取る仕組みを解説。 / このマルチエージェント設計に基づいて刷新されたCopilotコードレビューの各階層（Lite、Balanced、Max）を説明。 (Source: GitHub Blog)</description>
       <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAIの行列乗算に関する論文、計算機科学のより難解な未解決問題を解いていた</title>
-      <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
-      <guid isPermaLink="false">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
-      <description>[Score: 85] OpenAIが発表した行列乗算の効率化に関する研究論文が、計算機科学における長年の難問を意図せず解決していたことが明らかになった。 / 深層学習モデルの高速化を目的としたアルゴリズムの最適化が、理論計算機科学の根本的課題の打開に寄与したとされる。 / 基礎的な計算複雑性理論と実用的なAI最適化研究の交差点として学術界から大きな注目を集めている。 (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 22:01:24 +0000</pubDate>
+      <title>エージェントの記憶における「苦い教訓」</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+      <description>[Score: 85] AIエージェントの記憶機構における過度なエンジニアリングの是非について考察した記事です。 / 不変のイベントログに対するSQLなどの汎用検索が、人間が手作業で設計した記憶システムと同等以上の性能を示します。 / 事前圧縮による情報損失を避け、クエリ時まで圧縮を遅延させる設計の有効性を論じています。 (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
     </item>
     <item>
-      <title>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能</title>
-      <link>https://www.publickey1.jp/blog/26/awspostgresql.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awspostgresql.html</guid>
-      <description>[Score: 85] AWSがAmazon Aurora PostgreSQL向けにデータベースのブランチ作成機能をプレビュー公開した。 / Gitのコードブランチのように、元データを参照したブランチデータベースを容易に作成できる。 / 本番データを用いた安全なマイグレーション検証や、自律型AIエージェントごとのテスト環境構築が大幅に効率化される。 (Source: Publickey)</description>
-      <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
+      <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
+      <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
+      <description>[Score: 85] マルチクラウド上で稼働するAIエージェントを自動検出・把握する「AWS Continuum for agents」が発表されました。 / 組織内で急速に増加するAIエージェントの権限や潜在的な脆弱性を可視化し管理課題に対処します。 / エージェントが使用するAIモデルやツール、アイデンティティ情報も一元的に把握可能です。 (Source: Publickey)</description>
+      <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
     </item>
     <item>
-      <title>AIがコードの多くを書く時代に、安全な開発をどのように実現するか？</title>
+      <title>Claude Code のサブスクリプションで e2e を動かす</title>
+      <link>https://zenn.dev/ubie_dev/articles/ec5badae9082af</link>
+      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/ec5badae9082af</guid>
+      <description>[Score: 82] AIエージェント対応の自動テストフレームワーク「e2e」を、外部API連携が難しいClaude Codeのサブスクリプションで実行する手法を解説しています。 / Zed発のオープン標準であるAgent Client Protocol（ACP）とそのアダプターを活用して連携を実現しています。 / 認証をClaude Code側に委託することで、個別のAPIキー管理を不要にしつつエージェントによるテスト自動化を可能にしています。 (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 15:53:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIがコードの多くを書く時代に、いかにして安全に構築するか？</title>
       <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
       <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <description>[Score: 85] AIエージェントによるコード生成が普及する中、脆弱性の混入やシークレット漏洩のリスクが高まっている。 / GitHubでは2026年だけで2億件以上の脆弱性を検出しており、自動生成コードのスケーラブルな検証が急務である。 / 静的解析とAIを統合した多層的なセキュリティチェックを開発ワークフローに組み込む方法を解説する。 (Source: GitHub Blog)</description>
+      <description>[Score: 82] AIエージェントによるコード生成が急増する中で、脆弱性混入や秘密情報漏洩のリスクが高まっている実態を指摘。 / GitHubでの脆弱性検出数が大幅に増加する中、静的解析とAI解析を組み合わせたセキュリティ検証の重要性を提示。 / PRマージ前だけでなく開発ワークフロー全体にセキュリティチェックを統合するプロセスを解説。 (Source: GitHub Blog)</description>
       <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
     </item>
     <item>
-      <title>普遍的アライメントの不可能性：何を犠牲にすべきか？</title>
-      <link>https://arxiv.org/abs/2612.04420</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04420</guid>
-      <description>[Score: 80] あらゆる価値観や要求を網羅する「普遍的アライメント」の理論的・実践的不可能性を議論。 / AIを特定の方針に調整する際に不可避となるトレードオフや犠牲にすべき要素を分析。 / 現実的なAIアライメント設計のための妥協点と倫理的判断の指針を提示。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claudeは依然として過去の脱獄（ジェイルブレイク）脆弱性の影響を受ける</title>
-      <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
-      <guid isPermaLink="false">https://spectrum.ieee.org/anthropic-ipo-security</guid>
-      <description>[Score: 78] セキュリティ研究者の調査により、Anthropicの大規模言語モデルClaudeが過去に知られている脱獄手法に対して依然として脆弱であることが報告された。 / 安全性を重視する同社だが、既知の脆弱性への対処が不十分であり、競合他社と同様の課題を抱えていると指摘されている。 / 実験では危険物や違法薬物の製造指示など、本来制限されるべき有害情報の出力が複数手法で確認された。 (Source: Hacker News)</description>
-      <pubDate>Fri, 04 Dec 2026 18:03:19 +0000</pubDate>
+      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
+      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
+      <guid isPermaLink="false">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
+      <description>[Score: 80] 現代のWebフロントエンド設計課題に対し、機能単位の分割と純粋関数による振る舞いの分離を組み合わせた「FVSA」が提案されています。 / Vertical Slice ArchitectureとFunctional Core, Imperative Shell（FCIS）を統合した設計モデルです。 / 機能追加時のディレクトリ横断を減らしつつ、コンポーネント内の副作用と複雑性を制御する実践的なアプローチを提示しています。 (Source: Zenn)</description>
+      <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
     </item>
     <item>
       <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
       <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 78] 座学に偏りがちなセキュリティ学習のために開発された教育用アプリ「EasyBuggy Boot」を紹介。 / 式言語インジェクションなど古典的攻撃から生成AI関連の脆弱性まで35種類の手法を網羅している。 / 攻撃と対策を実際に手を動かして学べるOSSアプリおよび解説本の特徴を詳しく解説している。 (Source: Qiita)</description>
+      <description>[Score: 80] 35種類の脆弱性を意図的に実装した教育用OSS「EasyBuggy Boot」と、その攻撃手法を体系的に解説した技術書籍について紹介している。 / 座学だけでは理解しにくい古典的攻撃から、最新のプロンプトインジェクションやCAPTCHA突破といった生成AI特有のリスクまで網羅している。 / 攻撃者の視点で実際に手を動かして脆弱性を体験し、適切な防御策を学ぶための実践的な学習リソースを提供している。 (Source: Qiita)</description>
       <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
     </item>
     <item>
-      <title>数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ</title>
-      <link>https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/</link>
-      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/</guid>
-      <description>[Score: 78] MITの研究グループが世界約60機関の数学系大学院生やポスドクを対象とした意識調査結果を公表した。 / 回答した若手研究者の約8割が、人工知能（AI）の急速な発展を受けて進路変更を決定または検討していると回答した。 / AIによる自動定理証明などの進化が、基礎科学分野の専門家のキャリア形成に大きな影響を与えている実態が明らかになった。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 23:26:59 +0000</pubDate>
+      <title>100ドルのドローンにClaudeと指示を与えてみた</title>
+      <link>https://oleksgorpynich.com/blog/claude-drone</link>
+      <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
+      <description>[Score: 78] 100ドルの安価な市販ドローンを大規模言語モデルのClaudeを用いて制御する実証実験の記録です。 / AIが自律制御することで、災害時の捜索救助や農業、危険作業の代替など大きな社会的有用性があると論じています。 / AIに対する過剰な恐怖論を排し、実践的なプロトタイプを通じて自律型ロボティクスの可能性を提示しています。 (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>非公開の脆弱性報告がGitHub上のオープンソースセキュリティを再構築する</title>
+      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
+      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
+      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
+      <description>[Score: 78] 急増する脆弱性情報への対応負荷を軽減するため、インフラ図やAWS CDKコードから影響度を判断するAIエージェントを構築した。 / プロダクト固有の知識を知見ファイルとして渡し、開発者が理解しやすいフォーマットで結論や対策を整理して出力させている。 / インフラコードと実リソースの確認を自動化することでトリアージの負担を劇的に減らし、迅速な意思決定を可能にした。 (Source: Zenn)</description>
+      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>非公開の脆弱性報告がGitHubのオープンソースセキュリティを変革する</title>
       <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
       <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
-      <description>[Score: 78] GitHubの非公開脆弱性報告機能（PVR）を通じた報告数が急増し、前年比8倍以上の8.5万件に達した。 / 公表前にメンテナーと研究者が安全に協議・修正できる場としてPVRの利用が急速に拡大している。 / 報告件数の急増に伴い、メンテナーのトリアージ負担を軽減する仕組みづくりが新たな運用課題となっている。 (Source: GitHub Blog)</description>
+      <description>[Score: 78] GitHubのPrivate Vulnerability Reporting（PVR）を通じた脆弱性報告が急増し、前年比で大幅な利用拡大を記録。 / 研究者とメンテナが非公開で協議・修正できる場を提供することで、OSS全体の安全性向上に貢献している現状を提示。 / 一方で報告数の激増に伴い、メンテナによるトリアージ作業の負荷軽減が今後の重要な課題となっていると指摘。 (Source: GitHub Blog)</description>
       <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ORGWorld：現実的な企業環境における協調的な同僚としてのAIエージェントのベンチマーク</title>
-      <link>https://arxiv.org/abs/2612.04464</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04464</guid>
-      <description>[Score: 78] 現実的な企業組織環境における「協調する同僚」としてのAIエージェントを評価するベンチマーク「ORGWorld」を提案。 / 複雑な実務シナリオや人間との協働タスクにおけるエージェントの適応能力を網羅的に測定。 / 自律型エージェントの職場導入に向けた具体的な評価指標と課題を明示。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <title>エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した</title>
+      <link>https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 76] VS CodeのAgentsウィンドウに追加された、AIの返答をHTMLプレビューやUIグラフとして視覚的に受け取る新機能を整理・解説している。 / テキストによる数値比較よりも視覚的に素早く把握できる機能群の仕様や、他画面のスクリーンショット添付手順をまとめている。 / リリースバージョンごとのデフォルト有効化設定の変遷など、AI駆動開発環境を快適に使いこなすための重要ポイントを提示している。 (Source: Qiita)</description>
+      <pubDate>Sat, 05 Dec 2026 12:25:43 +0000</pubDate>
     </item>
     <item>
-      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <guid isPermaLink="false">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
-      <description>[Score: 76] 既存のコーディングエージェント用ハーネスを単に導入するのではなく、自社ドメインや技術スタックに合わせて自作すべき理由と方法論を解説している。 / AIの急速な進化に伴い、エージェントを制御・連携させる「ハーネスエンジニアリング」がエンジニアのコアスキルになると指摘する。 / リポジトリ共通部分の切り出しや自社特有の開発ルールの反映など、実務で生産性を最大化するための設計方針を提示している。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 12:03:52 +0000</pubDate>
+      <title>OpenBridge：産業用UIのためのモダンな標準規格</title>
+      <link>https://www.openbridge.no</link>
+      <guid isPermaLink="false">https://www.openbridge.no</guid>
+      <description>[Score: 75] 海事や産業現場向けの安全で拡張性の高いインターフェースを構築するためのオープンソースデザインシステムです。 / デザイナーや開発者向けに最適化されたコンポーネントライブラリや専用アイコンセットを提供します。 / 一貫したUI設計によりヒューマンエラーを削減し、現場の安全性向上と開発コスト削減を実現します。 (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 21:31:51 +0000</pubDate>
     </item>
     <item>
-      <title>TagOut：過度な拒絶や不実な約束なしにエージェントツールを安全に制限する手法</title>
-      <link>https://arxiv.org/abs/2612.04470</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04470</guid>
-      <description>[Score: 76] AIエージェントのツール利用を安全に制限するための新手法「TagOut」を提案。 / 過剰な要求拒否や実行不能な約束を回避しつつ、不安全なツール呼び出しを的確にブロック。 / エージェントの利便性と信頼性を両立するツールガバナンスと安全制御を実現。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <title>あなたの注目には10万ドルの費用がかかっている</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
+      <description>[Score: 75] X（旧Twitter）でバイラルになっているテック製品のデモ投稿の多くが、多額の資金で組織された宣伝であることが暴露されました。 / マーケティング企業に十数万ドルを支払うことで、多数の技術系インフルエンサーによる一斉投稿と拡散が行われています。 / 自然発生的に見えるバズの裏にあるアルゴリズム攻略と冷徹な広告マネーの実態が示されています。 (Source: Hacker News)</description>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 +0000</pubDate>
     </item>
     <item>
-      <title>アプリケーション近代化において安全な次の一歩を選択する方法</title>
+      <title>そろそろ Active Directory は終わりにしようか</title>
+      <link>https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] オンプレミスActive Directoryの仕組みや仕様を現代の環境に合わせて網羅的に解説するドキュメント「How the Active Directory works 2026」がGitHubで公開された。 / 長年構想されていた包括的な技術資料の執筆が、近年のAIツールの進化と大量のレビュー検証によってついに実現した。 / 実機の動作画面や詳細な挙動が整理されており、現場のエンジニアがADの仕様を体系的に理解できる貴重な知見となっている。 (Source: Qiita)</description>
+      <pubDate>Fri, 04 Dec 2026 08:35:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>アプリケーションモダナイゼーションで次の安全な一歩を選ぶ方法</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 75] GitHub Copilotを活用してレガシーアプリの評価と安全な近代化のステップを選択する手法を紹介。 / 動作確認と証拠の収集を優先することで、リグレッションを防ぎつつ確実な移行を実現。 / この一連の手順をCopilotエージェントのスキルとして体系化し再利用可能にする方法を解説。 (Source: GitHub Blog)</description>
+      <description>[Score: 75] レガシー刷新では新しい技術選定の前に既存動作のエビデンス収集と回帰テスト環境の構築が重要となる。 / Node.jsや大規模Java ERPの実例を通じて、安全にモダナイズを進める反復可能な手法を紹介している。 / この手順をGitHub Copilotエージェントスキルとして実装し、開発者の設計判断を支援する方法を解説する。 (Source: GitHub Blog)</description>
       <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした</title>
-      <link>https://zenn.dev/pksha/articles/de30c8af29b068</link>
-      <guid isPermaLink="false">https://zenn.dev/pksha/articles/de30c8af29b068</guid>
-      <description>[Score: 74] 外部のVRT（ビジュアルリグレッションテスト）サービスからGitHub Actionsによる内製ツールへ移行し、月々のコストを約97%削減した事例を紹介している。 / 変更前後のStorybookビルド成果物を比較し、見た目に変化があったコンポーネントだけをPRコメントやレポートギャラリーで確認できる仕組みを構築した。 / 依存グラフを用いてテスト対象を絞り込むなど、大規模リポジトリでもCIの実行時間を肥大化させない高速化の工夫が施されている。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 06:16:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>SKILLTIDE：進化するスキルを備えたテンセント機械学習プラットフォームエージェントの管理</title>
-      <link>https://arxiv.org/abs/2612.04441</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.04441</guid>
-      <description>[Score: 73] テンセントの大規模機械学習プラットフォーム向けAIエージェント管理システム「SKILLTIDE」を提案。 / プラットフォーム操作に関するスキルを動的かつ継続的に学習・適応させるアーキテクチャを導入。 / 複雑な機械学習ワークフローの自律的運用と効率化における有効性を検証。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>HTML-in-Canvasで作るアクセシブルなUI</title>
-      <link>https://zenn.dev/gemcook/articles/css-accessibility-tips5</link>
-      <guid isPermaLink="false">https://zenn.dev/gemcook/articles/css-accessibility-tips5</guid>
-      <description>[Score: 72] Canvas上にHTML要素を直接描画できる新しいWeb標準API「HTML-in-Canvas」を活用したアクセシブルなUIの実装方法を解説している。 / 従来のCanvasで課題だったタブキーによるフォーカス移動やスクリーンリーダーによる読み上げを、HTMLの構造を保ったまま解決できる。 / drawable属性とdrawElementImage()を用いて、プラネタリウムのデモUIを構築しながら実践的な利用手順と検証結果を示している。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 02:58:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした</title>
-      <link>https://zenn.dev/fusic/articles/36d293c5202806</link>
-      <guid isPermaLink="false">https://zenn.dev/fusic/articles/36d293c5202806</guid>
-      <description>[Score: 72] GitHub Actionsのschedule機能は混雑時に大幅な遅延やスキップが発生する課題がある。 / 投稿Botの定期実行が7時間以上遅れたため、外部から確実に定時起動する構成へ見直した。 / Cloudflare WorkersのCron Triggersからworkflow_dispatchを起動することで遅延を解決した。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 00:06:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>そろそろ Active Directory は終わりにしようか - Qiita</title>
-      <link>https://qiita.com/murasamelabo/items/df5879377310054004a7</link>
-      <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7</guid>
-      <description>[Score: 70] Active Directoryの内部仕様や動作原理を網羅的に解説した技術ドキュメントがGitHub上で公開された。 / 最新OSに対応した解説や実機検証の画面を多数盛り込み、Claude Code等の生成AIを活用して執筆された。 / クラウド認証への移行期において、レガシー基盤の仕様を深く再理解するための貴重なリファレンスとなっている。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 04 Dec 2026 23:29:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>空気が重かったチームを、愚者のふりをして立て直した話</title>
-      <link>https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 68] 新任リーダーとしてトップダウンで進めた結果、発言がなく沈黙する重いチームを作ってしまった。 / 書籍を通じて「賢者風」から弱さも見せる「愚者風」リーダーシップへの転換を試みた。 / 権限移譲と心理的安全性の確保により、メンバーが自律して動く温かいチームへの再建を果たした。 (Source: Qiita)</description>
-      <pubDate>Thu, 03 Dec 2026 02:44:32 +0000</pubDate>
+      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
+      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 72] 急速に普及が進むパスキーが安全とされる理由を、基礎となる「認証（AuthN）」と「認可（AuthZ）」の違いから分かりやすく解説している。 / ホテルのチェックイン（本人確認）とルームキー（権限付与）の例えを用い、それぞれの役割とセキュリティ上の性質を整理している。 / 巧妙化する攻撃や情報漏洩に対抗するため、開発者が正しく理解しておくべきログイン基盤の基本思想を説いている。 (Source: Qiita)</description>
+      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

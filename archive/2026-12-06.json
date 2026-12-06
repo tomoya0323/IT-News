@@ -1,0 +1,639 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-06T12:07:45.275210+09:00",
+  "total_count": 37,
+  "success_count": 31,
+  "error_count": 6,
+  "gemini_model": "gemini-3.8-flash",
+  "articles": [
+    {
+      "title": "暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "published": "2026-12-05T17:22:31+00:00",
+      "hn_score": 939,
+      "hn_comments": 676,
+      "summary": "AnthropicとOpenAIの研究者が未公開モデルのテスト中に既存のインターネット暗号の数学的弱点を発見しました。\n米政府に迅速に報告され、現行の耐量子暗号標準には影響せず即時の脅威ではないことが確認されています。\n両社は耐量子暗号への移行計画を大幅に前倒しし、業界全体へも早期の移行を促しています。",
+      "tags": [
+        "暗号技術",
+        "AIセキュリティ",
+        "耐量子暗号"
+      ],
+      "category": "セキュリティ",
+      "score": 95,
+      "score_reason": "主要AI企業が既存暗号基盤の弱点を発見し、インターネット全体の暗号移行を加速させる契機となる極めて重大な発表であるため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "source": "Publickey",
+      "published": "2026-12-02T15:55:58+00:00",
+      "summary": "AWSとOpenAIが提携し顧客のコード本番稼働を支援するFDEを共同展開することを発表しました。\n次期AIモデル「GPT 6.2 Cyber」などがOpenAIの発表と同日にAWS Bedrockでも提供予定です。\n対象顧客には最新AIモデルの活用支援として最大2500万ドルのAWSクレジットが提供されます。",
+      "tags": [
+        "AWS",
+        "OpenAI",
+        "生成AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 90,
+      "score_reason": "クラウド基盤最大手のAWSと生成AI市場を牽引するOpenAIの大規模な協業強化であり業界への影響が非常に大きいため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "source": "Publickey",
+      "published": "2026-12-01T20:43:56+00:00",
+      "summary": "AWSが独自開発した推論モデル「Amazon Ergo」をオープンウェイトとしてHugging Faceで無料公開しました。\nソフトウェア開発やAIエージェント用途に最適化され、大手ベンダーの最先端モデルに匹敵する性能を示します。\nTrainium 3とBedrockに最適化されており、秒間400トークンの高速生成と低コストを両立しています。",
+      "tags": [
+        "AWS",
+        "オープンウェイト",
+        "推論モデル"
+      ],
+      "category": "AI・機械学習",
+      "score": 88,
+      "score_reason": "AWS自社開発の高性能オープンウェイトモデルの登場は、開発者やエージェント構築基盤の選択肢に大きな変革をもたらすため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Skill / MCP と計測でたわむれる",
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "source": "Zenn",
+      "published": "2026-12-05T01:00:16+00:00",
+      "summary": "AIエージェント開発におけるAgent SkillsやMCPの導入に伴うコンテキスト肥大化とトークン消費の課題を検証しています。\nAgent Development Kit（ADK）を用いて内部挙動を可視化し、ツール定義が毎ターン再送されるコストを分析しています。\n「推測するな、計測せよ」の精神で、エージェントのパフォーマンスと精度をCIで継続計測・最適化する手法を解説しています。",
+      "tags": [
+        "MCP",
+        "AIエージェント",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 86,
+      "score_reason": "急速に普及するMCPやエージェント開発において、ブラックボックスになりがちなトークン消費と計測運用の課題を深く掘り下げた極めて有用な記事です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エージェントを増やし死角を減らす：GitHub Copilotコードレビューの内部構造",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T17:30:00+00:00",
+      "summary": "単一の高性能モデルよりも、複数の補完的な小規模モデルを並行稼働させる方がバグ検出精度を向上させやすい知見を紹介。\n複数レビュアーの出力を統合し、誤検知を抑えつつ検知漏れを防ぎ、コストとレイテンシのバランスを取る仕組みを解説。\nこのマルチエージェント設計に基づいて刷新されたCopilotコードレビューの各階層（Lite、Balanced、Max）を説明。",
+      "tags": [
+        "GitHub Copilot",
+        "コードレビュー",
+        "マルチエージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 86,
+      "score_reason": "コードレビューに複数AIモデルをアンサンブル的に適用するアーキテクチャの有効性を具体的に解説しており技術的新規性が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エージェントの記憶における「苦い教訓」",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "published": "2026-12-06T00:06:28+00:00",
+      "hn_score": 134,
+      "hn_comments": 43,
+      "summary": "AIエージェントの記憶機構における過度なエンジニアリングの是非について考察した記事です。\n不変のイベントログに対するSQLなどの汎用検索が、人間が手作業で設計した記憶システムと同等以上の性能を示します。\n事前圧縮による情報損失を避け、クエリ時まで圧縮を遅延させる設計の有効性を論じています。",
+      "tags": [
+        "AIエージェント",
+        "LLM",
+        "システム設計"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AIエージェント開発における長期記憶の設計思想に本質的な再考を促す、示唆に富んだ技術的知見であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "source": "Publickey",
+      "published": "2026-12-02T15:53:35+00:00",
+      "summary": "マルチクラウド上で稼働するAIエージェントを自動検出・把握する「AWS Continuum for agents」が発表されました。\n組織内で急速に増加するAIエージェントの権限や潜在的な脆弱性を可視化し管理課題に対処します。\nエージェントが使用するAIモデルやツール、アイデンティティ情報も一元的に把握可能です。",
+      "tags": [
+        "AWS",
+        "AIエージェント",
+        "マルチクラウド"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "企業内で急速に進むAIエージェント運用のガバナンスとセキュリティ課題をマルチクラウド対応で解決する重要な新サービスであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "source": "Zenn",
+      "published": "2026-12-04T15:53:37+00:00",
+      "summary": "AIエージェント対応の自動テストフレームワーク「e2e」を、外部API連携が難しいClaude Codeのサブスクリプションで実行する手法を解説しています。\nZed発のオープン標準であるAgent Client Protocol（ACP）とそのアダプターを活用して連携を実現しています。\n認証をClaude Code側に委託することで、個別のAPIキー管理を不要にしつつエージェントによるテスト自動化を可能にしています。",
+      "tags": [
+        "E2Eテスト",
+        "Claude Code",
+        "Agent Client Protocol"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 82,
+      "score_reason": "話題のClaude Codeを標準プロトコルACP経由で最新のテスト自動化フレームワークに組み込む実践的かつ先進的な手法を示しています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "AIがコードの多くを書く時代に、いかにして安全に構築するか？",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "published": "2026-12-02T18:30:34+00:00",
+      "summary": "AIエージェントによるコード生成が急増する中で、脆弱性混入や秘密情報漏洩のリスクが高まっている実態を指摘。\nGitHubでの脆弱性検出数が大幅に増加する中、静的解析とAI解析を組み合わせたセキュリティ検証の重要性を提示。\nPRマージ前だけでなく開発ワークフロー全体にセキュリティチェックを統合するプロセスを解説。",
+      "tags": [
+        "GitHub",
+        "セキュリティ",
+        "AIコード生成"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "AIによる開発自動化が進む中で不可避となるセキュリティリスクとGitHubの統合的アプローチを示しており実務的価値が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+      "source": "Zenn",
+      "published": "2026-12-05T02:59:20+00:00",
+      "summary": "現代のWebフロントエンド設計課題に対し、機能単位の分割と純粋関数による振る舞いの分離を組み合わせた「FVSA」が提案されています。\nVertical Slice ArchitectureとFunctional Core, Imperative Shell（FCIS）を統合した設計モデルです。\n機能追加時のディレクトリ横断を減らしつつ、コンポーネント内の副作用と複雑性を制御する実践的なアプローチを提示しています。",
+      "tags": [
+        "フロントエンド",
+        "アーキテクチャ",
+        "React"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 80,
+      "score_reason": "規模拡大に伴い破綻しやすいフロントエンド設計に対し、既存の有力な設計思想を統合した実用性の高い知見を提供しています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-03T08:31:57+00:00",
+      "summary": "35種類の脆弱性を意図的に実装した教育用OSS「EasyBuggy Boot」と、その攻撃手法を体系的に解説した技術書籍について紹介している。\n座学だけでは理解しにくい古典的攻撃から、最新のプロンプトインジェクションやCAPTCHA突破といった生成AI特有のリスクまで網羅している。\n攻撃者の視点で実際に手を動かして脆弱性を体験し、適切な防御策を学ぶための実践的な学習リソースを提供している。",
+      "tags": [
+        "Webセキュリティ",
+        "脆弱性診断",
+        "Spring Boot"
+      ],
+      "category": "セキュリティ",
+      "score": 80,
+      "score_reason": "実践的な攻撃体験を通じて学べるOSSと書籍の紹介であり、最新のAI関連の脆弱性まで幅広くカバーした教育的価値の極めて高い取り組みであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "100ドルのドローンにClaudeと指示を与えてみた",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "published": "2026-12-05T23:13:03+00:00",
+      "hn_score": 45,
+      "hn_comments": 10,
+      "summary": "100ドルの安価な市販ドローンを大規模言語モデルのClaudeを用いて制御する実証実験の記録です。\nAIが自律制御することで、災害時の捜索救助や農業、危険作業の代替など大きな社会的有用性があると論じています。\nAIに対する過剰な恐怖論を排し、実践的なプロトタイプを通じて自律型ロボティクスの可能性を提示しています。",
+      "tags": [
+        "Claude",
+        "ドローン",
+        "自律制御"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "民生用ハードウェアとフロンティアAIモデルを組み合わせ、自律型ロボット制御の実践的な可能性を提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "source": "Zenn",
+      "published": "2026-12-04T14:58:57+00:00",
+      "summary": "急増する脆弱性情報への対応負荷を軽減するため、インフラ図やAWS CDKコードから影響度を判断するAIエージェントを構築した。\nプロダクト固有の知識を知見ファイルとして渡し、開発者が理解しやすいフォーマットで結論や対策を整理して出力させている。\nインフラコードと実リソースの確認を自動化することでトリアージの負担を劇的に減らし、迅速な意思決定を可能にした。",
+      "tags": [
+        "AI Agent",
+        "AWS CDK",
+        "脆弱性管理"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "セキュリティ運用における深刻な脆弱性トリアージの課題をAIエージェントとIaCの連携によって解決した実用性の高い事例であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "非公開の脆弱性報告がGitHubのオープンソースセキュリティを変革する",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T16:00:00+00:00",
+      "summary": "GitHubのPrivate Vulnerability Reporting（PVR）を通じた脆弱性報告が急増し、前年比で大幅な利用拡大を記録。\n研究者とメンテナが非公開で協議・修正できる場を提供することで、OSS全体の安全性向上に貢献している現状を提示。\n一方で報告数の激増に伴い、メンテナによるトリアージ作業の負荷軽減が今後の重要な課題となっていると指摘。",
+      "tags": [
+        "GitHub",
+        "脆弱性管理",
+        "オープンソース"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "オープンソースエコシステムにおける脆弱性報告・修正の実態データとトリアージ負荷という重要課題を提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した",
+      "url": "https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-05T12:25:43+00:00",
+      "summary": "VS CodeのAgentsウィンドウに追加された、AIの返答をHTMLプレビューやUIグラフとして視覚的に受け取る新機能を整理・解説している。\nテキストによる数値比較よりも視覚的に素早く把握できる機能群の仕様や、他画面のスクリーンショット添付手順をまとめている。\nリリースバージョンごとのデフォルト有効化設定の変遷など、AI駆動開発環境を快適に使いこなすための重要ポイントを提示している。",
+      "tags": [
+        "VS Code",
+        "GitHub Copilot",
+        "開発環境"
+      ],
+      "category": "AI・機械学習",
+      "score": 76,
+      "score_reason": "主要な統合開発環境におけるAIアシスタントの最新機能と仕様変更を的確に解説しており、開発者の作業効率向上に直結する実用的な情報であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "OpenBridge：産業用UIのためのモダンな標準規格",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "published": "2026-12-05T21:31:51+00:00",
+      "hn_score": 210,
+      "hn_comments": 37,
+      "summary": "海事や産業現場向けの安全で拡張性の高いインターフェースを構築するためのオープンソースデザインシステムです。\nデザイナーや開発者向けに最適化されたコンポーネントライブラリや専用アイコンセットを提供します。\n一貫したUI設計によりヒューマンエラーを削減し、現場の安全性向上と開発コスト削減を実現します。",
+      "tags": [
+        "デザインシステム",
+        "UI/UX",
+        "オープンソース"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 75,
+      "score_reason": "産業機器や海事システムにおける安全性と操作性を統一するオープンソース標準として実用的な価値が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "あなたの注目には10万ドルの費用がかかっている",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "published": "2026-12-05T10:41:53+00:00",
+      "hn_score": 1064,
+      "hn_comments": 447,
+      "summary": "X（旧Twitter）でバイラルになっているテック製品のデモ投稿の多くが、多額の資金で組織された宣伝であることが暴露されました。\nマーケティング企業に十数万ドルを支払うことで、多数の技術系インフルエンサーによる一斉投稿と拡散が行われています。\n自然発生的に見えるバズの裏にあるアルゴリズム攻略と冷徹な広告マネーの実態が示されています。",
+      "tags": [
+        "ソーシャルメディア",
+        "マーケティング",
+        "スタートアップ"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 75,
+      "score_reason": "テック業界における見せかけのバズマーケティングの実態を具体的に暴露しており、業界動向として高い注目度を持っています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "そろそろ Active Directory は終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-04T08:35:58+00:00",
+      "summary": "オンプレミスActive Directoryの仕組みや仕様を現代の環境に合わせて網羅的に解説するドキュメント「How the Active Directory works 2026」がGitHubで公開された。\n長年構想されていた包括的な技術資料の執筆が、近年のAIツールの進化と大量のレビュー検証によってついに実現した。\n実機の動作画面や詳細な挙動が整理されており、現場のエンジニアがADの仕様を体系的に理解できる貴重な知見となっている。",
+      "tags": [
+        "Active Directory",
+        "Windows Server",
+        "認証"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "レガシーかつ重要な基盤であるActive Directoryの内部動作を現代向けに体系化したドキュメントであり、インフラエンジニアにとって極めて有用な資料であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "アプリケーションモダナイゼーションで次の安全な一歩を選ぶ方法",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "source": "GitHub Blog",
+      "published": "2026-11-25T15:00:00+00:00",
+      "summary": "レガシー刷新では新しい技術選定の前に既存動作のエビデンス収集と回帰テスト環境の構築が重要となる。\nNode.jsや大規模Java ERPの実例を通じて、安全にモダナイズを進める反復可能な手法を紹介している。\nこの手順をGitHub Copilotエージェントスキルとして実装し、開発者の設計判断を支援する方法を解説する。",
+      "tags": [
+        "GitHub Copilot",
+        "モダナイゼーション",
+        "レガシーシステム"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "レガシー資産の段階的刷新という実務的課題に対し、GitHub Copilotエージェントを活用した具体的かつ再利用可能なアプローチを提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
+      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-02T22:09:28+00:00",
+      "summary": "急速に普及が進むパスキーが安全とされる理由を、基礎となる「認証（AuthN）」と「認可（AuthZ）」の違いから分かりやすく解説している。\nホテルのチェックイン（本人確認）とルームキー（権限付与）の例えを用い、それぞれの役割とセキュリティ上の性質を整理している。\n巧妙化する攻撃や情報漏洩に対抗するため、開発者が正しく理解しておくべきログイン基盤の基本思想を説いている。",
+      "tags": [
+        "パスキー",
+        "認証",
+        "WebAuthn"
+      ],
+      "category": "セキュリティ",
+      "score": 72,
+      "score_reason": "次世代の標準認証方式であるパスキーの安全性の理由を基礎概念から平易に整理しており、開発者のセキュリティ理解を底上げする内容であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "4MBメモリの標準Macintosh Plusで動作するLinux 7.3",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "published": "2026-12-06T00:37:45+00:00",
+      "hn_score": 61,
+      "hn_comments": 16,
+      "summary": "MMU非搭載の7.83MHz 68000 CPUと4MBのRAMを持つ無改造Macintosh PlusでメインラインLinuxを起動させたプロジェクトです。\nフロッピーディスクからブートし、シェルやネットワーク機能、独自の軽量デスクトップ環境を提供します。\n極限までリソースが制限されたレトロハードウェア上で最新のカーネルとGUIスタックを成立させています。",
+      "tags": [
+        "Linux",
+        "レトロPC",
+        "組み込みシステム"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 70,
+      "score_reason": "40年前の極めて制約の厳しい実機ハードウェア上で現代のLinuxを動作させたハッカー精神あふれる高度な実装であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Pythonで循環デッドロックを起こさずにマルチステップAIエージェントのツールパイプラインを実行する方法",
+      "url": "https://dev.to/faultlessai/day-2230-running-multi-step-ai-agent-tool-pipelines-without-cyclic-deadlocks-in-python-6p7",
+      "source": "Dev.to",
+      "published": "2026-12-06T03:02:56+00:00",
+      "summary": "AIプランナーがタスクを分解する際に生じる循環依存や逐次実行によるレイテンシの課題を解説。\n本番環境でデータ損失や実行停止を引き起こす障害パターンを防ぐための決定論的パターンを提示。\nPython 3.11+の標準ライブラリのみを用いて堅牢なツールパイプラインを実装・検証する手法を紹介。",
+      "tags": [
+        "Python",
+        "AIエージェント",
+        "並行処理"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "AIエージェントの自律実行時に発生しやすいデッドロックやレイテンシ問題をPython標準機能で解決する実用的な設計指針であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話",
+      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-03T02:44:32+00:00",
+      "summary": "新任リーダーとしてトップダウンで指示を出し続けた結果、沈黙と疲弊に陥った開発チームを立て直した実践録。\n完璧を目指す「賢者風」を脱却し、弱さを見せメンバーに判断を委ねる「愚者風リーダーシップ」へと転換した。\nメンバーの自律性を引き出し、心理的安全性が高く活発に相談し合えるチームへと変革させたアプローチが示されている。",
+      "tags": [
+        "マネジメント",
+        "チームビルディング",
+        "心理的安全性"
+      ],
+      "category": "その他",
+      "score": 68,
+      "score_reason": "エンジニア組織のマネジメントにおける典型的な失敗とそこからの脱却プロセスが具体的に示されており、チームリーダー層への知見共有として有用であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "HPA：CPU使用率はリクエスト値に対する割合である",
+      "url": "https://dev.to/adityagupta26/hpa-cpu-is-a-share-of-request-g3m",
+      "source": "Dev.to",
+      "published": "2026-12-06T03:02:55+00:00",
+      "summary": "KubernetesのHPAがCPU使用率に基づく場合、ノード全体ではなくCPUリクエスト値に対する割合で計算される仕組みを解説。\nコンテナにCPUリクエストが未設定の場合、HPAはそのメトリクスに基づくオートスケーリングを実行できない点に言及。\nメトリクス確認コマンドや許容誤差の考慮など、スケーリングが期待通り動かない際のトラブルシュートを提示。",
+      "tags": [
+        "Kubernetes",
+        "HPA",
+        "コンテナ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "Kubernetes運用で初学者が陥りやすいHPAとリソースリクエストの基礎的な落とし穴をわかりやすく整理しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "自分で作ったものをやめた話",
+      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+      "source": "Zenn",
+      "published": "2026-12-04T23:00:06+00:00",
+      "summary": "セルフホストしたDifyやAWS上の独自検証環境を運用した後に、SaaS移行やシステム廃止を決断した事例が紹介されています。\n内製システムは運用コストや本来の目的に照らし合わせ、不要になったら速やかに「やめる判断」を下すことが大切だと述べています。\nAIを活用して簡単にものづくりができる時代だからこそ、ライフサイクルを見据えた適切なシステム選択の重要性を説いています。",
+      "tags": [
+        "システム運用",
+        "SaaS",
+        "クラウドインフラ"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 67,
+      "score_reason": "技術的な新奇性はないものの、内製システムのコスト管理やサンクコストにとらわれない廃止判断という実践的な運用の知見が共有されています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "150ドルのスマホで自作言語をベンチマークしたら1コアが8コアに勝った理由",
+      "url": "https://dev.to/hynaweb/i-benchmarked-my-custom-language-on-a-150-phone-1-core-beat-8-cores-heres-why-5151",
+      "source": "Dev.to",
+      "published": "2026-12-06T03:03:09+00:00",
+      "summary": "自作言語H-codeを格安スマートフォンのTermux環境でベンチマークした検証プロセスを記録しています。\n8コア並列処理が1コア単独実行に劣る結果となりハードウェアの制約やコンパイラ設計の課題を考察しています。\nAndroidのlinker制限によるGPU利用の遮断や自作言語の型処理バグなど実践的な教訓を紹介しています。",
+      "tags": [
+        "コンパイラ",
+        "Android",
+        "ベンチマーク"
+      ],
+      "category": "プログラミング言語",
+      "score": 62,
+      "score_reason": "モバイル端末上での言語実装と並列ベンチマークという技術的挑戦から得られたハードウェアとコンパイラの知見が有益なため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "AI時代における「遊び」の技術",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "source": "GitHub Blog",
+      "published": "2026-11-25T16:00:00+00:00",
+      "summary": "AIツールによって開発効率が高まることで、開発者が純粋な実験や「遊び」に費やせる時間が増加している視点を提示。\nGitHub Universeのハッカブルなカンファレンスバッジの進化を通じ、試行錯誤やものづくりの楽しさがスキル向上につながる意義を強調。\nAgentがPRの40%に関わる時代だからこそ、好奇心や探求心に基づく開発体験が重要であると論じる。",
+      "tags": [
+        "エンジニア文化",
+        "ハードウェア",
+        "AI開発"
+      ],
+      "category": "その他",
+      "score": 62,
+      "score_reason": "AI時代におけるエンジニアの創作意欲や遊び心の重要性をカンファレンスバッジの事例とともに説いた示唆に富むエッセイであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "MRRにおけるシート数および数量変更の仕組み",
+      "url": "https://dev.to/piplustheta/seat-and-quantity-changes-in-mrr-4bi2",
+      "source": "Dev.to",
+      "published": "2026-12-06T03:03:51+00:00",
+      "summary": "シート単価モデルにおいて新規顧客や解約がなくても数量変更だけでMRRが変動する挙動を解説しています。\nStripeにおける契約期間途中のシート増減に伴う日割り計算とインボイス生成の仕組みを詳述しています。\n請求額（キャッシュ）とMRRの推移が乖離する要因と指標の正確な分類方法を示しています。",
+      "tags": [
+        "SaaS",
+        "Stripe",
+        "MRR"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 55,
+      "score_reason": "SaaS事業の請求設計やMRR指標の正確なトラッキングに関わる実践的かつ基礎的な知識を提供しているため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ",
+      "url": "https://alfalfalfa.com/articles/11138062.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T15:15:59+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+      "url": "https://www.47news.jp/15335759.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T15:04:19+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-05T22:47:47+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "【日記】Museをインストールしてから1週間が経った｜JAKE",
+      "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
+      "source": "はてなブックマーク",
+      "published": "2026-11-26T09:05:23+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "source": "Publickey",
+      "published": "2026-12-03T15:34:06+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+      "source": "Publickey",
+      "published": "2026-12-03T15:29:28+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: JSON parse failed: [\n  {\n    \"id\": 0,\n    \"title\": \"駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」\",\n    \"summary\": \"駐日デンマ",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "請求サイクルアンカーがMRRの計上タイミングに与える影響",
+      "url": "https://dev.to/piplustheta/billing-cycle-anchor-what-it-does-to-mrr-timing-2gkm",
+      "source": "Dev.to",
+      "published": "2026-12-06T03:03:10+00:00",
+      "summary": "Stripeの「請求サイクルアンカー」設定がキャッシュ流入時期とMRRの計上タイミングに及ぼす影響を解説しています。\nアンカー設定により初回請求や既存契約の更新日が変更され日割り請求書が自動生成されます。\nサービス提供期間で正規化されるMRRと実際の入金額のズレを正しく理解するための注意点を説明しています。",
+      "tags": [
+        "Stripe",
+        "サブスクリプション",
+        "MRR"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 50,
+      "score_reason": "決済設定と財務メトリクスの整合性に関する実務的なノウハウであり、特定領域の実践者向けの内容であるため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "オープン・ミュージック・セオリー（Open Music Theory）",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "published": "2026-12-06T02:03:12+00:00",
+      "hn_score": 23,
+      "hn_comments": 4,
+      "summary": "大学の音楽理論カリキュラム向けに作成された無料のオープン教育リソース「OMT2」が公開されました。\n伝統的な和声法や形式論にとどまらず、ジャズやポピュラー音楽、リズム、管弦楽法まで網羅しています。\n多様な作曲家を取り入れ、演習用のワークブックも備えた包括的なオンライン教材となっています。",
+      "tags": [
+        "オープン教育",
+        "音楽理論",
+        "OER"
+      ],
+      "category": "その他",
+      "score": 42,
+      "score_reason": "教育分野における優れたオープンソース教材ですが、IT技術自体の進歩や影響度は限定的です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "タオルに包まれたフクロウたち",
+      "url": "https://owlsintowels.org/",
+      "source": "Hacker News",
+      "published": "2026-12-04T14:55:21+00:00",
+      "hn_score": 159,
+      "hn_comments": 17,
+      "summary": "野生動物保護活動家が診察や治療、給餌の際にフクロウをタオルで包む様子を紹介するサイトです。\n暴れるのを防ぐために包まれた愛らしいフクロウたちの写真が多数掲載されています。\nフクロウの安全な包み方チュートリアルや保護活動に関する情報も共有されています。",
+      "tags": [
+        "動物保護",
+        "Webサイト",
+        "ギャラリー"
+      ],
+      "category": "その他",
+      "score": 10,
+      "score_reason": "IT技術に関する内容ではなく、野生動物保護の活動と写真を紹介するユーモラスなコミュニティサイトであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    }
+  ]
+}
