@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:07:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:23:11 +0000</lastBuildDate>
     <item>
-      <title>暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明</title>
-      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-      <description>[Score: 95] AnthropicとOpenAIの研究者が未公開モデルのテスト中に既存のインターネット暗号の数学的弱点を発見しました。 / 米政府に迅速に報告され、現行の耐量子暗号標準には影響せず即時の脅威ではないことが確認されています。 / 両社は耐量子暗号への移行計画を大幅に前倒しし、業界全体へも早期の移行を促しています。 (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+      <title>Anonymous Lean proof of resolution of singularities</title>
+      <link>https://www.math.ias.edu/~bhatt/resolutions/index.html</link>
+      <guid isPermaLink="false">https://www.math.ias.edu/~bhatt/resolutions/index.html</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Mon, 07 Dec 2026 01:58:58 +0000</pubDate>
     </item>
     <item>
-      <title>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
-      <link>https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</guid>
-      <description>[Score: 90] AWSとOpenAIが提携し顧客のコード本番稼働を支援するFDEを共同展開することを発表しました。 / 次期AIモデル「GPT 6.2 Cyber」などがOpenAIの発表と同日にAWS Bedrockでも提供予定です。 / 対象顧客には最新AIモデルの活用支援として最大2500万ドルのAWSクレジットが提供されます。 (Source: Publickey)</description>
-      <pubDate>Wed, 02 Dec 2026 15:55:58 +0000</pubDate>
+      <title>Making open-source models reliable research assistants for mathematicians</title>
+      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
+      <guid isPermaLink="false">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
     </item>
     <item>
-      <title>［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
-      <link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
-      <description>[Score: 88] AWSが独自開発した推論モデル「Amazon Ergo」をオープンウェイトとしてHugging Faceで無料公開しました。 / ソフトウェア開発やAIエージェント用途に最適化され、大手ベンダーの最先端モデルに匹敵する性能を示します。 / Trainium 3とBedrockに最適化されており、秒間400トークンの高速生成と低コストを両立しています。 (Source: Publickey)</description>
-      <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
+      <title>Open source firmware for MediaTek MT7601U USB WiFi cards</title>
+      <link>https://github.com/matu6968/open-mt7601u-fw</link>
+      <guid isPermaLink="false">https://github.com/matu6968/open-mt7601u-fw</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 21:33:36 +0000</pubDate>
     </item>
     <item>
-      <title>Skill / MCP と計測でたわむれる</title>
-      <link>https://zenn.dev/google_cloud_jp/articles/8a7c677525092b</link>
-      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/8a7c677525092b</guid>
-      <description>[Score: 86] AIエージェント開発におけるAgent SkillsやMCPの導入に伴うコンテキスト肥大化とトークン消費の課題を検証しています。 / Agent Development Kit（ADK）を用いて内部挙動を可視化し、ツール定義が毎ターン再送されるコストを分析しています。 / 「推測するな、計測せよ」の精神で、エージェントのパフォーマンスと精度をCIで継続計測・最適化する手法を解説しています。 (Source: Zenn)</description>
-      <pubDate>Sat, 05 Dec 2026 01:00:16 +0000</pubDate>
+      <title>Cracking the cryptogram in a Zürich law firm's window</title>
+      <link>https://www.dogatekin.com/blog/zurich-cryptogram/</link>
+      <guid isPermaLink="false">https://www.dogatekin.com/blog/zurich-cryptogram/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 16:20:37 +0000</pubDate>
     </item>
     <item>
-      <title>エージェントを増やし死角を減らす：GitHub Copilotコードレビューの内部構造</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
-      <description>[Score: 86] 単一の高性能モデルよりも、複数の補完的な小規模モデルを並行稼働させる方がバグ検出精度を向上させやすい知見を紹介。 / 複数レビュアーの出力を統合し、誤検知を抑えつつ検知漏れを防ぎ、コストとレイテンシのバランスを取る仕組みを解説。 / このマルチエージェント設計に基づいて刷新されたCopilotコードレビューの各階層（Lite、Balanced、Max）を説明。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
+      <title>NSA weighing restrictions on AI-powered cryptography work</title>
+      <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
+      <guid isPermaLink="false">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 20:29:13 +0000</pubDate>
     </item>
     <item>
-      <title>エージェントの記憶における「苦い教訓」</title>
-      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
-      <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
-      <description>[Score: 85] AIエージェントの記憶機構における過度なエンジニアリングの是非について考察した記事です。 / 不変のイベントログに対するSQLなどの汎用検索が、人間が手作業で設計した記憶システムと同等以上の性能を示します。 / 事前圧縮による情報損失を避け、クエリ時まで圧縮を遅延させる設計の有効性を論じています。 (Source: Hacker News)</description>
-      <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+      <title>I randomly started caring about coconut water</title>
+      <link>https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html</link>
+      <guid isPermaLink="false">https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Tue, 01 Dec 2026 16:14:11 +0000</pubDate>
     </item>
     <item>
-      <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
-      <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</guid>
-      <description>[Score: 85] マルチクラウド上で稼働するAIエージェントを自動検出・把握する「AWS Continuum for agents」が発表されました。 / 組織内で急速に増加するAIエージェントの権限や潜在的な脆弱性を可視化し管理課題に対処します。 / エージェントが使用するAIモデルやツール、アイデンティティ情報も一元的に把握可能です。 (Source: Publickey)</description>
-      <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
+      <title>LLM UI smells and how to avoid them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code のサブスクリプションで e2e を動かす</title>
-      <link>https://zenn.dev/ubie_dev/articles/ec5badae9082af</link>
-      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/ec5badae9082af</guid>
-      <description>[Score: 82] AIエージェント対応の自動テストフレームワーク「e2e」を、外部API連携が難しいClaude Codeのサブスクリプションで実行する手法を解説しています。 / Zed発のオープン標準であるAgent Client Protocol（ACP）とそのアダプターを活用して連携を実現しています。 / 認証をClaude Code側に委託することで、個別のAPIキー管理を不要にしつつエージェントによるテスト自動化を可能にしています。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 15:53:37 +0000</pubDate>
+      <title>Show HN: German Enigma Machine Walkthrough</title>
+      <link>https://raemond.com/enigma/</link>
+      <guid isPermaLink="false">https://raemond.com/enigma/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Sun, 06 Dec 2026 21:36:50 +0000</pubDate>
     </item>
     <item>
-      <title>AIがコードの多くを書く時代に、いかにして安全に構築するか？</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <description>[Score: 82] AIエージェントによるコード生成が急増する中で、脆弱性混入や秘密情報漏洩のリスクが高まっている実態を指摘。 / GitHubでの脆弱性検出数が大幅に増加する中、静的解析とAI解析を組み合わせたセキュリティ検証の重要性を提示。 / PRマージ前だけでなく開発ワークフロー全体にセキュリティチェックを統合するプロセスを解説。 (Source: GitHub Blog)</description>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
+      <title>GoのドメインモデルをRustに変換してLeanで形式検証してみました</title>
+      <link>https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</link>
+      <guid isPermaLink="false">https://zenn.dev/polysoft/articles/7ae6a5f8386fcc</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 23:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
-      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
-      <guid isPermaLink="false">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
-      <description>[Score: 80] 現代のWebフロントエンド設計課題に対し、機能単位の分割と純粋関数による振る舞いの分離を組み合わせた「FVSA」が提案されています。 / Vertical Slice ArchitectureとFunctional Core, Imperative Shell（FCIS）を統合した設計モデルです。 / 機能追加時のディレクトリ横断を減らしつつ、コンポーネント内の副作用と複雑性を制御する実践的なアプローチを提示しています。 (Source: Zenn)</description>
-      <pubDate>Sat, 05 Dec 2026 02:59:20 +0000</pubDate>
+      <title>「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える</title>
+      <link>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</link>
+      <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 15:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-      <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 80] 35種類の脆弱性を意図的に実装した教育用OSS「EasyBuggy Boot」と、その攻撃手法を体系的に解説した技術書籍について紹介している。 / 座学だけでは理解しにくい古典的攻撃から、最新のプロンプトインジェクションやCAPTCHA突破といった生成AI特有のリスクまで網羅している。 / 攻撃者の視点で実際に手を動かして脆弱性を体験し、適切な防御策を学ぶための実践的な学習リソースを提供している。 (Source: Qiita)</description>
-      <pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
+      <title>AWS Context をマネジメントコンソールでひと通り触ってみた</title>
+      <link>https://zenn.dev/aws_japan/articles/f150a96c913d8a</link>
+      <guid isPermaLink="false">https://zenn.dev/aws_japan/articles/f150a96c913d8a</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 09:02:48 +0000</pubDate>
     </item>
     <item>
-      <title>100ドルのドローンにClaudeと指示を与えてみた</title>
-      <link>https://oleksgorpynich.com/blog/claude-drone</link>
-      <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
-      <description>[Score: 78] 100ドルの安価な市販ドローンを大規模言語モデルのClaudeを用いて制御する実証実験の記録です。 / AIが自律制御することで、災害時の捜索救助や農業、危険作業の代替など大きな社会的有用性があると論じています。 / AIに対する過剰な恐怖論を排し、実践的なプロトタイプを通じて自律型ロボティクスの可能性を提示しています。 (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 23:13:03 +0000</pubDate>
+      <title>発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり</title>
+      <link>https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3</link>
+      <guid isPermaLink="false">https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 03:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
-      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
-      <guid isPermaLink="false">https://zenn.dev/wwwave/articles/9ceb0469e24c1e</guid>
-      <description>[Score: 78] 急増する脆弱性情報への対応負荷を軽減するため、インフラ図やAWS CDKコードから影響度を判断するAIエージェントを構築した。 / プロダクト固有の知識を知見ファイルとして渡し、開発者が理解しやすいフォーマットで結論や対策を整理して出力させている。 / インフラコードと実リソースの確認を自動化することでトリアージの負担を劇的に減らし、迅速な意思決定を可能にした。 (Source: Zenn)</description>
-      <pubDate>Fri, 04 Dec 2026 14:58:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>非公開の脆弱性報告がGitHubのオープンソースセキュリティを変革する</title>
-      <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
-      <description>[Score: 78] GitHubのPrivate Vulnerability Reporting（PVR）を通じた脆弱性報告が急増し、前年比で大幅な利用拡大を記録。 / 研究者とメンテナが非公開で協議・修正できる場を提供することで、OSS全体の安全性向上に貢献している現状を提示。 / 一方で報告数の激増に伴い、メンテナによるトリアージ作業の負荷軽減が今後の重要な課題となっていると指摘。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した</title>
-      <link>https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/2719c0039c4e947cf05d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 76] VS CodeのAgentsウィンドウに追加された、AIの返答をHTMLプレビューやUIグラフとして視覚的に受け取る新機能を整理・解説している。 / テキストによる数値比較よりも視覚的に素早く把握できる機能群の仕様や、他画面のスクリーンショット添付手順をまとめている。 / リリースバージョンごとのデフォルト有効化設定の変遷など、AI駆動開発環境を快適に使いこなすための重要ポイントを提示している。 (Source: Qiita)</description>
-      <pubDate>Sat, 05 Dec 2026 12:25:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenBridge：産業用UIのためのモダンな標準規格</title>
-      <link>https://www.openbridge.no</link>
-      <guid isPermaLink="false">https://www.openbridge.no</guid>
-      <description>[Score: 75] 海事や産業現場向けの安全で拡張性の高いインターフェースを構築するためのオープンソースデザインシステムです。 / デザイナーや開発者向けに最適化されたコンポーネントライブラリや専用アイコンセットを提供します。 / 一貫したUI設計によりヒューマンエラーを削減し、現場の安全性向上と開発コスト削減を実現します。 (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 21:31:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>あなたの注目には10万ドルの費用がかかっている</title>
-      <link>https://tornikeo.com/your-attention-costs-100k/</link>
-      <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
-      <description>[Score: 75] X（旧Twitter）でバイラルになっているテック製品のデモ投稿の多くが、多額の資金で組織された宣伝であることが暴露されました。 / マーケティング企業に十数万ドルを支払うことで、多数の技術系インフルエンサーによる一斉投稿と拡散が行われています。 / 自然発生的に見えるバズの裏にあるアルゴリズム攻略と冷徹な広告マネーの実態が示されています。 (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 10:41:53 +0000</pubDate>
+      <title>履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」</title>
+      <link>https://zenn.dev/azookey/articles/1f566c7167b6e4</link>
+      <guid isPermaLink="false">https://zenn.dev/azookey/articles/1f566c7167b6e4</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Sun, 06 Dec 2026 02:01:28 +0000</pubDate>
     </item>
     <item>
       <title>そろそろ Active Directory は終わりにしようか</title>
       <link>https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] オンプレミスActive Directoryの仕組みや仕様を現代の環境に合わせて網羅的に解説するドキュメント「How the Active Directory works 2026」がGitHubで公開された。 / 長年構想されていた包括的な技術資料の執筆が、近年のAIツールの進化と大量のレビュー検証によってついに実現した。 / 実機の動作画面や詳細な挙動が整理されており、現場のエンジニアがADの仕様を体系的に理解できる貴重な知見となっている。 (Source: Qiita)</description>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
       <pubDate>Fri, 04 Dec 2026 08:35:58 +0000</pubDate>
     </item>
     <item>
-      <title>アプリケーションモダナイゼーションで次の安全な一歩を選ぶ方法</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
-      <description>[Score: 75] レガシー刷新では新しい技術選定の前に既存動作のエビデンス収集と回帰テスト環境の構築が重要となる。 / Node.jsや大規模Java ERPの実例を通じて、安全にモダナイズを進める反復可能な手法を紹介している。 / この手順をGitHub Copilotエージェントスキルとして実装し、開発者の設計判断を支援する方法を解説する。 (Source: GitHub Blog)</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
+      <title>委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた</title>
+      <link>https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 08:10:07 +0000</pubDate>
     </item>
     <item>
-      <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
-      <link>https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 72] 急速に普及が進むパスキーが安全とされる理由を、基礎となる「認証（AuthN）」と「認可（AuthZ）」の違いから分かりやすく解説している。 / ホテルのチェックイン（本人確認）とルームキー（権限付与）の例えを用い、それぞれの役割とセキュリティ上の性質を整理している。 / 巧妙化する攻撃や情報漏洩に対抗するため、開発者が正しく理解しておくべきログイン基盤の基本思想を説いている。 (Source: Qiita)</description>
-      <pubDate>Wed, 02 Dec 2026 22:09:28 +0000</pubDate>
+      <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
+      <link>https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 07:42:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか</title>
+      <link>https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 06 Dec 2026 11:08:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kotlinで円周率を計算してみよう</title>
+      <link>https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sat, 05 Dec 2026 15:00:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵</title>
+      <link>https://note.com/seasonedegg/n/n9e159a56c1df</link>
+      <guid isPermaLink="false">https://note.com/seasonedegg/n/n9e159a56c1df</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Sun, 06 Dec 2026 04:34:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita</title>
+      <link>https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299</link>
+      <guid isPermaLink="false">https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 17 Nov 2026 04:38:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
