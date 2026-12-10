@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:44:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:22:10 +0000</lastBuildDate>
     <item>
-      <title>Copilot Fusion：コーディングエージェント首位を獲得、コストは3分の1に</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <description>[Score: 93] タスクの各ステップで最適なモデル、推論コスト、ワークフローを動的に振り分ける「Copilot Fusion」が発表された。 / 定型処理と重要判断を切り分けるアーキテクチャにより、Claude Opus等と比較して大幅なコスト削減を達成した。 / ベンチマークでトップの解決率を記録し、すべてのCopilotプランで一般提供（GA）が開始されている。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
+      <title>Run iOS 27 as an App on Android</title>
+      <link>https://github.com/tiann/iDroid</link>
+      <guid isPermaLink="false">https://github.com/tiann/iDroid</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 04:39:10 +0000</pubDate>
     </item>
     <item>
-      <title>Chrome、設定署名をP-256から耐量子ハイブリッド（MLDSA + P-256）へ迅速に切り替え</title>
-      <link>https://twitter.com/paulmillr/status/2129049156719427881</link>
-      <guid isPermaLink="false">https://twitter.com/paulmillr/status/2129049156719427881</guid>
-      <description>[Score: 88] GoogleがChromeの設定署名アルゴリズムを従来のP-256から耐量子ハイブリッド暗号へ急遽移行しました。 / 旧暗号キーを無効化する更新が全チャンネルおよび長期サポート版に迅速に展開されました。 / 量子コンピュータやAIを活用した暗号解読の脅威に対応するための重要かつ先駆的なセキュリティ対策とみられます。 (Source: Hacker News)</description>
-      <pubDate>Sat, 05 Dec 2026 07:26:42 +0000</pubDate>
+      <title>I'm funding my open source CMS with $300K</title>
+      <link>https://hatamoto.dev/post/funding-hatamoto-300k-no-vc</link>
+      <guid isPermaLink="false">https://hatamoto.dev/post/funding-hatamoto-300k-no-vc</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 09:45:07 +0000</pubDate>
     </item>
     <item>
-      <title>AIの現状 2026年版（OpenRouterレポート）</title>
-      <link>https://openrouter.ai/state-of-ai/2026</link>
-      <guid isPermaLink="false">https://openrouter.ai/state-of-ai/2026</guid>
-      <description>[Score: 88] OpenRouterが年間3.1千兆トークンの利用データからAI利用動向のレポートを公開した。 / 2026年秋にはAPIトークン消費の79%を人間ではなく自律型AIエージェントが占めるまでに急拡大した。 / エージェントのツール呼び出しや自己反省ループにより、トークン消費量が前年比で爆発的に増加している。 (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
+      <title>The internet needs new locks. Don't let NSA pick them</title>
+      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vevo Is Ending Operations, but the Music Videos Will Remain</title>
+      <link>https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/</link>
+      <guid isPermaLink="false">https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 09 Dec 2026 01:34:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Surviving the RAMpocalypse: swap, zram and zswap on Linux</title>
+      <link>https://blog.bosscher.ch/posts/linux_memory_hierarchy/</link>
+      <guid isPermaLink="false">https://blog.bosscher.ch/posts/linux_memory_hierarchy/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 13:18:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
+      <link>https://github.com/facebookresearch/universal-brain</link>
+      <guid isPermaLink="false">https://github.com/facebookresearch/universal-brain</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 02:39:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</title>
+      <link>https://www.fortiguard.com/psirt/FG-IR-26-290</link>
+      <guid isPermaLink="false">https://www.fortiguard.com/psirt/FG-IR-26-290</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Thu, 10 Dec 2026 01:10:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Toaster – Turns whatever’s playing into live Strudel code</title>
+      <link>https://toaster.locust.lol</link>
+      <guid isPermaLink="false">https://toaster.locust.lol</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Tue, 08 Dec 2026 03:48:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成AIを使ってちゃんとテックブログを書く</title>
+      <link>https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</link>
+      <guid isPermaLink="false">https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 03:00:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>電話番号って、調べると面倒くさい</title>
+      <link>https://zenn.dev/dress_code/articles/phone-number-validation</link>
+      <guid isPermaLink="false">https://zenn.dev/dress_code/articles/phone-number-validation</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた</title>
+      <link>https://zenn.dev/digitalio/articles/9786ab7bf02e9d</link>
+      <guid isPermaLink="false">https://zenn.dev/digitalio/articles/9786ab7bf02e9d</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>完全にAIに実装を任せるようになるまで</title>
+      <link>https://zenn.dev/morikauche/articles/200afa8ab676ee</link>
+      <guid isPermaLink="false">https://zenn.dev/morikauche/articles/200afa8ab676ee</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Thu, 10 Dec 2026 01:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>仕様書なしのVue 2→3移行で、AIにリグレッションテストまで作ってもらった話</title>
+      <link>https://zenn.dev/litalico/articles/5e5ee73ec2815d</link>
+      <guid isPermaLink="false">https://zenn.dev/litalico/articles/5e5ee73ec2815d</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Wed, 09 Dec 2026 15:00:06 +0000</pubDate>
     </item>
     <item>
       <title>徳丸本第3版発刊のお知らせ</title>
       <link>https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 88] Webアプリケーションセキュリティの定番教本「徳丸本」が8年半ぶりに改訂され、第3版の発刊が発表された。 / 単なるセキュリティのベストプラクティス提示から、金銭的被害を防ぐための「サービス固有の脅威分析」へ方針を進化させている。 / 企画段階から要件を固めるシフトレフトや脆弱性への迅速な対応など、現代の開発現場に即した内容が網羅されている。 (Source: Qiita)</description>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
       <pubDate>Tue, 08 Dec 2026 07:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
-      <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
-      <description>[Score: 88] SalesforceとOpenAIが提携を強化し、新プロダクト「ChatGPTforce」を発表しました。 / ChatGPT内にヘッドレスSalesforceを組み込み、画面を開かずにAIエージェント経由で顧客把握や見積もり作成を可能にします。 / 開発者向けツールの提供やSlack Voiceの強化など、両社の大規模なエコシステム統合が進められます。 (Source: Publickey)</description>
-      <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
+      <title>開発環境から実行したバッチで本番DBを全消しした話</title>
+      <link>https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 07 Dec 2026 22:05:07 +0000</pubDate>
     </item>
     <item>
-      <title>Vega：フィジカルAIのための現実世界基盤モデル</title>
-      <link>https://www.nianticspatial.com/blog/vega</link>
-      <guid isPermaLink="false">https://www.nianticspatial.com/blog/vega</guid>
-      <description>[Score: 85] Niantic Spatialが現実世界を計算可能にするフィジカルAI向け基盤モデル「Vega」を発表した。 / 従来のSOTAと比較して空間再構築を最大15倍、都市規模の3D表現構築を500倍高速化する。 / ドローン測量やロボットナビゲーション、現場検査など実空間での高精度な自己位置推定を支援する。 (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 19:19:10 +0000</pubDate>
+      <title>『言語化のきっかけ』を言語化する</title>
+      <link>https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Wed, 09 Dec 2026 10:04:33 +0000</pubDate>
     </item>
     <item>
-      <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
-      <link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</guid>
-      <description>[Score: 85] VercelがWebアプリケーションフレームワークの最新版「Next.js 16.5」をリリースしました。 / Turbopackの高速化やメモリ削減に加え、実験的機能としてGo言語によるバックエンドルート実装に対応しました。 / AI時代の計算需要増大を見据え、JS/TSの生産性に加えコンパイル言語の高効率性を組み合わせることが可能になります。 (Source: Publickey)</description>
-      <pubDate>Sun, 06 Dec 2026 15:58:21 +0000</pubDate>
+      <title>技術力という枷にハマった学生エンジニアへ</title>
+      <link>https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 07 Dec 2026 12:18:23 +0000</pubDate>
     </item>
     <item>
-      <title>エージェントを増やして死角を減らす：GitHub Copilotコードレビューの内部構造</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
-      <description>[Score: 85] GitHub Copilotのコードレビュー機能は、複数の独立したAIモデルを並列稼働させてバグ検出精度を高めています。 / 単一の高性能モデルに依存するよりも、軽量モデルを組み合わせることでコストを抑えつつ検知漏れや誤検知を削減しています。 / この知見を基にLiteおよびBalancedティアを再構築し、重要度の高いPR向けにMaxティアが新設されました。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
+      <title>ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順</title>
+      <link>https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Wed, 09 Dec 2026 09:16:06 +0000</pubDate>
     </item>
     <item>
-      <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続</title>
-      <link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</guid>
-      <description>[Score: 84] Kubernetes上でVMをコンテナ同様に管理できる「KubeVirt」がCNCFの卒業プロジェクトに認定されました。 / コンテナと既存VM環境を単一のKubernetes基盤に統合し、運用コストを削減できるオープンソースです。 / 成熟が認められた後も、GPU対応の改善や機密コンピューティング対応などAI時代に向けた機能強化が継続されます。 (Source: Publickey)</description>
-      <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
+      <title>一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）</title>
+      <link>https://www.cygames.co.jp/news/id-25214/</link>
+      <guid isPermaLink="false">https://www.cygames.co.jp/news/id-25214/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 10 Dec 2026 06:26:25 +0000</pubDate>
     </item>
     <item>
-      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
-      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
-      <description>[Score: 83] DatadogがPostgreSQL向けの高機能プロキシ「PG Proxy」をオープンソースとして公開しました。 / コネクションプーリング、ロードバランシング、ヘルスチェックなどの機能を1つのプロキシに統合しています。 / Go言語製でスタンドアロンまたはライブラリとして利用可能で、大規模運用の構成をシンプルにします。 (Source: Publickey)</description>
-      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anneal – Lean 4を用いたRustプログラムの形式検証</title>
-      <link>https://github.com/google/anneal</link>
-      <guid isPermaLink="false">https://github.com/google/anneal</guid>
-      <description>[Score: 82] Googleが公開したAnnealは、Lean 4を利用してRustコードの仕様適合性を数学的に検証するツールです。 / 従来の型システムによるメモリ安全性だけでなく、unsafe Rustや独自の正当性プロパティの検証まで対象を広げています。 / 現在はアルファ版であり、完全な証明器というよりバグ検出器として有用な段階と位置付けられています。 (Source: Hacker News)</description>
-      <pubDate>Wed, 09 Dec 2026 03:30:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
-      <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
-      <guid isPermaLink="false">https://zenn.dev/j5ik2o/articles/42b724a8f7b533</guid>
-      <description>[Score: 82] 確率的で仕様解釈にブレが生じるAIエージェント開発に対し、形式手法を組み込む開発戦略を解説する。 / Quintによる上流の仕様検証とLean等による実装検証をゲートとして配置し、実装を決定論的に収束させる。 / Rustなどの型検査や単体テストだけでは防げない並行処理や状態遷移の不具合をシフトレフトで防ぐ手法を提示している。 (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 03:14:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>「gh secure」を使って2分でリポジトリのセキュリティを設定する</title>
-      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
-      <description>[Score: 82] GitHub Security Labが公開したCLI拡張「gh secure」により、主要なセキュリティ設定を一括で適用可能になった。 / ブランチ保護、秘密情報スキャン、Dependabot、CodeQLによるコードスキャンなどの必須設定を一度に構成できる。 / ソースコードを変更せずリポジトリ設定のみを即座に最適化でき、事前のdry-run確認にも対応している。 (Source: GitHub Blog)</description>
-      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nano Banana 3</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
-      <description>[Score: 80] Google DeepMindが発表したNano Banana 3は、精密な画像編集と被写体制御を可能にする最新画像モデルです。 / 画像内の個別オブジェクトを自動でレイヤー分離し、背景や他要素を崩さずに特定箇所の編集や背景透過が可能です。 / GeminiアプリやGoogle AI Studioに加え、AdobeやFigmaなどの制作ツールにも順次展開されます。 (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始</title>
-      <link>https://www.publickey1.jp/blog/26/rexmacwindows.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/rexmacwindows.html</guid>
-      <description>[Score: 79] HashiCorp共同創業者ミッチェル・ハシモト氏率いるSuperlogicalがターミナルマルチプレクサ「Rex」Mac版を正式リリースしました。 / 高速ターミナル「Ghostty」のコアライブラリを活用し、1つの画面で複数セッションを快適に扱えます。 / アプリ終了後もセッションが維持され別端末から再接続可能なため、AIエージェント等の長時間タスク実行にも適しています。 (Source: Publickey)</description>
-      <pubDate>Sun, 06 Dec 2026 16:01:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIがコードを書く時代に安全な開発をどのように実現するか？</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <description>[Score: 78] AIによるコード生成の急拡大に伴い、脆弱性混入や秘密情報漏洩のリスクが増加し、検出された脆弱性は前年比100%増となった。 / テストを通過したAIコードであっても、静的解析とAIを組み合わせたセキュリティ検証を開発フローに組み込むことが重要となる。 / プルリクエストからマージ後まで、開発作業の手を止めずに修正を適用できる継続的なセキュリティ体制が求められている。 (Source: GitHub Blog)</description>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>プライベート脆弱性レポートがGitHub上のオープンソースセキュリティを再構築している</title>
-      <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
-      <description>[Score: 78] GitHubの非公開脆弱性報告機能（PVR）を通じた報告数が年間8万5000件を超え、前年比で急激に拡大しています。 / 研究者とメンテナーが安全に修正協議できる場として定着する一方、報告数の急増によりトリアージ作業の負荷が増大しています。 / OSSセキュリティの向上とメンテナーの負担軽減に向けた運用課題と実態データが分析されています。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと</title>
-      <link>https://zenn.dev/herobushi/articles/bf39dff1d07e9c</link>
-      <guid isPermaLink="false">https://zenn.dev/herobushi/articles/bf39dff1d07e9c</guid>
-      <description>[Score: 76] DatabricksのマネージドPostgres「Lakebase」をTerraformで本番導入した際の知見を解説している。 / 低レイテンシやscale-to-zeroによる低コスト運用のメリットを享受しつつも、ドキュメントにない落とし穴を検証している。 / Terraformによるリソース管理やレイクハウスとの同期挙動など、導入前の注意点が具体的にまとめられている。 (Source: Zenn)</description>
-      <pubDate>Wed, 09 Dec 2026 01:43:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>暗号化された心の叫び：暗号学研究におけるLLM利用制限の弊害</title>
-      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-      <description>[Score: 75] AIによる暗号解析の進展を理由に、LLMの暗号研究への利用を制限・禁止する動きがAI企業や政府で強まっています。 / Anthropicの利用規約改定などにより、正当な学術研究者までもがモデルへのアクセスを拒絶される事態が発生しています。 / 筆者は、過剰な利用制限が防御側の学術研究を阻害し、かえってセキュリティを脆弱にすると警鐘を鳴らしています。 (Source: Hacker News)</description>
-      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>TLA+とTLC入門：順番によって起きるバグを形式検証で発見する</title>
-      <link>https://zenn.dev/polysoft/articles/613da360ca673c</link>
-      <guid isPermaLink="false">https://zenn.dev/polysoft/articles/613da360ca673c</guid>
-      <description>[Score: 75] 並行処理や同時アクセスによる競合バグをモデル検査で網羅的に見つけるTLA+とTLCの入門記事である。 / 登録カウンターの更新処理を例に、テストでは見逃しやすい処理順序の割り込みによる不具合の検証手法を解説する。 / 定理証明ツールLeanとの使い分けや、近年のAIエージェント文脈での活用動向についても触れられている。 (Source: Zenn)</description>
-      <pubDate>Tue, 08 Dec 2026 23:00:06 +0000</pubDate>
+      <title>個人のタスク管理こそ『Linear』。エンジニアがたどり着いた「1週間区切り」の運用フロー｜bingo+ | 仕事と暮らしを整える</title>
+      <link>https://note.com/bingo10/n/n6ae59c33be8b</link>
+      <guid isPermaLink="false">https://note.com/bingo10/n/n6ae59c33be8b</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 14 Aug 2026 02:26:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
