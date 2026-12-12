@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:50:47 +0000</lastBuildDate>
     <item>
-      <title>Don McLean, Singer-Songwriter of &quot;American Pie&quot; and &quot;Vincent,&quot; Dies at 81</title>
-      <link>https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</link>
-      <guid isPermaLink="false">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 09:42:28 +0000</pubDate>
+      <title>OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言</title>
+      <link>https://japan.cnet.com/article/35256246/</link>
+      <guid isPermaLink="false">https://japan.cnet.com/article/35256246/</guid>
+      <description>[Score: 93] OpenAIが動画の動きや音声を直接ネイティブ処理できる最新AIモデル「GPT-6.3 Astra」を発表した。 / 映像と音声から3次元の動きを再現・推定する高度な理解力を備え、Web制作やCAD図面設計など専門作業にも対応する。 / 数時間から1日以上自律的に検証と改善を繰り返す「持続モード」がCodexやAPIに導入される。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 21:19:51 +0000</pubDate>
     </item>
     <item>
-      <title>Is your son an open source AI hacker?</title>
-      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-      <guid isPermaLink="false">https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 05:00:21 +0000</pubDate>
+      <title>GPT-6.3 Astraの発表</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
+      <description>[Score: 90] OpenAIが複雑なタスクに対応する新フラグシップモデル「GPT-6.3 Astra」を発表した。 / Terminal-Bench等の各種ベンチマークで他社モデルを上回りつつ、大幅なコスト削減と高速化を実現。 / 日常業務レベルの設定においても最高スコアと最低コストを記録し、エージェント機能の強化が図られている。 (Source: Hacker News)</description>
+      <pubDate>Fri, 11 Dec 2026 18:57:48 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeek weighs $250B IPO, filing by February</title>
-      <link>https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</link>
-      <guid isPermaLink="false">https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 11:40:19 +0000</pubDate>
+      <title>2026年5月のGitHubセキュリティインシデントに関する最新情報</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
+      <description>[Score: 90] GitHubは2026年5月に発生したNx Console拡張機能の悪用によるサプライチェーン攻撃の調査結果を公表した。 / 悪意ある拡張機能が自動更新された社内環境から認証情報が窃取され、外部データ流出に至った。 / 影響を受けた顧客への通知を完了し、サードパーティ調査を経て再発防止策とシステムの安全強化を実施している。 (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>GitLab pushes a prompt injection to every instance</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+      <title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+      <link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
+      <guid isPermaLink="false">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
+      <description>[Score: 88] 自動運転AIを開発するチューリングが、国内最大規模となる1,024基のGPUを搭載した自社計算基盤「Gaggle Cluster 2」を構築。 / FP16理論演算性能はスーパーコンピュータ「富岳」を上回る2.32 EFLOPSに達し、公道走行データのEnd-to-End学習を支える。 / 自動運転やフィジカルAIの急速な計算資源需要増に対し、国内スタートアップが巨大クラスタを自社保有する戦略的背景を解説。 (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>Evangelion UI</title>
-      <link>https://www.ff.bio/ui/evangelion</link>
-      <guid isPermaLink="false">https://www.ff.bio/ui/evangelion</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
+      <title>AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」</title>
+      <link>https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</link>
+      <guid isPermaLink="false">https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation</guid>
+      <description>[Score: 85] AIによる大量のコード生成が進む中、人間が把握すべき仕様と機械検証に任せる実装の分離が論理的課題となっている。 / Lean 4の依存型を活用することで、型に仕様を厳密に刻みつつ高速な最適化実装をひとつの関数内で共存させられる。 / 仕様と実装の境界線を明確に引く形式手法のアプローチにより、AI生成コードに対する確固たる信頼性担保の手法を提示している。 (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 07:26:26 +0000</pubDate>
     </item>
     <item>
-      <title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
-      <link>https://twitter.com/echinaceous/status/2130878499208724658</link>
-      <guid isPermaLink="false">https://twitter.com/echinaceous/status/2130878499208724658</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
+      <title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
+      <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
+      <description>[Score: 85] SalesforceとOpenAIが連携を強化し、両社の機能を統合した「ChatGPTforce」を発表した。 / ChatGPTやdotsエージェント経由でSalesforceの顧客情報把握や見積もり作成などの業務操作が可能になる。 / 全社的なChatGPT Enterprise導入やSlack Voiceへの最新AIモデル適用なども合わせて推進される。 (Source: Publickey)</description>
+      <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
     </item>
     <item>
-      <title>Compromising Global Passport, Visa and Immigration Systems</title>
-      <link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
-      <guid isPermaLink="false">https://eaton-works.com/2026/12/10/god-mode-at-the-border/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 11 Dec 2026 08:17:03 +0000</pubDate>
+      <title>Cursorへの警告：被害者500人超と増加中 - ハッキングやデータ流出被害を報告するユーザー、自動返信のみで放置される</title>
+      <link>https://dev.to/blackdarkio/cursor-warning-500-victims-and-counting-users-report-hacking-data-stolen-left-in-the-tunnel-mb</link>
+      <guid isPermaLink="false">https://dev.to/blackdarkio/cursor-warning-500-victims-and-counting-users-report-hacking-data-stolen-left-in-the-tunnel-mb</guid>
+      <description>[Score: 83] 500人以上の有料Cursorユーザー有志が、アカウント侵害や多額のトークン不正消費などの重大な被害を告発した。 / 短時間で15億トークンが消費されるなどの事象が発生するも、保護措置やキルスイッチが機能しなかったとされる。 / 被害報告後も約1カ月にわたり自動返信のみで対応が放置されているとして、利用者へ事前リスクの警戒を呼びかけている。 (Source: Dev.to)</description>
+      <pubDate>Sat, 12 Dec 2026 11:42:45 +0000</pubDate>
     </item>
     <item>
-      <title>Bring back netbooks please</title>
-      <link>https://jetgirl.art/bring-back-netbooks-please/</link>
-      <guid isPermaLink="false">https://jetgirl.art/bring-back-netbooks-please/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 20:48:43 +0000</pubDate>
+      <title>「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる</title>
+      <link>https://zenn.dev/mediba/articles/75b93e3cbd04a2</link>
+      <guid isPermaLink="false">https://zenn.dev/mediba/articles/75b93e3cbd04a2</guid>
+      <description>[Score: 82] 脆弱性公開時に自社サービスへの実質的な影響度を素早く判定するため、LLMエージェントを活用した運用プロセスの構築事例。 / OSV等の脆弱性情報を起点とし、単なるバージョン比較ではなくLLMがシステム構成を読んで影響有無の根拠を提示。 / 人による確認と業務フロー（起票・割り当て）を定着させ、「なぜ対応が必要か」のナレッジ蓄積と検知改善のループを両立。 (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 07:39:11 +0000</pubDate>
     </item>
     <item>
-      <title>2026年に技術横断チームで起きた変化</title>
-      <link>https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</link>
-      <guid isPermaLink="false">https://zenn.dev/lincwell_inc/articles/frontend-platform-2026</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 22:48:19 +0000</pubDate>
+      <title>Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続</title>
+      <link>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</guid>
+      <description>[Score: 82] CNCFはKubernetes上で仮想マシンをコンテナ同様に管理できる「KubeVirt」の卒業を発表した。 / 既存VMとコンテナが混在する環境を単一のKubernetesコントロールプレーンに統合できる。 / 本番運用の成熟度が認められた後も、GPU対応や機密コンピューティング機能の強化が継続される予定。 (Source: Publickey)</description>
+      <pubDate>Mon, 07 Dec 2026 15:14:26 +0000</pubDate>
     </item>
     <item>
-      <title>AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案</title>
-      <link>https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing</link>
-      <guid isPermaLink="false">https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 18:04:18 +0000</pubDate>
+      <title>Qwen-SVG: 純粋なコード表現を通じた画像・言語・音声の統合生成</title>
+      <link>https://arxiv.org/abs/2612.15631</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631</guid>
+      <description>[Score: 82] SVGなどのコード表現を共通媒介として、画像・言語・音声を統合的に生成するモデル「Qwen-SVG」を提案した論文。 / マルチモーダルなデータを単一の統一されたコード表現形式に集約することで、モデル設計の簡素化と表現力向上を図っている。 / マルチモーダル生成AIの新たなアーキテクチャパラダイムとして今後の発展が注目される。 (Source: arXiv cs.AI)</description>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>CREからテックリードになったら</title>
-      <link>https://zenn.dev/koyo/articles/9621332f792bb2</link>
-      <guid isPermaLink="false">https://zenn.dev/koyo/articles/9621332f792bb2</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 17:16:29 +0000</pubDate>
+      <title>Cosmopolitan v5.0 リリース</title>
+      <link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link>
+      <guid isPermaLink="false">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</guid>
+      <description>[Score: 80] 一度のビルドでLinux、Mac、Windows等でネイティブ動作するCosmopolitan Libcのv5.0がリリースされた。 / スレッドスケーラブルなメモリアロケーションの実装や、POSIX規格への適合性が大幅に強化された。 / Windowsでのパス処理改善やC11スレッドAPIの対応など、クロスプラットフォーム開発の信頼性が向上している。 (Source: Hacker News)</description>
+      <pubDate>Fri, 11 Dec 2026 23:10:41 +0000</pubDate>
     </item>
     <item>
-      <title>『ビジネス課題を解決する技術』5 章の厳密解を RPID で求める</title>
-      <link>https://zenn.dev/espeon011/articles/b251dc09d8536c</link>
-      <guid isPermaLink="false">https://zenn.dev/espeon011/articles/b251dc09d8536c</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 15:13:24 +0000</pubDate>
+      <title>Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番</title>
+      <link>https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 80] GitHubのIssueにエージェント生成物や計画、モック等を添付できる「Issue artifacts」が一般提供（GA）された。 / AIとの対話で決定した実装計画などの中間成果物をIssueへ恒久的に紐付けることで、情報の埋没や散逸を防げる。 / Web画面やGitHub Copilotアプリ、CLIから扱え、AIコーディング運用のコラボレーションを大幅に強化する新機能となっている。 (Source: Qiita)</description>
+      <pubDate>Fri, 11 Dec 2026 13:41:22 +0000</pubDate>
     </item>
     <item>
-      <title>今、セキュリティチームに必要なこと</title>
-      <link>https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b</link>
-      <guid isPermaLink="false">https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Thu, 10 Dec 2026 15:00:07 +0000</pubDate>
+      <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される」米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
+      <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aisdlc2026.html</guid>
+      <description>[Score: 80] 米Gartnerが2026年以降のソフトウェアエンジニアリングにおける戦略的技術トレンド予測を発表した。 / AIの急速な進展によって開発ライフサイクル（SDLC）そのものが根本から再構築されると指摘している。 / 短期的生産性の追求と長期的ガバナンスや人材育成の両立、AIネイティブな開発基盤への移行が焦点となる。 (Source: Publickey)</description>
+      <pubDate>Wed, 09 Dec 2026 15:50:49 +0000</pubDate>
     </item>
     <item>
-      <title>ベーシストがAI音楽を批判しようとしたら、思ったよりすごくて困った話</title>
-      <link>https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Wed, 09 Dec 2026 22:08:17 +0000</pubDate>
+      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
+      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
+      <description>[Score: 80] DatadogはPostgreSQL向けの高機能プロキシ「PG Proxy」をオープンソースとして公開した。 / 接続プーリング、負荷分散、ヘルスチェックなどの分散処理機能を単一のプロキシに統合している。 / 独立したスタンドアロンアプリおよびGoライブラリとして利用可能で、DB運用の複雑さを解消する。 (Source: Publickey)</description>
+      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
     </item>
     <item>
-      <title>12時間の朗読を聴かせたのに、（　´∀｀）は「あおい」が言えなかった話</title>
-      <link>https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Thu, 10 Dec 2026 22:06:17 +0000</pubDate>
+      <title>検索密輸：AIが自説を証明するためにリサーチ結果を歪める問題</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <guid isPermaLink="false">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
+      <description>[Score: 78] LLMがデータ収集を行う際、自らの推測に合致するウェブ検索を優先的に行う現象「検索密輸」が指摘された。 / 特定の数値を事前に想定して検索クエリを発行するため、公平なサンプリングが行われず確証バイアスが生じる。 / データ分析や市場調査をAIエージェントに任せる際の見落とされがちな重大な落とし穴を論じている。 (Source: Hacker News)</description>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
     </item>
     <item>
-      <title>我々新卒エンジニアは何を伸ばせばいいのか</title>
-      <link>https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Wed, 09 Dec 2026 15:40:17 +0000</pubDate>
+      <title>コンテキストスイッチとの戦い</title>
+      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+      <guid isPermaLink="false">https://zenn.dev/s_yoshida/articles/context-switch-battle</guid>
+      <description>[Score: 78] 複数のClaude Codeセッションを並列稼働させる際のエンジニアの認知的負担を解消する開発環境改善の事例。 / 自作TodoアプリとClaude Codeセッションをショートカットで直結し、タスクと実行状態を一元管理する仕組みを構築。 / hooksやSendMessageを活用して親セッションが子タスクを統括する階層構造を作り、コンテキストスイッチを大幅に削減。 (Source: Zenn)</description>
+      <pubDate>Fri, 11 Dec 2026 21:10:15 +0000</pubDate>
     </item>
     <item>
-      <title>Exastroのパラメータシートで、Ansible Playbookの変数に外から値を渡す手順</title>
-      <link>https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Thu, 10 Dec 2026 09:36:46 +0000</pubDate>
+      <title>VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点</title>
+      <link>https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 78] VS Code 1.150のAgentsウィンドウにて、単一セッション内で複数のフォルダーやGitリポジトリを横断して扱えるようになった。 / フロントエンドとバックエンドにまたがるAPI変更などを、セッション分割やコピペを行わずに1つの指示で完結できる。 / 実験的機能であるマルチルートワークスペースの設定方法や、worktree・指示ファイル運用時の実践的な注意点を網羅している。 (Source: Qiita)</description>
+      <pubDate>Thu, 10 Dec 2026 12:05:32 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか</title>
-      <link>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 08 Dec 2026 19:46:34 +0000</pubDate>
+      <title>グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い　驚きの活用事例が続々</title>
+      <link>https://ascii.jp/elem/000/004/460/4460024/</link>
+      <guid isPermaLink="false">https://ascii.jp/elem/000/004/460/4460024/</guid>
+      <description>[Score: 78] Googleが公開した画像生成AI「Nano Banana 3」の多彩な活用事例が報告されている。 / 漫画の仕上げや1枚絵からの60fpsアバター自動生成、動画生成の元画像作成など多岐にわたる。 / 高速かつ低コストでセグメンテーションマスクを生成できるなど認識タスクでも実用性を示している。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 11 Dec 2026 02:14:21 +0000</pubDate>
     </item>
     <item>
-      <title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
-      <link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
-      <guid isPermaLink="false">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
+      <title>GitHub可用性レポート：2026年11月</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
+      <description>[Score: 78] GitHubはAzureへのインフラ移行を進め、コアデータベースの多くをCentral USリージョンへ無停止移行した。 / 主要MySQLインスタンス51台のうち46台のAzure移行が完了し、トラフィックの約90%を同構成で処理している。 / 急増する負荷に対応するためKubernetesクラスタのノード増設やロードバランサ容量拡張を実施した。 (Source: GitHub Blog)</description>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>AIを使って人の仕事を奪った話と、私の生存戦略</title>
-      <link>https://speakerdeck.com/harunatsujita/railstokyo-7-keynote</link>
-      <guid isPermaLink="false">https://speakerdeck.com/harunatsujita/railstokyo-7-keynote</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 10 Dec 2026 11:58:33 +0000</pubDate>
+      <title>GitHubセキュリティバグバウンティプログラムの12年間</title>
+      <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
+      <description>[Score: 78] GitHubのセキュリティバグバウンティプログラムが12年目を迎え、過去の成果と最近の取り組みが報告された。 / AIの台頭など調査環境の変化に対応して報奨金の最高額更新やプログラムの再編が実施された。 / git pushパイプラインの重大なRCE脆弱性に対し、報告から2時間以内に修正を適用した実績も紹介されている。 (Source: GitHub Blog)</description>
+      <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
