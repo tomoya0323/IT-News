@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-06T12:07:45.291486+09:00",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
-  "article_count": 201,
-  "overview": "今週は、AnthropicとOpenAIによる暗号技術に関する共同声明やAWSとの大型提携など、フロンティアAI企業とクラウド巨頭を巡る重要な発表が相次ぎました。また、AWSの独自推論モデル「Amazon Ergo」の公開やマルチクラウド対応のエージェント管理ツールなど、AIエージェントの実装とガバナンスに関する基盤整備が急速に進展しています。開発現場においては、AIの高速なコード生成に対する検証プロセスの構築やセキュリティ確保など、実運用における実践的な課題と設計論に注目が集まりました。",
+  "generated_at": "2026-12-13T18:40:45.123475+09:00",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "article_count": 222,
+  "overview": "今週はOpenAIの最新フラグシップモデル「GPT-6.3 Astra」の発表や、API消費の大半を自律型エージェントが占める実態など、AIエージェント化の急加速を象徴するニュースが目立ちました。これに伴い、AI生成コードの信頼性担保やシステム堅牢化を目的として、Lean 4をはじめとする形式手法を導入する動きが急速に広がりを見せています。また、Chromeの耐量子暗号（PQC）への迅速な移行やサプライチェーン侵害の報告など、次世代のセキュリティ脅威への対抗策も重要な焦点となりました。",
   "trends": [
-    "AIエージェントの実践的アーキテクチャとガバナンス",
-    "クラウド大手とフロンティアAI企業の提携深化",
-    "AI生成コード急増に伴うセキュリティと品質検証",
-    "暗号技術や計算機科学へのAIモデルの影響力拡大"
+    "次世代マルチモーダルモデルと自律型AIエージェントの台頭",
+    "Lean 4等の形式手法を活用したコード検証・仕様整合",
+    "耐量子計算機暗号（PQC）の実装と移行課題",
+    "開発者エコシステムを標的としたサプライチェーンセキュリティ"
   ],
   "highlights": [
     {
-      "title": "暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "comment": "最先端AIモデルが既存暗号の数学的弱点を発見したことで、耐量子暗号への移行が業界規模で前倒しされる極めて影響力の大きい発表です。"
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
+      "url": "https://japan.cnet.com/article/35256246/",
+      "comment": "ネイティブでの動画・音声処理や長時間自律改善モードを備えたOpenAIの新たな主力モデルであり、今後のAI業界に決定的な影響を与える発表です。"
     },
     {
-      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-      "comment": "クラウド最大手とOpenAIの協業深化により、顧客の本番稼働を支える次期AIモデルの迅速な提供と手厚い導入支援が期待されます。"
+      "title": "AIの現状 2026年版（OpenRouterレポート）",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "comment": "トークン消費の約8割を自律型AIエージェントが占めている実態が示され、ソフトウェア利用のパラダイムシフトが数値で実証された重要なレポートです。"
     },
     {
-      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-      "comment": "AWSがソフトウェア開発やAIエージェント向けに特化した高性能な推論モデルをオープンウェイトとして無償公開した注目の動向です。"
+      "title": "コンパイル時に検証するメモリ安全なCおよびC++",
+      "url": "https://safe-c-project.github.io/",
+      "comment": "定理証明系Leanを活用してC/C++のメモリ安全性をコンパイル時に形式検証する野心的な取り組みであり、レガシー基盤の安全性向上に一石を投じています。"
     },
     {
-      "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方",
-      "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
-      "comment": "AIエージェント時代のボトルネックがコード生成から検証プロセスへと変化する本質を捉え、実務での活用指針を提示しています。"
+      "title": "Chrome、設定署名をP-256から耐量子ハイブリッド（MLDSA + P-256）へ迅速に切り替え",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "comment": "ブラウザ設定署名を耐量子ハイブリッド暗号へいち早く完全展開した先駆的事例であり、PQC実用化の現実的な進展を示しています。"
     },
     {
-      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
-      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-      "comment": "急増する自律型AIエージェントをマルチクラウド環境で一元監視・可視化し、組織のセキュリティとガバナンス課題に対処する重要な取り組みです。"
+      "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "comment": "VS Code拡張機能を通じた開発者認証情報の持ち出しインシデントであり、開発ツールチェーンを狙うサプライチェーン攻撃の深刻さを浮き彫りにしています。"
     }
   ]
 }
