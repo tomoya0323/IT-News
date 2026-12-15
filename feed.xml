@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:05:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:09:44 +0000</lastBuildDate>
     <item>
-      <title>2026年5月のGitHubセキュリティインシデントに関する最新情報</title>
+      <title>HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を</title>
+      <link>https://www.publickey1.jp/blog/26/hashicorp_1.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorp_1.html</guid>
+      <description>[Score: 88] HashiCorpは社内CIシステムおよびクラウド版Terraform「HCP Terraform」への不正アクセスを検知したと公表しました。 / 現時点で署名鍵漏洩や製品改ざんの証拠は確認されていませんが、調査のため一部サービスが停止されています。 / IaCの重要インフラを担う製品群であるため、同社は利用者に対して設定や監視の強化を促しています。 (Source: Publickey)</description>
+      <pubDate>Sun, 13 Dec 2026 15:16:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年5月のGitHubセキュリティインシデントに関する更新情報</title>
       <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
       <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <description>[Score: 88] GitHubは2026年5月に発生したデータ持ち出しインシデントの調査を完了し、根本原因と影響範囲を公表しました。 / Nxエコシステムを標的としたサプライチェーン攻撃により、従業員環境の悪意あるVS Code拡張機能から認証情報が窃取されました。 / 影響を受けた顧客への通知を終え、サードパーティ調査企業と連携して徹底的な再発防止策を進めています。 (Source: GitHub Blog)</description>
+      <description>[Score: 88] VS Code拡張機能「Nx Console」の改ざんを端緒とするサプライチェーン攻撃の調査結果を公表した。 / 悪意ある拡張機能が従業員環境へ自動導入され、認証情報の窃取とデータ流出が発生した経緯を詳述している。 / 影響データの精査と対象顧客への通知を完了し、同様の脅威に対する防御体制の強化策を共有している。 (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>週明けに出勤したら、CI の LLM 料金が 15 万円になっていた</title>
-      <link>https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</link>
-      <guid isPermaLink="false">https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop</guid>
-      <description>[Score: 85] Renovateが作成した依存更新PRが原因で週末の約25時間にわたりCIが1,500回以上ループ実行された。 / CIパイプラインに含まれるLLM評価テストがGeminiを約16.5万回呼び出し、週末だけで約15万円のコストが発生した。 / 自動化PRやCIでの高コストAPI呼び出しに対する安全策や監視の重要性を示すリアルな失敗事例となっている。 (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
+      <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
+      <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</guid>
+      <description>[Score: 82] 米国の主要3大クラウドが相次いでNATOの制限付き機密情報（NATO RESTRICTED）を扱う承認を取得しました。 / 加盟国の防衛組織は各クラウド上で軍事関連業務や物流管理、AIによる分析基盤などの構築が可能となります。 / パブリッククラウドの信頼性とセキュリティ水準が軍事・防衛分野でも正式に認められた形となりました。 (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
     </item>
     <item>
-      <title>gh secureを使って2分でリポジトリのセキュリティを強化する</title>
-      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
-      <description>[Score: 85] GitHub Security Labが公開した無料のGitHub CLI拡張「gh secure」の紹介。 / 公開リポジトリのブランチ保護やDependabot、CodeQLなどの必須セキュリティ設定を一括で適用可能。 / 既存のコードを変更することなく、コマンド1つまたは対話形式で迅速に安全性を向上できる。 (Source: GitHub Blog)</description>
-      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>M4搭載Mac向けLinuxがVulkan 1.4に対応、Gravity Linuxがアルファ版をリリース</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="false">https://gravitylinux.org/blog/m4-release/</guid>
-      <description>[Score: 82] M4チップ搭載Mac向けにVulkan 1.4をサポートしたGravity Linuxのアルファ版が公開された。 / ディスプレイ出力やThunderboltなどの主要機能が動作検証済みとなっている。 / 指紋認証など一部制限事項は残るものの、M4 Mac上でのLinux利用が大きく前進した。 (Source: Hacker News)</description>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
-      <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
-      <guid isPermaLink="false">https://zenn.dev/kauche/articles/8bf74bb1e73085</guid>
-      <description>[Score: 82] カウシェにおいてClaude Codeを活用し、リリースのボトルネックだったリグレッションテストをほぼ自動化 / 開発全体でもPRの83%がAIレビューでマージされるなどソフトウェアファクトリー化を推進 / テスト仕様の重複排除やOS差分の見直しを行い、人の手による確認工数を劇的に削減した事例 (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 10:28:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開</title>
-      <link>https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html</guid>
-      <description>[Score: 82] DatadogはGo言語で開発されたPostgreSQLプロキシ「PG Proxy」をオープンソースとして公開しました。 / 従来はPgBouncerやHAProxyなどを個別運用していたプーリングや負荷分散、死活監視を1つに統合します。 / スタンドアロンアプリまたは拡張可能なGoライブラリとして利用可能で、システムの運用負荷低減を実現します。 (Source: Publickey)</description>
-      <pubDate>Tue, 08 Dec 2026 15:04:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Evalsって具体的に何？スライドと文章を12時間評価してみた</title>
-      <link>https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides</link>
-      <guid isPermaLink="false">https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides</guid>
-      <description>[Score: 80] LLMの出力品質を定量・定性評価する「Eval」の作り方を、スライド生成の業務タスクを題材に実践的に解説している。 / 人間がスライドの違和感のある箇所を矩形選択して理由をアノテーションする専用アプリを作成し、評価データを収集した。 / 収集したデータから評価器と生成調整用のSkillを構築し、LLM生成スライドの品質を人手作成レベルへと引き上げた。 (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
-      <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
-      <description>[Score: 80] SalesforceとOpenAIは連携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 / ChatGPTにヘッドレスSalesforceを組み込み、リアルタイムな顧客コンテキストに基づいた業務ワークフローを実行可能です。 / 画面を開くことなく対話型AIエージェントへ顧客動向の確認や見積書作成の指示を行えるようになります。 (Source: Publickey)</description>
-      <pubDate>Mon, 07 Dec 2026 15:16:33 +0000</pubDate>
+      <title>Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html</guid>
+      <description>[Score: 80] Chromiumベースの主要ブラウザでWebサイトやPWAをボタン1つでインストール可能にするWeb Install APIが実装されました。 / これまでブラウザ依存だったPWAのインストール導線を、開発者がWebサイト内の任意のUIとして配置できるようになります。 / ユーザー体験の向上とPWAの普及を大きく後押しする標準APIの登場となります。 (Source: Publickey)</description>
+      <pubDate>Mon, 14 Dec 2026 15:29:38 +0000</pubDate>
     </item>
     <item>
       <title>GitHub可用性レポート：2026年11月</title>
       <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
       <guid isPermaLink="false">https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</guid>
-      <description>[Score: 80] GitHubはリポジトリやPR、認証を担う6つのコアデータベースをAzure Central USへ無停止で大規模移行しました。 / この移行によりプロダクションのMySQLプライマリの約9割がAzure上で稼働し、主要アプリのリクエストの大半を処理しています。 / トラフィック急増に対応するため、Kubernetesクラスタのノード増設やロードバランサーの拡張も実施されました。 (Source: GitHub Blog)</description>
+      <description>[Score: 78] 2026年11月のサービス稼働状況と大規模なAzureインフラ移行の進捗を報告している。 / コアリポジトリやPRを支える重要DBを含む46台のMySQL移行を完了し、Azure上での稼働比率が90%に達した。 / トラフィック急増に対応するため、Kubernetesクラスタのノード拡張やロードバランサーの増強を実施している。 (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
     </item>
     <item>
-      <title>非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話</title>
-      <link>https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 78] 非エンジニア出身の新任PdMが、業務のキャッチアップと価値定義にClaude Codeを活用した体験記 / 自然言語でリポジトリを横断検索・解読させ、コードが書けなくても仕様把握やモック作成を実現 / 単なる時短にとどまらず、思考の壁打ち相手としてPdMの視座や思考深度の向上に寄与したことを報告 (Source: Qiita)</description>
-      <pubDate>Sat, 12 Dec 2026 22:07:12 +0000</pubDate>
+      <title>gh secureを使用して2分でリポジトリを保護する</title>
+      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
+      <guid isPermaLink="false">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</guid>
+      <description>[Score: 78] GitHub公式CLI向け拡張機能「gh secure」が公開され、パブリックリポジトリの主要セキュリティ設定を迅速に有効化可能になりました。 / ブランチ保護、Secret scanning、Dependabot、CodeQLスキャンなど必須の5つの保護機能を対話形式で一括設定できます。 / コードを変更せず設定のみを安全に更新でき、ドライラン機能も備えているため、手軽にセキュリティレベルを底上げできます。 (Source: GitHub Blog)</description>
+      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
     </item>
     <item>
-      <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される」米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
-      <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/aisdlc2026.html</guid>
-      <description>[Score: 78] 米ガートナーは2026年以降のソフトウェアエンジニアリング戦略的技術トレンドを発表しました。 / AIの急速な進展によってSDLCが再構築され、生産性向上とガバナンス両立が求められると指摘しています。 / ノーコードからプロ向けAIエージェントまで幅広く対応するAIネイティブ基盤などが重要トレンドに挙げられています。 (Source: Publickey)</description>
-      <pubDate>Wed, 09 Dec 2026 15:50:49 +0000</pubDate>
+      <title>Safariがグローバル・プライバシー・コントロール（GPC）に対応：開発者が今すべきこと</title>
+      <link>https://dev.to/dsg319/global-privacy-control-safari-what-developers-should-do-now-35hi</link>
+      <guid isPermaLink="false">https://dev.to/dsg319/global-privacy-control-safari-what-developers-should-do-now-35hi</guid>
+      <description>[Score: 76] AppleがSafari（iOS/macOS等）においてGlobal Privacy Control（GPC）シグナルの送信サポートを開始しました。 / リクエストヘッダSec-GPCやJavaScript APIを通じてユーザーのデータ共有オプトアウト意思を取得可能です。 / Web開発者はタグマネージャーや広告トラッキング連携を改修し、法的要件に準拠した制御を行う必要があります。 (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 15:42:21 +0000</pubDate>
     </item>
     <item>
-      <title>AEO監査：AIがあなたのWebページを引用するかどうかを左右する11のチェック項目</title>
-      <link>https://dev.to/codered-engine/an-aeo-audit-the-11-checks-that-decide-whether-an-ai-can-quote-your-page-3d97</link>
-      <guid isPermaLink="false">https://dev.to/codered-engine/an-aeo-audit-the-11-checks-that-decide-whether-an-ai-can-quote-your-page-3d97</guid>
-      <description>[Score: 78] AI検索や回答エンジン（AEO/GEO）向けにWebサイトが最適化されているかを評価する11の監査項目を紹介しています。 / 主要AIクローラーへのアクセス許可を前提とし、llms.txtの配置やMCPの発見可能性、Markdownでのコンテンツ提供などを評価します。 / 100点満点のスコアを通じて、AIエージェントがコンテンツを引用しやすくなる具体的な技術対応がまとめられています。 (Source: Dev.to)</description>
-      <pubDate>Mon, 14 Dec 2026 09:45:21 +0000</pubDate>
+      <title>意思決定エージェントは自らの推論プロセスを開示しなければならない</title>
+      <link>https://dev.to/mdshafiuddinshajib/a-decision-agent-must-show-its-work-47i6</link>
+      <guid isPermaLink="false">https://dev.to/mdshafiuddinshajib/a-decision-agent-must-show-its-work-47i6</guid>
+      <description>[Score: 75] 意思決定AIエージェントには単なる対話ボット以上の根拠開示と不確実性の明示が不可欠であると論じている。 / 入力定義やツール利用を経て、人間が検証可能な引用と確信度を添えて提案するアーキテクチャ設計を示した。 / 重要ステップの承認権限は人間が保持し、エージェントが自己承認しない境界設定の重要性を説いている。 (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 15:41:56 +0000</pubDate>
     </item>
     <item>
-      <title>自律的形式化における意味的忠実度の監査：Anthropicによるフェルマーの最終定理のLean機械化からの知見</title>
-      <link>https://arxiv.org/abs/2612.17398</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17398</guid>
-      <description>[Score: 78] AIによる数学的定理の自律的な形式化における「意味的忠実度」を評価した論文。 / Anthropicが実施したフェルマーの最終定理のLeanによる機械証明を対象に監査を実施。 / 生成された形式的定義が元の数学的主張と正確に一致しているかを検証する枠組みを示す。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Woolworths Groupからの最新情報：サイバー攻撃への対応状況</title>
-      <link>https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html</link>
-      <guid isPermaLink="false">https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html</guid>
-      <description>[Score: 76] 大手小売Woolworths Groupが犯罪的なサイバー攻撃を受け、顧客保護のため一部システムを停止した。 / オンライン取引は停止しているものの、実店舗の営業やポイントサービスは継続して提供されている。 / 政府機関や専門家と連携して調査を進めており、影響範囲の封じ込めと復旧に努めている。 (Source: Hacker News)</description>
-      <pubDate>Mon, 14 Dec 2026 08:18:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>証明付き仮説検定：AIによる保証付き統計的推論</title>
-      <link>https://arxiv.org/abs/2612.17446</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17446</guid>
-      <description>[Score: 76] AIが導き出す統計的推論に対して形式的証明を付与する「Proof-carrying」枠組みの提案。 / 仮説検定のプロセスにおいて数学的・論理的な証明書を同時に生成して信頼性を担保。 / ブラックボックス化しやすいAIの意思決定や推論結果に対する検証可能性と安全性を飛躍的に高める。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>画像版Jevを試してみた【imajev】</title>
-      <link>https://zenn.dev/safie_inc/articles/e5c62da0b92006</link>
-      <guid isPermaLink="false">https://zenn.dev/safie_inc/articles/e5c62da0b92006</guid>
-      <description>[Score: 75] 状態と質問から型付きの判断と候補別スコアを返すTypeSafeモデル「Jev」の画像対応版「imajev」を検証した。 / 自由文生成を行わず定義済みの選択肢に対する判断とスコアを直接返すことで、処理時間の短縮と後続連携の容易化を図る。 / 模擬店舗の画像を用いたテーブル状態分類においてベースモデルのVLMと比較し、高速な推論性能を確認した。 (Source: Zenn)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>ネットワークエンジニア向けの無料ツール集「確認さん」を作った</title>
-      <link>https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 75] IP確認やDNS伝播、脆弱性情報、補助金検索など現場の日常的な確認作業を集約した無料ツール群を公開 / 全7サイトをCloudflareのサーバーレス環境のみで構築し、運用保守コストをほぼゼロに削減 / 既存ツールサイトの不満点を解消し、登録不要かつ実務に特化したUI/UXを実現 (Source: Qiita)</description>
-      <pubDate>Sun, 13 Dec 2026 08:08:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>一般向け暗号技術入門：鍵、手法、そして脅威についての基礎知識</title>
-      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
-      <guid isPermaLink="false">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
-      <description>[Score: 74] AIによる暗号解読への懸念が高まる中、基礎的な暗号用語と仕組みを平易に解説している。 / 共通鍵暗号と公開鍵暗号の違いや、AES暗号が量子攻撃に対して持つ耐性について言及した。 / 過度な不安を煽るニュースに対し、専門的な議論を理解するための前提知識を提供している。 (Source: Hacker News)</description>
-      <pubDate>Thu, 10 Dec 2026 19:32:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>工学標準におけるRAGの回答正確性と根拠の出所追跡の分離検証</title>
-      <link>https://arxiv.org/abs/2612.17422</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17422</guid>
-      <description>[Score: 73] 厳密さが求められる工学標準文書を対象とした検索拡張生成（RAG）の信頼性評価手法。 / 回答自体の正しさと参照元文献の正確な対応関係を明確に切り分けて評価するアプローチを提案。 / 専門的かつミッションクリティカルなドメインでのRAGのハルシネーション抑制に寄与する。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHubセキュリティバグバウンティプログラムの12年間</title>
+      <title>GitHubセキュリティバグ報奨金プログラムの12年間</title>
       <link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link>
       <guid isPermaLink="false">https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</guid>
-      <description>[Score: 72] GitHubのセキュリティ報奨金プログラムが12周年を迎え、2026年の実績とプログラム改編を発表しました。 / AIを活用した脆弱性調査が増える中、Git push処理パイプラインの重大なRCE脆弱性の報告に対し過去最高額の報奨金を支払いました。 / 報告受領から2時間以内の検証・修正展開など、迅速な協調的脆弱性開示の成果が強調されています。 (Source: GitHub Blog)</description>
+      <description>[Score: 75] GitHubが2014年に開始したセキュリティバグ報奨金プログラムが12年目を迎え、過去の実績と進化を総括しました。 / AIの普及などにより脆弱性報告が増加する中、Wiz社が発見した重大なRCE脆弱性の迅速な修正など過去最高額の報奨金記録を達成しました。 / 研究者との連携強化や審査プロセスの刷新を行い、今後もエコシステム全体の保護を継続する方針を示しています。 (Source: GitHub Blog)</description>
       <pubDate>Wed, 09 Dec 2026 17:01:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>提言: 本番環境の失敗からエージェントが自己進化するためのReflect-Abstract-Integrateアーキテクチャの設計指針</title>
+      <link>https://arxiv.org/abs/2612.19200</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19200</guid>
+      <description>[Score: 75] 本番環境でのAIエージェントの失敗事例を活用して継続的な自己進化を可能にする新たなアーキテクチャを提案するポジションペーパー。 / 「内省（Reflect）」「抽象化（Abstract）」「統合（Integrate）」のプロセスを通じ、エラーから得た教訓を自律的に知識化してシステムに再統合する仕組みを提示。 / 自律型AIエージェントの信頼性向上と持続的な自律改善に向けた実用的な設計枠組みとして注目される。 (Source: arXiv cs.AI)</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想</title>
+      <link>https://www.publickey1.jp/blog/26/202964000itr.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/202964000itr.html</guid>
+      <description>[Score: 74] ITRは国内ソフトウェアおよびクラウド市場が2029年に約6兆4200億円規模に達するとの予測を発表しました。 / 基幹業務システムのクラウド移行やモダナイゼーション、AI活用に向けたデータ基盤整備が成長を牽引しています。 / セグメント別ではインフラ・運用管理が最大規模を維持しつつ、基幹業務アプリケーションが高い成長を見せています。 (Source: Publickey)</description>
+      <pubDate>Tue, 15 Dec 2026 15:08:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>CloudGym: AIエージェントは共有クラウドインフラを管理できるか？</title>
+      <link>https://arxiv.org/abs/2612.19067</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19067</guid>
+      <description>[Score: 74] 自律型AIエージェントが共有クラウドインフラの運用・管理を適切に行えるかを検証するための評価環境「CloudGym」を提案しています。 / リソース競合や動的な需要変化が生じる複雑なクラウド環境下でのAIの意思決定能力をベンチマークします。 / クラウド運用の自動化（AIOps）に向け、エージェントの実環境適応力と安全性の限界を検証する基礎となります。 (Source: arXiv cs.AI)</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>60ミリ秒高速化：Amazon OpenSearch Serviceにおけるシャードオーバーヘッドの解消</title>
+      <link>https://dev.to/jon_handler_9bb3e6b4a2fd0/60-ms-faster-fixing-shard-overhead-in-amazon-opensearch-service-1ie5</link>
+      <guid isPermaLink="false">https://dev.to/jon_handler_9bb3e6b4a2fd0/60-ms-faster-fixing-shard-overhead-in-amazon-opensearch-service-1ie5</guid>
+      <description>[Score: 72] 多数の小さなシャードへクエリが分散することで生じるレイテンシのオーバーヘッドを検証している。 / 910個の日次プライマリシャードを9個に集約・再インデックスすることで、軽量パネルで約60msの応答時間短縮を達成した。 / シャード統合によるパフォーマンス向上効果と一部の負荷増大というトレードオフを実データで比較分析している。 (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 15:41:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>モデル安全性のラストマイル：標的型モデル修復</title>
+      <link>https://arxiv.org/abs/2612.19057</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19057</guid>
+      <description>[Score: 72] 機械学習モデルの安全性確保における最終段階として、特定の問題行動をピンポイントで修正する「標的型モデル修復」を提案しています。 / モデル全体の再トレーニングを行うことなく、有害出力や脆弱性を示す特定箇所を効率的に修正する手法に焦点を当てています。 / 実運用環境における迅速かつ低コストなセーフティパッチ適用の実現を目指しています。 (Source: arXiv cs.AI)</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Newman + k6 + GitHub ActionsによるエンドツーエンドAPIテスト：無料クラウド自動デプロイ付き</title>
+      <link>https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6</link>
+      <guid isPermaLink="false">https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6</guid>
+      <description>[Score: 68] Node.js製APIを対象に、機能テストから負荷テスト、無料クラウドへの自動デプロイまでを繋ぐパイプライン構築が解説されています。 / Postman/Newmanによる機能検証とk6による負荷検証をGitHub Actions上で順次実行するCI/CD設計を提示しています。 / 完全無料枠のツールとサービスを組み合わせ、実戦的な多層テスト環境を効率的に実現する手法です。 (Source: Dev.to)</description>
+      <pubDate>Tue, 15 Dec 2026 15:43:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>文化か数値か？LLMの数学的推論における文化的バイアスと数値的脆弱性の解明</title>
+      <link>https://arxiv.org/abs/2612.19048</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19048</guid>
+      <description>[Score: 68] 大規模言語モデル（LLM）の数学的推論において、問題文の文化的背景と計算自体の脆弱性の影響を分離して評価する研究です。 / 問題に含まれる文化的文脈の違いが推論精度に与えるバイアスと、純粋な数値処理の脆さを独立して分析しています。 / グローバルに利用される推論モデルの公平性と計算の頑健性を両立させるための新たな視点を提供しています。 (Source: arXiv cs.AI)</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ProSGS: 確率論的サブグリッドスケール閉包による時空間乱流の生成</title>
+      <link>https://arxiv.org/abs/2612.19157</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19157</guid>
+      <description>[Score: 65] 流体力学シミュレーションにおける時空間乱流を高精度に再現するための機械学習手法「ProSGS」を提案しています。 / 従来の決定論的手法に代わり、確率論的なサブグリッドスケール閉包モデルを用いることで乱流の不確実性と微細構造をモデル化します。 / 科学技術計算や気象予測など、複雑な流体シミュレーションの高速化と精度向上への応用が期待されます。 (Source: arXiv cs.AI)</description>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>アルゴレイブから量子コンピューティングまで：クリエイティブ・コーディングの可能性</title>
+      <link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</guid>
+      <description>[Score: 58] リアルタイムにコードを書いて音楽や映像を即興生成する「アルゴレイブ」の魅力と創造性を紹介している。 / 計算アーティストのChar Stiles氏を招き、AI時代における表現の差別化と学習のあり方を議論した。 / プロダクト開発の枠にとどまらないコードの表現力や、量子計算など多様な分野を結びつける視点を提案している。 (Source: GitHub Blog)</description>
+      <pubDate>Wed, 09 Dec 2026 18:29:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Principles of Loop Engineering</title>
+      <link>https://jonathannen.com/principles-of-loop-engineering/</link>
+      <guid isPermaLink="false">https://jonathannen.com/principles-of-loop-engineering/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 11:35:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Perplexity: The Browser in the Agent API</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Tue, 15 Dec 2026 15:13:59 +0000</pubDate>
     </item>
   </channel>
 </rss>

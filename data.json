@@ -1,146 +1,76 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T19:05:10.306391+09:00",
-  "total_count": 42,
-  "success_count": 36,
-  "error_count": 6,
+  "generated_at": "2026-12-16T01:09:44.128781+09:00",
+  "total_count": 43,
+  "success_count": 19,
+  "error_count": 24,
   "gemini_model": "gemini-3.8-flash",
   "articles": [
     {
-      "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "published": "2026-12-10T22:01:44+00:00",
-      "summary": "GitHubは2026年5月に発生したデータ持ち出しインシデントの調査を完了し、根本原因と影響範囲を公表しました。\nNxエコシステムを標的としたサプライチェーン攻撃により、従業員環境の悪意あるVS Code拡張機能から認証情報が窃取されました。\n影響を受けた顧客への通知を終え、サードパーティ調査企業と連携して徹底的な再発防止策を進めています。",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "source": "Publickey",
+      "published": "2026-12-13T15:16:27+00:00",
+      "summary": "HashiCorpは社内CIシステムおよびクラウド版Terraform「HCP Terraform」への不正アクセスを検知したと公表しました。\n現時点で署名鍵漏洩や製品改ざんの証拠は確認されていませんが、調査のため一部サービスが停止されています。\nIaCの重要インフラを担う製品群であるため、同社は利用者に対して設定や監視の強化を促しています。",
       "tags": [
-        "GitHub",
-        "サプライチェーン攻撃",
-        "脆弱性"
+        "Terraform",
+        "セキュリティ",
+        "インフラ"
       ],
       "category": "セキュリティ",
       "score": 88,
-      "score_reason": "開発者ツールを狙った深刻なサプライチェーン攻撃の実態とGitHubの対応詳細が明かされており、業界全体への影響度が極めて高いためです。",
+      "score_reason": "世界中のインフラ構築基盤を担う主要ベンダーのCIおよびクラウド環境への侵害であり、サプライチェーンリスクの観点から業界全体への影響度が極めて高いです。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "source": "Zenn",
-      "published": "2026-12-13T15:00:06+00:00",
-      "summary": "Renovateが作成した依存更新PRが原因で週末の約25時間にわたりCIが1,500回以上ループ実行された。\nCIパイプラインに含まれるLLM評価テストがGeminiを約16.5万回呼び出し、週末だけで約15万円のコストが発生した。\n自動化PRやCIでの高コストAPI呼び出しに対する安全策や監視の重要性を示すリアルな失敗事例となっている。",
-      "tags": [
-        "CI/CD",
-        "GitHub Actions",
-        "LLM"
-      ],
-      "category": "バックエンド・インフラ",
-      "score": 85,
-      "score_reason": "CIパイプラインへのLLM組み込みに伴う課金ループの危険性を具体的に示しており、多くの開発現場にとって重要な教訓となるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "gh secureを使って2分でリポジトリのセキュリティを強化する",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "title": "2026年5月のGitHubセキュリティインシデントに関する更新情報",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "source": "GitHub Blog",
-      "published": "2026-12-08T20:06:26+00:00",
-      "summary": "GitHub Security Labが公開した無料のGitHub CLI拡張「gh secure」の紹介。\n公開リポジトリのブランチ保護やDependabot、CodeQLなどの必須セキュリティ設定を一括で適用可能。\n既存のコードを変更することなく、コマンド1つまたは対話形式で迅速に安全性を向上できる。",
+      "published": "2026-12-10T22:01:44+00:00",
+      "summary": "VS Code拡張機能「Nx Console」の改ざんを端緒とするサプライチェーン攻撃の調査結果を公表した。\n悪意ある拡張機能が従業員環境へ自動導入され、認証情報の窃取とデータ流出が発生した経緯を詳述している。\n影響データの精査と対象顧客への通知を完了し、同様の脅威に対する防御体制の強化策を共有している。",
       "tags": [
-        "GitHub",
         "セキュリティ",
-        "GitHub CLI"
+        "サプライチェーン攻撃",
+        "GitHub"
       ],
       "category": "セキュリティ",
-      "score": 85,
-      "score_reason": "多くの開発者が手作業で行っていたセキュリティ設定をコマンド1つで標準化できる極めて実用的なツールであるため。",
+      "score": 88,
+      "score_reason": "広く利用されている開発環境ツールを起点としたサプライチェーン攻撃の重大事例であり、開発現場全体に警鐘を鳴らす影響力の高い情報です。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "M4搭載Mac向けLinuxがVulkan 1.4に対応、Gravity Linuxがアルファ版をリリース",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "source": "Hacker News",
-      "published": "2026-12-13T19:39:58+00:00",
-      "hn_score": 545,
-      "hn_comments": 241,
-      "summary": "M4チップ搭載Mac向けにVulkan 1.4をサポートしたGravity Linuxのアルファ版が公開された。\nディスプレイ出力やThunderboltなどの主要機能が動作検証済みとなっている。\n指紋認証など一部制限事項は残るものの、M4 Mac上でのLinux利用が大きく前進した。",
-      "tags": [
-        "Linux",
-        "Apple Silicon",
-        "Vulkan"
-      ],
-      "category": "ハードウェア・ガジェット",
-      "score": 82,
-      "score_reason": "最新のApple Silicon向けLinux移植においてVulkan 1.4対応や主要I/Oの動作が実現したことは技術的に大きな前進です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "source": "Zenn",
-      "published": "2026-12-13T10:28:48+00:00",
-      "summary": "カウシェにおいてClaude Codeを活用し、リリースのボトルネックだったリグレッションテストをほぼ自動化\n開発全体でもPRの83%がAIレビューでマージされるなどソフトウェアファクトリー化を推進\nテスト仕様の重複排除やOS差分の見直しを行い、人の手による確認工数を劇的に削減した事例",
-      "tags": [
-        "Claude Code",
-        "テスト自動化",
-        "QA"
-      ],
-      "category": "AI・機械学習",
-      "score": 82,
-      "score_reason": "AIコーディングエージェントをQAリグレッションテスト自動化に本格導入した実践的なソフトウェアファクトリー化の知見として価値が高いです。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
-      "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
       "source": "Publickey",
-      "published": "2026-12-08T15:04:14+00:00",
-      "summary": "DatadogはGo言語で開発されたPostgreSQLプロキシ「PG Proxy」をオープンソースとして公開しました。\n従来はPgBouncerやHAProxyなどを個別運用していたプーリングや負荷分散、死活監視を1つに統合します。\nスタンドアロンアプリまたは拡張可能なGoライブラリとして利用可能で、システムの運用負荷低減を実現します。",
+      "published": "2026-12-14T15:32:13+00:00",
+      "summary": "米国の主要3大クラウドが相次いでNATOの制限付き機密情報（NATO RESTRICTED）を扱う承認を取得しました。\n加盟国の防衛組織は各クラウド上で軍事関連業務や物流管理、AIによる分析基盤などの構築が可能となります。\nパブリッククラウドの信頼性とセキュリティ水準が軍事・防衛分野でも正式に認められた形となりました。",
       "tags": [
-        "PostgreSQL",
-        "Go言語",
-        "OSS"
+        "クラウド",
+        "セキュリティ",
+        "防衛"
       ],
       "category": "バックエンド・インフラ",
       "score": 82,
-      "score_reason": "大規模データベース運用の複雑さを大幅に緩和する統合プロキシがOSSとして公開され、実務上の有用性が極めて高いため。",
+      "score_reason": "3大クラウドが揃って国際安全保障組織の機密認定を得たことは、パブリッククラウド基盤のセキュリティ信頼性を示す象徴的な出来事です。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
-      "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
-      "source": "Zenn",
-      "published": "2026-12-13T15:00:05+00:00",
-      "summary": "LLMの出力品質を定量・定性評価する「Eval」の作り方を、スライド生成の業務タスクを題材に実践的に解説している。\n人間がスライドの違和感のある箇所を矩形選択して理由をアノテーションする専用アプリを作成し、評価データを収集した。\n収集したデータから評価器と生成調整用のSkillを構築し、LLM生成スライドの品質を人手作成レベルへと引き上げた。",
-      "tags": [
-        "LLM",
-        "Evals",
-        "アノテーション"
-      ],
-      "category": "AI・機械学習",
-      "score": 80,
-      "score_reason": "抽象的になりがちなLLM評価基盤の構築プロセスを、スライド生成という具体的課題を通じて実践的に体系化しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
       "source": "Publickey",
-      "published": "2026-12-07T15:16:33+00:00",
-      "summary": "SalesforceとOpenAIは連携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。\nChatGPTにヘッドレスSalesforceを組み込み、リアルタイムな顧客コンテキストに基づいた業務ワークフローを実行可能です。\n画面を開くことなく対話型AIエージェントへ顧客動向の確認や見積書作成の指示を行えるようになります。",
+      "published": "2026-12-14T15:29:38+00:00",
+      "summary": "Chromiumベースの主要ブラウザでWebサイトやPWAをボタン1つでインストール可能にするWeb Install APIが実装されました。\nこれまでブラウザ依存だったPWAのインストール導線を、開発者がWebサイト内の任意のUIとして配置できるようになります。\nユーザー体験の向上とPWAの普及を大きく後押しする標準APIの登場となります。",
       "tags": [
-        "OpenAI",
-        "Salesforce",
-        "AIエージェント"
+        "Web Install API",
+        "PWA",
+        "フロントエンド"
       ],
-      "category": "AI・機械学習",
+      "category": "Web・フロントエンド",
       "score": 80,
-      "score_reason": "主要CRMと先端AIエージェントが高度にネイティブ統合され、エンタープライズの業務プロセス刷新に大きな影響を与えるため。",
+      "score_reason": "PWAの導入障壁となっていたインストール動線を大幅に改善し、Webアプリのネイティブ化を加速させる重要な新機能です。",
       "analysis_status": "ok",
       "is_hot": false
     },
@@ -149,441 +79,483 @@
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "source": "GitHub Blog",
       "published": "2026-12-10T01:36:41+00:00",
-      "summary": "GitHubはリポジトリやPR、認証を担う6つのコアデータベースをAzure Central USへ無停止で大規模移行しました。\nこの移行によりプロダクションのMySQLプライマリの約9割がAzure上で稼働し、主要アプリのリクエストの大半を処理しています。\nトラフィック急増に対応するため、Kubernetesクラスタのノード増設やロードバランサーの拡張も実施されました。",
+      "summary": "2026年11月のサービス稼働状況と大規模なAzureインフラ移行の進捗を報告している。\nコアリポジトリやPRを支える重要DBを含む46台のMySQL移行を完了し、Azure上での稼働比率が90%に達した。\nトラフィック急増に対応するため、Kubernetesクラスタのノード拡張やロードバランサーの増強を実施している。",
       "tags": [
         "GitHub",
-        "Azure",
-        "クラウド移行"
+        "クラウド移行",
+        "Kubernetes"
       ],
       "category": "バックエンド・インフラ",
-      "score": 80,
-      "score_reason": "世界最大級の開発プラットフォームにおける大規模データベースとインフラのAzure移行実務が具体的に示されており価値が高いです。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
-      "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-12T22:07:12+00:00",
-      "summary": "非エンジニア出身の新任PdMが、業務のキャッチアップと価値定義にClaude Codeを活用した体験記\n自然言語でリポジトリを横断検索・解読させ、コードが書けなくても仕様把握やモック作成を実現\n単なる時短にとどまらず、思考の壁打ち相手としてPdMの視座や思考深度の向上に寄与したことを報告",
-      "tags": [
-        "Claude Code",
-        "プロダクトマネジメント",
-        "AI活用"
-      ],
-      "category": "AI・機械学習",
       "score": 78,
-      "score_reason": "非エンジニアがAIエージェントを用いてコードベースを理解し、PdM業務を高度化させる具体的なアプローチを示した好例です。",
+      "score_reason": "世界最大級の開発基盤であるGitHubの大規模クラウド移行と高トラフィック対策の現場ノウハウが示された貴重な運用レポートです。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される」米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
-      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
-      "source": "Publickey",
-      "published": "2026-12-09T15:50:49+00:00",
-      "summary": "米ガートナーは2026年以降のソフトウェアエンジニアリング戦略的技術トレンドを発表しました。\nAIの急速な進展によってSDLCが再構築され、生産性向上とガバナンス両立が求められると指摘しています。\nノーコードからプロ向けAIエージェントまで幅広く対応するAIネイティブ基盤などが重要トレンドに挙げられています。",
+      "title": "gh secureを使用して2分でリポジトリを保護する",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "published": "2026-12-08T20:06:26+00:00",
+      "summary": "GitHub公式CLI向け拡張機能「gh secure」が公開され、パブリックリポジトリの主要セキュリティ設定を迅速に有効化可能になりました。\nブランチ保護、Secret scanning、Dependabot、CodeQLスキャンなど必須の5つの保護機能を対話形式で一括設定できます。\nコードを変更せず設定のみを安全に更新でき、ドライラン機能も備えているため、手軽にセキュリティレベルを底上げできます。",
       "tags": [
-        "生成AI",
-        "SDLC",
-        "ガートナー"
-      ],
-      "category": "ビジネス・業界動向",
-      "score": 78,
-      "score_reason": "調査大手ガートナーによる今後のソフトウェアエンジニアリング全体におけるAIの影響とトレンド予測であり、業界の方向性を示す重要度が高いため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "AEO監査：AIがあなたのWebページを引用するかどうかを左右する11のチェック項目",
-      "url": "https://dev.to/codered-engine/an-aeo-audit-the-11-checks-that-decide-whether-an-ai-can-quote-your-page-3d97",
-      "source": "Dev.to",
-      "published": "2026-12-14T09:45:21+00:00",
-      "summary": "AI検索や回答エンジン（AEO/GEO）向けにWebサイトが最適化されているかを評価する11の監査項目を紹介しています。\n主要AIクローラーへのアクセス許可を前提とし、llms.txtの配置やMCPの発見可能性、Markdownでのコンテンツ提供などを評価します。\n100点満点のスコアを通じて、AIエージェントがコンテンツを引用しやすくなる具体的な技術対応がまとめられています。",
-      "tags": [
-        "AEO",
-        "SEO",
-        "生成AI"
-      ],
-      "category": "AI・機械学習",
-      "score": 78,
-      "score_reason": "AI検索エージェントに自社コンテンツを適切に認識・引用させるための具体的な技術要件を網羅した実用的な内容です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "自律的形式化における意味的忠実度の監査：Anthropicによるフェルマーの最終定理のLean機械化からの知見",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00+00:00",
-      "summary": "AIによる数学的定理の自律的な形式化における「意味的忠実度」を評価した論文。\nAnthropicが実施したフェルマーの最終定理のLeanによる機械証明を対象に監査を実施。\n生成された形式的定義が元の数学的主張と正確に一致しているかを検証する枠組みを示す。",
-      "tags": [
-        "Lean",
-        "形式手法",
-        "LLM"
-      ],
-      "category": "AI・機械学習",
-      "score": 78,
-      "score_reason": "AIによる高度な数学・定理証明の自動化における意味の乖離や信頼性課題を明らかにした先進的な研究であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Woolworths Groupからの最新情報：サイバー攻撃への対応状況",
-      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
-      "source": "Hacker News",
-      "published": "2026-12-14T08:18:11+00:00",
-      "hn_score": 13,
-      "hn_comments": 9,
-      "summary": "大手小売Woolworths Groupが犯罪的なサイバー攻撃を受け、顧客保護のため一部システムを停止した。\nオンライン取引は停止しているものの、実店舗の営業やポイントサービスは継続して提供されている。\n政府機関や専門家と連携して調査を進めており、影響範囲の封じ込めと復旧に努めている。",
-      "tags": [
-        "サイバー攻撃",
-        "インシデント対応",
-        "セキュリティ"
+        "GitHub CLI",
+        "DevSecOps",
+        "リポジトリ保護"
       ],
       "category": "セキュリティ",
-      "score": 76,
-      "score_reason": "大手小売インフラを狙った現実のサイバー攻撃事例であり、システム停止などの事業継続上の影響が大きいためです。",
+      "score": 78,
+      "score_reason": "多くの開発者が直面するリポジトリのセキュリティ設定の煩雑さを解消し、即座に実用できる実用性の高いツールであるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "証明付き仮説検定：AIによる保証付き統計的推論",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00+00:00",
-      "summary": "AIが導き出す統計的推論に対して形式的証明を付与する「Proof-carrying」枠組みの提案。\n仮説検定のプロセスにおいて数学的・論理的な証明書を同時に生成して信頼性を担保。\nブラックボックス化しやすいAIの意思決定や推論結果に対する検証可能性と安全性を飛躍的に高める。",
+      "title": "Safariがグローバル・プライバシー・コントロール（GPC）に対応：開発者が今すべきこと",
+      "url": "https://dev.to/dsg319/global-privacy-control-safari-what-developers-should-do-now-35hi",
+      "source": "Dev.to",
+      "published": "2026-12-15T15:42:21+00:00",
+      "summary": "AppleがSafari（iOS/macOS等）においてGlobal Privacy Control（GPC）シグナルの送信サポートを開始しました。\nリクエストヘッダSec-GPCやJavaScript APIを通じてユーザーのデータ共有オプトアウト意思を取得可能です。\nWeb開発者はタグマネージャーや広告トラッキング連携を改修し、法的要件に準拠した制御を行う必要があります。",
       "tags": [
-        "統計的推論",
-        "形式検証",
-        "AI信頼性"
+        "Safari",
+        "プライバシー",
+        "Web標準"
       ],
-      "category": "AI・機械学習",
+      "category": "Web・フロントエンド",
       "score": 76,
-      "score_reason": "AIの統計分析結果に厳密な証明を付与することで、高信頼性が求められる領域でのAI活用を後押しする重要なアプローチであるため。",
+      "score_reason": "シェアの高いSafariがプライバシー制御シグナルに対応したことで、Webサイト側のデータ追跡・広告制御実装に直接的な見直しが迫られます。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "画像版Jevを試してみた【imajev】",
-      "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
-      "source": "Zenn",
-      "published": "2026-12-13T15:00:06+00:00",
-      "summary": "状態と質問から型付きの判断と候補別スコアを返すTypeSafeモデル「Jev」の画像対応版「imajev」を検証した。\n自由文生成を行わず定義済みの選択肢に対する判断とスコアを直接返すことで、処理時間の短縮と後続連携の容易化を図る。\n模擬店舗の画像を用いたテーブル状態分類においてベースモデルのVLMと比較し、高速な推論性能を確認した。",
+      "title": "意思決定エージェントは自らの推論プロセスを開示しなければならない",
+      "url": "https://dev.to/mdshafiuddinshajib/a-decision-agent-must-show-its-work-47i6",
+      "source": "Dev.to",
+      "published": "2026-12-15T15:41:56+00:00",
+      "summary": "意思決定AIエージェントには単なる対話ボット以上の根拠開示と不確実性の明示が不可欠であると論じている。\n入力定義やツール利用を経て、人間が検証可能な引用と確信度を添えて提案するアーキテクチャ設計を示した。\n重要ステップの承認権限は人間が保持し、エージェントが自己承認しない境界設定の重要性を説いている。",
       "tags": [
-        "VLM",
+        "AIエージェント",
         "LLM",
-        "画像認識"
+        ".NET"
       ],
       "category": "AI・機械学習",
       "score": 75,
-      "score_reason": "自由文生成を排して型定義された判断とスコアを高速に得るという、実運用向けAIシステムにおいて実用的なアプローチを検証しているため。",
+      "score_reason": "業務自動化においてAIエージェントの透明性とHuman-in-the-loop設計の要件を整理した実践的な設計論です。",
       "analysis_status": "ok",
       "is_hot": false
+    },
+    {
+      "title": "GitHubセキュリティバグ報奨金プログラムの12年間",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "published": "2026-12-09T17:01:50+00:00",
+      "summary": "GitHubが2014年に開始したセキュリティバグ報奨金プログラムが12年目を迎え、過去の実績と進化を総括しました。\nAIの普及などにより脆弱性報告が増加する中、Wiz社が発見した重大なRCE脆弱性の迅速な修正など過去最高額の報奨金記録を達成しました。\n研究者との連携強化や審査プロセスの刷新を行い、今後もエコシステム全体の保護を継続する方針を示しています。",
+      "tags": [
+        "GitHub",
+        "脆弱性",
+        "バグバウンティ"
+      ],
+      "category": "セキュリティ",
+      "score": 75,
+      "score_reason": "世界最大級の開発プラットフォームにおける脆弱性対応の実績と報奨金運用の知見は、業界全体のセキュリティ向上に大きく寄与するため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "提言: 本番環境の失敗からエージェントが自己進化するためのReflect-Abstract-Integrateアーキテクチャの設計指針",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "本番環境でのAIエージェントの失敗事例を活用して継続的な自己進化を可能にする新たなアーキテクチャを提案するポジションペーパー。\n「内省（Reflect）」「抽象化（Abstract）」「統合（Integrate）」のプロセスを通じ、エラーから得た教訓を自律的に知識化してシステムに再統合する仕組みを提示。\n自律型AIエージェントの信頼性向上と持続的な自律改善に向けた実用的な設計枠組みとして注目される。",
+      "tags": [
+        "AIエージェント",
+        "自己進化",
+        "LLMアーキテクチャ"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "実運用におけるAIエージェントの失敗を糧に継続的改善を行う自己進化アーキテクチャの提示は、今後の自律エージェント運用において高い技術的価値を持つため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+      "source": "Publickey",
+      "published": "2026-12-15T15:08:15+00:00",
+      "summary": "ITRは国内ソフトウェアおよびクラウド市場が2029年に約6兆4200億円規模に達するとの予測を発表しました。\n基幹業務システムのクラウド移行やモダナイゼーション、AI活用に向けたデータ基盤整備が成長を牽引しています。\nセグメント別ではインフラ・運用管理が最大規模を維持しつつ、基幹業務アプリケーションが高い成長を見せています。",
+      "tags": [
+        "クラウド",
+        "市場調査",
+        "SaaS"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 74,
+      "score_reason": "国内企業のクラウド移行やAI投資動向、今後のIT市場成長トレンドを把握する上で有用な市場予測データです。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "CloudGym: AIエージェントは共有クラウドインフラを管理できるか？",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "自律型AIエージェントが共有クラウドインフラの運用・管理を適切に行えるかを検証するための評価環境「CloudGym」を提案しています。\nリソース競合や動的な需要変化が生じる複雑なクラウド環境下でのAIの意思決定能力をベンチマークします。\nクラウド運用の自動化（AIOps）に向け、エージェントの実環境適応力と安全性の限界を検証する基礎となります。",
+      "tags": [
+        "AIエージェント",
+        "クラウドインフラ",
+        "AIOps"
+      ],
+      "category": "AI・機械学習",
+      "score": 74,
+      "score_reason": "自律型AIエージェントによるクラウドインフラ自律運用の実現可能性を客観的に評価する先進的な試みであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "60ミリ秒高速化：Amazon OpenSearch Serviceにおけるシャードオーバーヘッドの解消",
+      "url": "https://dev.to/jon_handler_9bb3e6b4a2fd0/60-ms-faster-fixing-shard-overhead-in-amazon-opensearch-service-1ie5",
+      "source": "Dev.to",
+      "published": "2026-12-15T15:41:57+00:00",
+      "summary": "多数の小さなシャードへクエリが分散することで生じるレイテンシのオーバーヘッドを検証している。\n910個の日次プライマリシャードを9個に集約・再インデックスすることで、軽量パネルで約60msの応答時間短縮を達成した。\nシャード統合によるパフォーマンス向上効果と一部の負荷増大というトレードオフを実データで比較分析している。",
+      "tags": [
+        "OpenSearch",
+        "パフォーマンスチューニング",
+        "データベース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 72,
+      "score_reason": "OpenSearchのシャード設計とクエリレイテンシの関係を実データに基づき検証した、実用的で再現性の高いインフラ改善知見です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "モデル安全性のラストマイル：標的型モデル修復",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "機械学習モデルの安全性確保における最終段階として、特定の問題行動をピンポイントで修正する「標的型モデル修復」を提案しています。\nモデル全体の再トレーニングを行うことなく、有害出力や脆弱性を示す特定箇所を効率的に修正する手法に焦点を当てています。\n実運用環境における迅速かつ低コストなセーフティパッチ適用の実現を目指しています。",
+      "tags": [
+        "AIセーフティ",
+        "モデル修復",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIモデルの再学習コストを抑えつつピンポイントに安全性を改善する実用的なアプローチであり、今後のAI運用で極めて重要になるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Newman + k6 + GitHub ActionsによるエンドツーエンドAPIテスト：無料クラウド自動デプロイ付き",
+      "url": "https://dev.to/laos19/api-testing-de-punta-a-punta-newman-k6-github-actions-con-despliegue-automatico-y-gratuito-en-12f6",
+      "source": "Dev.to",
+      "published": "2026-12-15T15:43:34+00:00",
+      "summary": "Node.js製APIを対象に、機能テストから負荷テスト、無料クラウドへの自動デプロイまでを繋ぐパイプライン構築が解説されています。\nPostman/Newmanによる機能検証とk6による負荷検証をGitHub Actions上で順次実行するCI/CD設計を提示しています。\n完全無料枠のツールとサービスを組み合わせ、実戦的な多層テスト環境を効率的に実現する手法です。",
+      "tags": [
+        "APIテスト",
+        "CI/CD",
+        "k6"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "無料枠ツールを活用した実践的なCI/CDおよびテスト自動化の知見であり、現場開発者にとって高い実用性を持っています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "文化か数値か？LLMの数学的推論における文化的バイアスと数値的脆弱性の解明",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "大規模言語モデル（LLM）の数学的推論において、問題文の文化的背景と計算自体の脆弱性の影響を分離して評価する研究です。\n問題に含まれる文化的文脈の違いが推論精度に与えるバイアスと、純粋な数値処理の脆さを独立して分析しています。\nグローバルに利用される推論モデルの公平性と計算の頑健性を両立させるための新たな視点を提供しています。",
+      "tags": [
+        "LLM",
+        "数学的推論",
+        "AIバイアス"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "LLMの推論における文化依存性と計算能力の本質的な限界を切り分ける試みであり、モデルの公平性・精度向上に寄与するため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ProSGS: 確率論的サブグリッドスケール閉包による時空間乱流の生成",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "流体力学シミュレーションにおける時空間乱流を高精度に再現するための機械学習手法「ProSGS」を提案しています。\n従来の決定論的手法に代わり、確率論的なサブグリッドスケール閉包モデルを用いることで乱流の不確実性と微細構造をモデル化します。\n科学技術計算や気象予測など、複雑な流体シミュレーションの高速化と精度向上への応用が期待されます。",
+      "tags": [
+        "科学技術計算",
+        "流体シミュレーション",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 65,
+      "score_reason": "物理現象シミュレーションにおける機械学習の応用研究として専門性が高く、特定分野の解析精度向上に貢献するため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "アルゴレイブから量子コンピューティングまで：クリエイティブ・コーディングの可能性",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "published": "2026-12-09T18:29:37+00:00",
+      "summary": "リアルタイムにコードを書いて音楽や映像を即興生成する「アルゴレイブ」の魅力と創造性を紹介している。\n計算アーティストのChar Stiles氏を招き、AI時代における表現の差別化と学習のあり方を議論した。\nプロダクト開発の枠にとどまらないコードの表現力や、量子計算など多様な分野を結びつける視点を提案している。",
+      "tags": [
+        "クリエイティブコーディング",
+        "生成AI",
+        "カルチャー"
+      ],
+      "category": "その他",
+      "score": 58,
+      "score_reason": "AI時代のプログラミングにおける創造性や表現の幅を広げるインスピレーションを与える内容ですが、実務的な技術インパクトは中程度です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "published": "2026-12-15T11:35:41+00:00",
+      "hn_score": 291,
+      "hn_comments": 176,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "Hacker News",
+      "published": "2026-12-15T15:13:59+00:00",
+      "hn_score": 17,
+      "hn_comments": 5,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "source": "Hacker News",
+      "published": "2026-12-14T09:21:01+00:00",
+      "hn_score": 75,
+      "hn_comments": 42,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "published": "2026-12-15T00:41:50+00:00",
+      "hn_score": 789,
+      "hn_comments": 370,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "source": "Hacker News",
+      "published": "2026-12-12T21:46:23+00:00",
+      "hn_score": 88,
+      "hn_comments": 27,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "published": "2026-12-14T19:02:44+00:00",
+      "hn_score": 1575,
+      "hn_comments": 1353,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "source": "Hacker News",
+      "published": "2026-12-15T14:54:02+00:00",
+      "hn_score": 11,
+      "hn_comments": 0,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+      "source": "Hacker News",
+      "published": "2026-12-12T16:13:28+00:00",
+      "hn_score": 22,
+      "hn_comments": 0,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "source": "Zenn",
+      "published": "2026-12-15T10:41:22+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
+      "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
+      "source": "Zenn",
+      "published": "2026-12-15T04:00:06+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "プレゼンテーションの自己紹介に意図を持たせる",
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "source": "Zenn",
+      "published": "2026-12-15T03:00:09+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
+      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
+      "source": "Zenn",
+      "published": "2026-12-14T23:05:50+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?",
+      "url": "https://zenn.dev/foxtail88/articles/what-is-new-cgo",
+      "source": "Zenn",
+      "published": "2026-12-14T15:07:49+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
+      "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-14T14:27:57+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "AIを導入しても、チームはなぜ強くならないのか",
+      "url": "https://qiita.com/KYoshiyama/items/cb733806d0dcc7fa306b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-14T22:12:52+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
     },
     {
       "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
       "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
       "published": "2026-12-13T08:08:22+00:00",
-      "summary": "IP確認やDNS伝播、脆弱性情報、補助金検索など現場の日常的な確認作業を集約した無料ツール群を公開\n全7サイトをCloudflareのサーバーレス環境のみで構築し、運用保守コストをほぼゼロに削減\n既存ツールサイトの不満点を解消し、登録不要かつ実務に特化したUI/UXを実現",
-      "tags": [
-        "Cloudflare",
-        "ネットワーク",
-        "個人開発"
-      ],
-      "category": "バックエンド・インフラ",
-      "score": 75,
-      "score_reason": "インフラ担当者の日常作業を効率化する実用ツール群をサーバーレス構成で低コスト運用する優れた開発事例です。",
-      "analysis_status": "ok",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
       "is_hot": false
     },
     {
-      "title": "一般向け暗号技術入門：鍵、手法、そして脅威についての基礎知識",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "Hacker News",
-      "published": "2026-12-10T19:32:50+00:00",
-      "hn_score": 30,
-      "hn_comments": 7,
-      "summary": "AIによる暗号解読への懸念が高まる中、基礎的な暗号用語と仕組みを平易に解説している。\n共通鍵暗号と公開鍵暗号の違いや、AES暗号が量子攻撃に対して持つ耐性について言及した。\n過度な不安を煽るニュースに対し、専門的な議論を理解するための前提知識を提供している。",
-      "tags": [
-        "暗号技術",
-        "セキュリティ",
-        "耐量子暗号"
-      ],
-      "category": "セキュリティ",
-      "score": 74,
-      "score_reason": "AIや量子コンピュータによる脅威が議論される現代において、基礎的な暗号知識を整理した実用的な解説記事です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "工学標準におけるRAGの回答正確性と根拠の出所追跡の分離検証",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00+00:00",
-      "summary": "厳密さが求められる工学標準文書を対象とした検索拡張生成（RAG）の信頼性評価手法。\n回答自体の正しさと参照元文献の正確な対応関係を明確に切り分けて評価するアプローチを提案。\n専門的かつミッションクリティカルなドメインでのRAGのハルシネーション抑制に寄与する。",
-      "tags": [
-        "RAG",
-        "LLM",
-        "信頼性評価"
-      ],
-      "category": "AI・機械学習",
-      "score": 73,
-      "score_reason": "産業用ドメインにおいてRAG導入の最大の障壁となる回答の根拠検証に関する実用的な示唆を提供しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "GitHubセキュリティバグバウンティプログラムの12年間",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "published": "2026-12-09T17:01:50+00:00",
-      "summary": "GitHubのセキュリティ報奨金プログラムが12周年を迎え、2026年の実績とプログラム改編を発表しました。\nAIを活用した脆弱性調査が増える中、Git push処理パイプラインの重大なRCE脆弱性の報告に対し過去最高額の報奨金を支払いました。\n報告受領から2時間以内の検証・修正展開など、迅速な協調的脆弱性開示の成果が強調されています。",
-      "tags": [
-        "GitHub",
-        "バグバウンティ",
-        "脆弱性報奨金"
-      ],
-      "category": "セキュリティ",
-      "score": 72,
-      "score_reason": "長年続く脆弱性報奨金制度の運用実績と、AI時代におけるセキュリティリサーチの動向が示されています。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
-      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
-      "source": "Zenn",
-      "published": "2026-12-13T15:00:36+00:00",
-      "summary": "AIコーディングの浸透に伴いレビューのあり方が再議論される中、前提となるレビュー手法の共通認識の重要性を説く。\n即席のコードチェックからJIS規格で定義されるウォークスルーやインスペクションまで、レビューには多様な種別が存在する。\n議論の噛み合いを防ぐため、文献や規格を踏まえたレビューの目的やプロセスの理解を促している。",
-      "tags": [
-        "コードレビュー",
-        "ソフトウェアテスト",
-        "開発プロセス"
-      ],
-      "category": "ビジネス・業界動向",
-      "score": 70,
-      "score_reason": "AI時代におけるソフトウェア開発プロセスの見直しにあたり、レビュー手法の共通理解を促す実務的に価値の高い知見であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
-      "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順",
+      "url": "https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
-      "published": "2026-12-12T07:38:05+00:00",
-      "summary": "AIの低品質なアウトプット（AI slop）を「中身の無さ」と「好まれない文体」の2種類に分類して考察\n自分しか読まない作業用文章であれば文体の修正指示は最小限にし、トークンコストや作業集中度を優先することを提案\n文体を整える前にプロジェクトの背景や判断基準といったコンテキスト基盤を整える重要性を解説",
-      "tags": [
-        "生成AI",
-        "プロンプトエンジニアリング",
-        "AIエージェント"
-      ],
-      "category": "AI・機械学習",
-      "score": 68,
-      "score_reason": "AI出力の品質管理において、過剰な文体修正によるコスト浪費を避け実用性を優先する実践的な判断基準を提示しています。",
-      "analysis_status": "ok",
+      "published": "2026-12-14T09:17:51+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
       "is_hot": false
     },
     {
-      "title": "TLS 1.3の再テスト時、なぜ2回目の接続にはサーバー証明書が含まれないのか？",
-      "url": "https://dev.to/ge_luo_76e5739a55fb37aa7f/tls-13-fu-ce-shi-wei-shen-mo-di-er-ci-lian-xian-mei-you-si-fu-qi-zheng-shu--5bn0",
-      "source": "Dev.to",
-      "published": "2026-12-14T09:46:04+00:00",
-      "summary": "同じクライアントが短時間で再接続した際、2回目の接続ログでサーバー証明書の署名スキームが空になる現象を分析しています。\nTLS 1.3の仕様（RFC 8446）に基づき、セッションチケットを用いたセッション再開が行われたため証明書送信が省略されたのが原因です。\n証明書更新後の検証では、初回の完全ハンドシェイクとセッション再開を区別して診断する必要性を指摘しています。",
-      "tags": [
-        "TLS1.3",
-        "セッション再開",
-        "セキュリティ検証"
-      ],
-      "category": "セキュリティ",
-      "score": 68,
-      "score_reason": "TLS 1.3のセッション再開機構と証明書ハンドシェイクの仕様を掘り下げ、セキュリティ監査や検証時の見落としやすい落とし穴を示しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "自動トレーディング戦略生成器としてのLLM",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00+00:00",
-      "summary": "大規模言語モデル（LLM）を活用して金融の自動トレーディング戦略を生成する手法に関する研究。\n市場データや財務知識をもとにLLMがアルゴリズム戦略の考案からコード生成までを実行。\n金融取引におけるAI主導の戦略設計の有効性とリスクを包括的に評価している。",
-      "tags": [
-        "LLM",
-        "アルゴリズム取引",
-        "FinTech"
-      ],
-      "category": "AI・機械学習",
-      "score": 68,
-      "score_reason": "金融領域におけるLLMの実用化の可能性を探る興味深い試みであるが、対象ドメインがやや特化しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Wi-FiとBluetoothを活用して覆面パトカーを検知するAndroidアプリ「SØPHIA」",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "source": "Hacker News",
-      "published": "2026-12-10T15:54:36+00:00",
-      "hn_score": 357,
-      "hn_comments": 153,
-      "summary": "SØPHIAはスマートフォンのWi-FiやBluetooth電波を利用して周囲の監視機器を検知するAndroidアプリである。\n車載ルーターやボディカメラなど現代の警察車両が発する各種電子機器の固有信号を識別子と照合して認識する。\n通信の傍受や正確な位置特定は行わないものの、周囲の電波環境を把握して状況認識を高めるツールとして機能する。",
-      "tags": [
-        "Android",
-        "Wi-Fi",
-        "Bluetooth"
-      ],
-      "category": "モバイル",
-      "score": 65,
-      "score_reason": "既存のスマートフォンの通信ハードウェアを活用して周囲の監視デバイスを把握するというユニークなアプローチが興味深いため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "設計書のないシステムを紐解きながら、未経験の新人3人を育成した話",
-      "url": "https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
+      "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "source": "Qiita",
-      "published": "2026-12-11T22:08:15+00:00",
-      "summary": "設計書がなくコードしかない既存システムの引き継ぎと、未経験新人3人の育成を同時に担ったリーダーの記録\nシステムの仕様把握と新人育成を別々にせず、共同で調査を進めることで早期の戦力化を実現\n新人の成長実感とモチベーションを重視し、段階的に難易度を上げて半年後には調査を自走可能に育成",
-      "tags": [
-        "エンジニア育成",
-        "オンボーディング",
-        "レガシーシステム"
-      ],
-      "category": "その他",
-      "score": 65,
-      "score_reason": "ドキュメント不在のレガシー環境において、システム理解と未経験者育成を両立させたマネジメント知見がまとまっています。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "なぜワイルドカードTLS証明書は api.example.com で有効なのに api.eu.example.com で失敗するのか",
-      "url": "https://dev.to/ge_luo_76e5739a55fb37aa7f/why-a-wildcard-tls-certificate-works-for-apiexamplecom-but-fails-for-apieuexamplecom-382k",
-      "source": "Dev.to",
-      "published": "2026-12-14T09:46:41+00:00",
-      "summary": "サービスのエンドポイントを変更した際、同一CAが発行したワイルドカード証明書でホスト名検証エラーが発生する事例を解説しています。\nRFC 9525の規定により、*.example.comのワイルドカードは最左の1ラベル（1階層）にのみ一致します。\napi.eu.example.comのように複数階層となる場合は、明示的なFQDNの追加やサブドメインごとの証明書分割が必要です。",
-      "tags": [
-        "TLS",
-        "SSL証明書",
-        "ネットワーク"
-      ],
-      "category": "セキュリティ",
-      "score": 65,
-      "score_reason": "RFC標準に基づくワイルドカード証明書の適用仕様とトラブルシューティングを具体的に解説しており、実務上のトラブル防止に役立つため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "開発チームの朝会に「雑談する時間」を作ってみた ― 朝の10分間から始めるチームビルディング",
-      "url": "https://qiita.com/kb14s/items/e9e697aa15e107d51c59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-11T22:09:32+00:00",
-      "summary": "リモートワーク中心で業務連絡に偏りがちだった開発チームの朝会に10分間の雑談タイムを導入\nメンバーの人となりや価値観を知る機会を仕組み化し、気軽な相談や意見交換ができる関係性を醸成\n自然発生を待つのではなく施策として運用することで、チームの一体感や心理的安全性を向上",
-      "tags": [
-        "チームビルディング",
-        "朝会",
-        "リモートワーク"
-      ],
-      "category": "その他",
-      "score": 60,
-      "score_reason": "リモート開発組織における雑談の仕組み化を通じたチームビルディングの実践ノウハウとして参考になります。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Canonicalを退職し、ナミビアでオープンソースソフトウェアを支援する計画について",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "source": "Hacker News",
-      "published": "2026-12-13T23:31:19+00:00",
-      "hn_score": 409,
-      "hn_comments": 95,
-      "summary": "Canonicalのドキュメント責任者を務めたエンジニアが退職を発表した。\nCEOであるマーク・シャトルワース氏との面接の思い出や同社での歩みを振り返っている。\n今後はナミビアでのオープンソースソフトウェア支援活動に注力していく計画である。",
-      "tags": [
-        "Canonical",
-        "オープンソース",
-        "キャリア"
-      ],
-      "category": "ビジネス・業界動向",
-      "score": 58,
-      "score_reason": "大手OSS企業幹部の退職と新興国支援という興味深いキャリア選択ですが、技術そのものへの直接的な影響は限定的です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Tron vs TON vs BNB Chain vs EthereumにおけるUSDT送金：各ネットワークの違い",
-      "url": "https://dev.to/strait_exchange/usdt-on-tron-vs-ton-vs-bnb-chain-vs-ethereum-how-the-networks-differ-for-transfers-317",
-      "source": "Dev.to",
-      "published": "2026-12-14T09:46:26+00:00",
-      "summary": "USDTは複数のブロックチェーン上で流通しており、それぞれアドレス形式やガス代の支払い用トークンが異なります。\n異なるネットワーク間の直接送金はできず、クロスチェーンブリッジや取引所を経由する必要があります。\n各チェーンごとにTRXやTONなど手数料用の独自ネイティブトークンを用意しておく重要性を比較解説しています。",
-      "tags": [
-        "USDT",
-        "ブロックチェーン",
-        "暗号資産"
-      ],
-      "category": "その他",
-      "score": 58,
-      "score_reason": "マルチチェーンで流通する主要ステーブルコインの送金仕様やガス代トークンの違いをまとめた実用的な解説であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "スマートリングから睡眠ステージをエクスポートできるか？購入前に確認すべき10分間のチェック",
-      "url": "https://dev.to/rmercer/can-you-export-sleep-stages-from-a-smart-ring-a-ten-minute-check-before-you-commit-1lj6",
-      "source": "Dev.to",
-      "published": "2026-12-14T09:45:45+00:00",
-      "summary": "Oura Ringなどスマートリングのデータ活用においてAPIやエクスポート仕様の事前検証が重要であると指摘しています。\nOuraでは有料メンバーシップがないと最新モデルのAPIアクセスが失われるなど、製品ごとの制限が存在します。\nAndroidのHealth ConnectなどOS連携機能のデータ構造や欠損の扱いも含め、用途に応じた精査が求められます。",
-      "tags": [
-        "スマートリング",
-        "Health Connect",
-        "API"
-      ],
-      "category": "ハードウェア・ガジェット",
-      "score": 55,
-      "score_reason": "ウェアラブル端末の生体データ連携におけるAPI仕様やサブスクリプションの落とし穴を実践的に解説しています。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "正の緩和ポートに対する寄生成分のない3周波数法則",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "source": "arXiv cs.AI",
-      "published": "2026-12-14T05:00:00+00:00",
-      "summary": "ポートベースの物理システムや回路理論における緩和ポートの周波数特性に関する理論的論文。\n寄生成分の影響を受けない3周波数の相互作用に関する物理法則や制約を導出。\n物理モデリングやハードウェア回路設計の基礎理論としての応用が期待される。",
-      "tags": [
-        "回路理論",
-        "システム理論",
-        "物理モデリング"
-      ],
-      "category": "ハードウェア・ガジェット",
-      "score": 52,
-      "score_reason": "数理回路理論としての新規性はあるものの、一般的なITやソフトウェア産業への波及効果は限定的であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Ask HN：今何を作っていますか？（2026年12月版）",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "source": "Hacker News",
-      "published": "2026-12-13T19:58:37+00:00",
-      "hn_score": 278,
-      "hn_comments": 915,
-      "summary": "エンジニアコミュニティで各自が開発中のプロジェクトを持ち寄る恒例のスレッドである。\n貴金属ポートフォリオ管理アプリや世界中のライブカメラを地図上に表示するWebアプリなどが紹介されている。\n個人開発者のリアルな技術選定やプロダクトアイデアが多数共有されている。",
-      "tags": [
-        "Hacker News",
-        "個人開発",
-        "Webアプリ"
-      ],
-      "category": "その他",
-      "score": 50,
-      "score_reason": "コミュニティ内の雑談・プロジェクト共有スレッドであり、業界全体への大きな技術的影響はありません。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々",
-      "url": "https://ascii.jp/elem/000/004/460/4460479/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-14T01:45:38+00:00",
+      "published": "2026-12-14T13:17:31+00:00",
       "summary": "(解析中にエラーが発生しました)",
       "tags": [],
       "category": "その他",
@@ -593,10 +565,10 @@
       "is_hot": false
     },
     {
-      "title": "改めて、AI時代はシャカリキに働かされる時代だなと思った",
-      "url": "https://blog.tinect.jp/?p=91668",
+      "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
+      "url": "https://anond.hatelabo.jp/20261215161418",
       "source": "はてなブックマーク",
-      "published": "2026-12-13T23:23:49+00:00",
+      "published": "2026-12-15T07:31:25+00:00",
       "summary": "(解析中にエラーが発生しました)",
       "tags": [],
       "category": "その他",
@@ -606,10 +578,10 @@
       "is_hot": false
     },
     {
-      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "title": "【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ",
+      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
       "source": "はてなブックマーク",
-      "published": "2026-12-14T04:37:06+00:00",
+      "published": "2026-12-15T08:56:15+00:00",
       "summary": "(解析中にエラーが発生しました)",
       "tags": [],
       "category": "その他",
@@ -619,10 +591,25 @@
       "is_hot": false
     },
     {
-      "title": "サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/14/5987.html",
+      "title": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
+      "url": "https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org",
       "source": "はてなブックマーク",
-      "published": "2026-12-13T21:33:16+00:00",
+      "published": "2026-12-15T07:27:37+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "韓国で大学哲学科の競争率が急上昇、高麗大は113倍に…「食えない学問」がAI時代に再評価 - 内外タイムス",
+      "url": "https://naigaitimes.com/society/589868/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-15T06:38:03+00:00",
       "summary": "(解析中にエラーが発生しました)",
       "tags": [],
       "category": "その他",
@@ -632,10 +619,23 @@
       "is_hot": false
     },
     {
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "title": "プログラミング言語の形式的意味論 集中講義",
+      "url": "https://jij-inc.github.io/study-proglang-202611/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-15T07:34:48+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
       "source": "Publickey",
-      "published": "2026-12-13T15:16:27+00:00",
+      "published": "2026-12-15T15:09:37+00:00",
       "summary": "(解析中にエラーが発生しました)",
       "tags": [],
       "category": "その他",
@@ -645,70 +645,19 @@
       "is_hot": false
     },
     {
-      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
-      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
-      "source": "Publickey",
-      "published": "2026-12-13T15:08:28+00:00",
-      "summary": "(解析中にエラーが発生しました)",
-      "tags": [],
-      "category": "その他",
-      "score": 50,
-      "score_reason": "解析エラー: All retries exhausted",
-      "analysis_status": "error",
-      "is_hot": false
-    },
-    {
-      "title": "アルゴレイブから量子コンピューティングまで広がるクリエイティブコーディング",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub Blog",
-      "published": "2026-12-09T18:29:37+00:00",
-      "summary": "コードをリアルタイムに書いて音楽や映像を作り出すライブイベント「アルゴレイブ」の魅力について対談しています。\n計算機アーティストのChar Stiles氏を招き、AI時代において定型化しがちな創作とコードによる表現の多様性を議論しています。\nアプリ開発に留まらない、量子コンピューティングやAIを取り入れたクリエイティブな学びの姿勢が語られています。",
+      "title": "単身者および既婚者向けネパール所得税・月次TDS計算ツールの開発手法",
+      "url": "https://dev.to/suraj_bhandari_aaa465d8f4/how-i-built-a-nepal-income-tax-monthly-tds-calculator-for-single-and-married-taxpayers-4fii",
+      "source": "Dev.to",
+      "published": "2026-12-15T15:42:01+00:00",
+      "summary": "ネパールにおける複雑な所得税率や各種控除ルールに対応する計算ツールの開発背景を解説している。\n賞与や年金積立、保険料控除、婚姻区分による課税基準額の変動を網羅的に計算可能にした。\n従来のスプレッドシートの手計算による課題を解消し、ブラウザ上で税額の内訳を可視化している。",
       "tags": [
-        "クリエイティブコーディング",
-        "生成AI",
-        "ライブコーディング"
-      ],
-      "category": "その他",
-      "score": 50,
-      "score_reason": "実用的なITニュースというよりはコードを活用したアートや創作文化に関するインタビュー記事です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Show HN：鏡とポータルでレーザーを導くロジックパズルゲーム",
-      "url": "https://lasergrid.app/?from=rd-hn2",
-      "source": "Hacker News",
-      "published": "2026-12-11T15:41:03+00:00",
-      "hn_score": 84,
-      "hn_comments": 45,
-      "summary": "鏡やポータルを使ってレーザーの光路を制御しゴールへ導くブラウザ向けロジックパズルゲーム。\n直感的な操作で光の反射や転送を利用したパズルを解く楽しさを提供している。\nWeb技術を活用して手軽に遊べるインディーゲームとしてコミュニティに公開された。",
-      "tags": [
-        "Webゲーム",
-        "パズルゲーム",
-        "Show HN"
+        "JavaScript",
+        "Web開発",
+        "税制"
       ],
       "category": "Web・フロントエンド",
       "score": 45,
-      "score_reason": "個人開発によるWebベースのパズルゲームの紹介であり、技術的新規性や産業への影響度は限定的です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "古代DNAの解析により現代の犬種は中世まで存在しなかったことが判明",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "source": "Hacker News",
-      "published": "2026-12-11T11:08:44+00:00",
-      "hn_score": 173,
-      "hn_comments": 103,
-      "summary": "19世紀に外見や血統の基準が確立された現代の犬種について、それ以前の形成過程は記録が乏しく謎に包まれていた。\n古代ゲノムの解析研究により、現代の犬種へと続く遺伝的系統の分岐は中世盛期から始まったことが明らかになった。\nダックスフントなどの品種は、公式に確立される数世紀も前からすでに遺伝的に区別されていたことが示されている。",
-      "tags": [
-        "バイオインフォマティクス",
-        "ゲノム解析",
-        "古代DNA"
-      ],
-      "category": "その他",
-      "score": 40,
-      "score_reason": "遺伝子解析技術の成果ではあるものの、IT・ソフトウェア技術との直接的な関連性は限定的であるため。",
+      "score_reason": "特定地域の税制計算に特化したWebツールの実装事例であり、ローカルな有用性はあるものの業界全体への技術的波及効果は限定的です。",
       "analysis_status": "ok",
       "is_hot": false
     }
