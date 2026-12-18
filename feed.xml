@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:32:16 +0000</lastBuildDate>
     <item>
-      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-      <description>[Score: 85] オープンなCPUアーキテクチャであるRISC-Vの命令セットがISO/IEC国際標準として正式に承認された。 / 加盟国による投票において100%の賛成かつコメントなしで承認が可決された。 / 主要テック企業によるエコシステム支援に加え、国際標準化によりプロセッサの採用拡大が加速する見込み。 (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
+      <title>Mistral 5 NanoとFlash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-5/</guid>
+      <description>[Score: 85] Mistral AIがNVIDIAと共同開発したオープンモデルファミリー「Mistral 5」のNanoとFlashを発表しました。 / Nanoは95Bパラメータ（アクティブ7B）で単一のHopper GPUで動作し、フロンティア級の知能を低コストで提供します。 / サイバー防衛や脆弱性修正テストで高い性能を発揮し、悪意あるタスクの拒絶率も業界最高水準を誇ります。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
     </item>
     <item>
-      <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
-      <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</guid>
-      <description>[Score: 80] AWS、Microsoft Azure、Google Cloudの米3大クラウドが相次いでNATOの制限付き機密情報を扱う認証を取得した。 / これにより加盟国の防衛関連機関が3大クラウド上で軍事システムや物流管理、AI分析などを運用可能となった。 / 加盟国間での情報共有基盤の構築など、防衛分野におけるパブリッククラウド活用が本格化する。 (Source: Publickey)</description>
-      <pubDate>Mon, 14 Dec 2026 15:32:13 +0000</pubDate>
+      <title>Magnolia: 欧州で運営される無料の耐量子暗号認証局</title>
+      <link>https://blog.magnolia-ca.eu/hello/</link>
+      <guid isPermaLink="false">https://blog.magnolia-ca.eu/hello/</guid>
+      <description>[Score: 85] Geomys社が、無料のパブリック耐量子暗号認証局（CA）「Magnolia」を欧州で構築中と発表した。 / 耐量子署名のサイズ肥大化に対応するため、ACMEプロトコル経由でマークルツリー証明書（MTC）を発行する。 / 主要ブラウザが支持するMTCを世界中に無償提供することで、Web PKIの耐量子移行を加速させる狙いがある。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 20:30:57 +0000</pubDate>
     </item>
     <item>
-      <title>Claude vs ChatGPT APIコスト比較：月額20ドルの同額プランが覆い隠す真実</title>
-      <link>https://dev.to/metechtech/claude-vs-chatgpt-api-cost-what-the-20-price-tie-hides-3d7f</link>
-      <guid isPermaLink="false">https://dev.to/metechtech/claude-vs-chatgpt-api-cost-what-the-20-price-tie-hides-3d7f</guid>
-      <description>[Score: 75] 個人向けプランが月額20ドルで同額である一方、本番API環境ではトークン単価や運用コストに大きな開きがある。 / 入力トークン費用や長文コンテキスト処理の安定性など、ユースケースごとに実質的な費用対効果が大きく変わる。 / ベンチマーク数値だけでなく実際のワークロードやエージェント構成に合わせたモデル選定が重要である。 (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 02:00:04 +0000</pubDate>
+      <title>1Passwordの自動入力で氏名、メールアドレス、カード番号の一部が漏洩</title>
+      <link>https://www.terra.security/blog/1leak-1password-autofill-leak</link>
+      <guid isPermaLink="false">https://www.terra.security/blog/1leak-1password-autofill-leak</guid>
+      <description>[Score: 84] 1Passwordの拡張機能において、ボールト解除中に訪問したWebページへ個人情報が推測・漏洩する問題が報告されました。 / 非表示のフォーム要素と自動入力候補メニューの高さの変化を利用したサイドチャネル攻撃により情報が抜き取られる仕組みです。 / カード番号や氏名の漏洩は修正されたものの、デフォルト設定では依然としてメールアドレスが漏洩する可能性があると警告されています。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 17:43:42 +0000</pubDate>
     </item>
     <item>
-      <title>日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想</title>
-      <link>https://www.publickey1.jp/blog/26/202964000itr.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/202964000itr.html</guid>
-      <description>[Score: 70] ITRは国内のソフトウェアおよびクラウドサービス市場が2029年には約6兆4000億円に達すると予測した。 / 基幹業務システムのクラウド移行やモダナイゼーション、AI活用に向けたデータ基盤整備が成長を牽引する。 / 市場規模ではインフラ・運用管理が最大を維持しつつ、基幹業務アプリ市場が最も高い成長率を見込んでいる。 (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:08:15 +0000</pubDate>
+      <title>Keycloakにおける認証バイパスおよびアカウント乗っ取りの脆弱性</title>
+      <link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-127227</guid>
+      <description>[Score: 82] オープンソースのアイデンティティ・アクセス管理ソフトウェア「Keycloak」に重大な脆弱性が報告されました。 / この脆弱性を悪用されると、認証機構をバイパスされて不正にアカウントを乗っ取られる恐れがあります。 / 基幹となる認証基盤への攻撃につながるため、導入しているシステムでは迅速な情報確認と対策の適用が推奨されます。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 20:44:55 +0000</pubDate>
     </item>
     <item>
-      <title>last30days: 直近30日間のReddit、X、YouTubeをAIが巡回してリアルな評価順にランキングするツール</title>
-      <link>https://dev.to/sarantoon/last30days-skilthiiaih-ai-ailaan-reddit-x-youtube-ynhlang-30-wan-aelwcchadandabtaamkhncchring-4hmb</link>
-      <guid isPermaLink="false">https://dev.to/sarantoon/last30days-skilthiiaih-ai-ailaan-reddit-x-youtube-ynhlang-30-wan-aelwcchadandabtaamkhncchring-4hmb</guid>
-      <description>[Score: 68] RedditやX、YouTubeなど複数プラットフォームの直近30日の投稿を巡回し、実エンゲージメント順に並べる「last30days」が話題となっている。 / GitHubで8万以上のスターを獲得しており、Pythonスクリプトで動作するエージェント型ソーシャル検索を実現している。 / トピック検索だけでなくトレンド発見機能やJSON出力に対応し、外部スクリプトとの連携も容易に行える。 (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 02:00:04 +0000</pubDate>
+      <title>Cloudflare Workers の OIDC Bindings を試してみる</title>
+      <link>https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</link>
+      <guid isPermaLink="false">https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings</guid>
+      <description>[Score: 80] Cloudflare Workers向けに、コードがトークンを直接保持しない新機能「OIDC Bindings」が発表された。 / プラットフォーム側で外部サービスとのトークン交換や署名を行うため、コードや依存関係経由での漏洩を防止できる。 / AWSやGoogle Cloudなどの主要プロバイダーに対応し、安全でシンプルなマルチクラウド連携を実現する。 (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 16:26:54 +0000</pubDate>
     </item>
     <item>
-      <title>画像生成動画APIのリクエストタイムアウト時、なぜ即座に再実行してはいけないのか？</title>
-      <link>https://dev.to/aiden_0611/tu-sheng-shi-pin-api-qing-qiu-chao-shi-hou-wei-shi-yao-bu-gai-zhi-jie-zhong-pao--5b4e</link>
-      <guid isPermaLink="false">https://dev.to/aiden_0611/tu-sheng-shi-pin-api-qing-qiu-chao-shi-hou-wei-shi-yao-bu-gai-zhi-jie-zhong-pao--5b4e</guid>
-      <description>[Score: 65] 動画生成APIは非同期処理が一般的であり、クライアント側のタイムアウトはサーバー側でのタスク未生成を意味しない。 / 安易に再実行すると同一処理が重複して生成され、二重課金や無駄なリソース消費の原因となる。 / タイムアウト時は即時再送を避け、追跡可能な識別子を保持して非同期ポーリングや冪等性を確認することが推奨される。 (Source: Dev.to)</description>
-      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+      <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+      <link>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</link>
+      <guid isPermaLink="false">https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</guid>
+      <description>[Score: 78] Cloudflare公式の統合MCPサーバーをClaudeに接続し、自然言語でセキュリティ調査を行う手順を解説。 / 2,500以上のAPIを約1,000トークンで扱える「Code Mode」により、AIのコンテキスト消費を大幅に抑制している。 / 複数の管理画面を行き来することなく、1度の質問で不正アクセスの集計やログ分析が完了する。 (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 14:04:30 +0000</pubDate>
     </item>
     <item>
-      <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
-      <link>https://news.ycombinator.com/item?id=50927980</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927980</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 23:44:46 +0000</pubDate>
+      <title>さらばElectron：RuneによるネイティブデスクトップとWeb</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid isPermaLink="false">https://opencode.ai/changelog/v2.6.0</guid>
+      <description>[Score: 76] OpenCodeがデスクトップアプリの基盤をElectronからRust製のRuneへと移行したことを発表しました。 / 起動時のChromium依存を排除し、最大100倍の高速化やメモリ消費量の大幅な削減、インストーラー縮小を達成しました。 / 素のJavaScriptによるプラグイン拡張性やコンテキスト圧縮機能なども強化され、軽快な開発体験を提供します。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
     </item>
     <item>
-      <title>The end of Anna's Archive</title>
-      <link>https://annas-archive.gl/</link>
-      <guid isPermaLink="false">https://annas-archive.gl/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 18:58:40 +0000</pubDate>
+      <title>ローカルLLMのコーディングエージェントを試してみた</title>
+      <link>https://zenn.dev/mediba/articles/bda41840a0f52f</link>
+      <guid isPermaLink="false">https://zenn.dev/mediba/articles/bda41840a0f52f</guid>
+      <description>[Score: 75] Apple Silicon Mac上でOllamaと「Flint-1.1」モデルを用い、ローカルコーディングエージェントを検証した。 / CLIツール「OpenCode」を使い、Go言語でのRESTful APIサーバー実装を自律的に行わせた。 / 要件定義を適切に準備することで、ローカル環境でも設計からテスト実行まで完遂可能であることが示された。 (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 15:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>Own Your Phone</title>
-      <link>https://www.ownyourphone.org/</link>
-      <guid isPermaLink="false">https://www.ownyourphone.org/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 19:58:25 +0000</pubDate>
+      <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
+      <link>https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 75] ヘッドレスCMS「microCMS」と公式MCPサーバーを使い、障害対応手順書を自動起票する仕組みを検証している。 / Claude CodeからMCP経由で直接microCMSへ下書きコンテンツを入稿できる環境を構築した。 / AIの入力と下書きレビュー機能を組み合わせることで、ドキュメント運用の負担軽減を実現している。 (Source: Qiita)</description>
+      <pubDate>Wed, 16 Dec 2026 22:07:30 +0000</pubDate>
     </item>
     <item>
-      <title>Linux privilege escalation on every kernel from v4.20</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
-      <guid isPermaLink="false">https://seclists.org/oss-sec/2026/q4/1214</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+      <title>今すぐLeanを使ってください</title>
+      <link>https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 74] 定理証明支援系言語Leanは高度な数学者だけでなく一般の開発者にも有用であると主張している。 / 設計段階で仕様の矛盾や欠陥を形式検証によって検知し、手戻りを防止する実用例を示している。 / LLMと組み合わせることで数式が苦手でも仕様の正しさを検証できるアプローチを提案している。 (Source: Qiita)</description>
+      <pubDate>Wed, 16 Dec 2026 04:21:51 +0000</pubDate>
     </item>
     <item>
-      <title>Tapping Don't Allow did not stop an app from accessing camera in iOS</title>
-      <link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link>
-      <guid isPermaLink="false">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 19:19:40 +0000</pubDate>
+      <title>カナダ法案C-22の可決は世代を超えた過ちである</title>
+      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
+      <guid isPermaLink="false">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</guid>
+      <description>[Score: 72] カナダ下院において政府による大規模監視や秘密命令の権限を拡大する法案C-22（合法アクセス法）が可決されました。 / 通信事業者に対して利用者の行動や通信履歴の記録を義務付け、永久に非公開とされる命令の発行が可能になります。 / プライバシー擁護団体や専門家は、民主主義を損ない国民全体の個人情報を危機に晒すものとして強く批判しています。 (Source: Hacker News)</description>
+      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
     </item>
     <item>
-      <title>Gemini Live 1 and Gemini Live Duplex 1</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 20:07:25 +0000</pubDate>
+      <title>その個人情報、手放せます。住所を持たずに配送できる設計</title>
+      <link>https://zenn.dev/pandanoir/articles/payment-token-official-name</link>
+      <guid isPermaLink="false">https://zenn.dev/pandanoir/articles/payment-token-official-name</guid>
+      <description>[Score: 72] 決済トークンの仕組みを応用し、EC事業者がユーザーの住所を保持せずに配送を行うアーキテクチャを提案。 / 外部の住所プロバイダに住所を預け、ECサイトは「配送アクションのみ可能なトークン」を扱う設計を論じる。 / 個人情報を「保存しない・取得しない」構成にすることで、万が一のDB漏洩時の被害を根本から最小化できる。 (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 12:46:58 +0000</pubDate>
     </item>
     <item>
-      <title>Upcoming Critical PHP Security Release</title>
-      <link>https://www.php.net/archive/2026.php</link>
-      <guid isPermaLink="false">https://www.php.net/archive/2026.php</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 19:56:01 +0000</pubDate>
+      <title>数学の未解決問題トラッカー「Mathocalypse Tracker」</title>
+      <link>https://defensesindepth.bio/mathocalypse-tracker/</link>
+      <guid isPermaLink="false">https://defensesindepth.bio/mathocalypse-tracker/</guid>
+      <description>[Score: 68] 数学界で最も研究されている100の未解決問題の解決状況を可視化・追跡するトラッカーが公開されました。 / zbMATHの論文言及数をもとに課題を重要度順にランク付けし、公に証明された日付と解決者を記録しています。 / 解決手法を「AI」「人間＋AI」「人間のみ」に分類し、現代の数学研究におけるAIの関与度合いを分析しています。 (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 00:33:39 +0000</pubDate>
     </item>
     <item>
-      <title>Show HN: I'm 80 and built a wisdom playground with AI</title>
-      <link>https://wisdomtable.ai/</link>
-      <guid isPermaLink="false">https://wisdomtable.ai/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 16 Dec 2026 23:02:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
-      <link>https://zenn.dev/bocek/articles/037e2b8c79b53c</link>
-      <guid isPermaLink="false">https://zenn.dev/bocek/articles/037e2b8c79b53c</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 23:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Angular Signal Forms でフォーム送信をシンプルに実装</title>
-      <link>https://zenn.dev/kohets/articles/cf3a0b66670055</link>
-      <guid isPermaLink="false">https://zenn.dev/kohets/articles/cf3a0b66670055</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 22:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした</title>
-      <link>https://zenn.dev/naokimat/articles/31d156a8b7f3fe</link>
-      <guid isPermaLink="false">https://zenn.dev/naokimat/articles/31d156a8b7f3fe</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 21:35:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>今年計算機に使った費用が100万円くらいになってしまった話</title>
-      <link>https://zenn.dev/fufufukakaka/articles/1a58f70c776555</link>
-      <guid isPermaLink="false">https://zenn.dev/fufufukakaka/articles/1a58f70c776555</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 20:22:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた</title>
-      <link>https://zenn.dev/kra8/articles/bc8685bed4e014</link>
-      <guid isPermaLink="false">https://zenn.dev/kra8/articles/bc8685bed4e014</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 16 Dec 2026 13:58:16 +0000</pubDate>
+      <title>Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける</title>
+      <link>https://zenn.dev/mattn/articles/64c542ce84e5db</link>
+      <guid isPermaLink="false">https://zenn.dev/mattn/articles/64c542ce84e5db</guid>
+      <description>[Score: 68] 復活したFly.ioの無料プラン上でNostrリレーを常時稼働させる構成を紹介している。 / 軽量なC++製リレー「cagliostr」とSQLite、Litestreamを単一コンテナで組み合わせている。 / リソース制限や無料枠の条件をクリアしつつ低コストで安定運用する実践的な知見がまとめられている。 (Source: Zenn)</description>
+      <pubDate>Thu, 17 Dec 2026 05:46:12 +0000</pubDate>
     </item>
     <item>
       <title>確信した。「日本人はAIに対する考え方を間違えている」</title>
       <link>https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <description>[Score: 65] 日本の労働生産性の低さは労働時間の長さではなく、生み出す付加価値の低さにあると指摘している。 / AI導入を単なるコスト削減や工期短縮の手段として捉える傾向に警鐘を鳴らしている。 / AIを労働投入量の削減ではなく付加価値の向上に活用すべきだという視点を提示している。 (Source: Qiita)</description>
       <pubDate>Mon, 14 Dec 2026 22:10:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>非エンジニアが「デキるふり」できた n8n × AI活用法</title>
+      <link>https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 62] 非エンジニアがノーコード自動化ツール「n8n」と生成AIを活用してニュース収集基盤を構築した事例である。 / AIに設定方法やプロンプトを相談しながら短時間でSlack通知ワークフローを完成させている。 / プロンプトによるノイズ除外など実務に即した運用の工夫も紹介されている。 (Source: Qiita)</description>
+      <pubDate>Wed, 16 Dec 2026 22:06:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>ヘルシープログラマで振り返るエンジニアの健康習慣</title>
+      <link>https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 55] 書籍『ヘルシープログラマ』を題材に、座りがちなエンジニアの生活習慣を見直す自己診断フローを紹介している。 / AI支援ツール普及で座り作業が増える中、1時間に1回立つ習慣の重要性を説いている。 / 生成AIを健康習慣定着のパーソナルコーチとして活用するための具体的なプロンプト例も掲載している。 (Source: Qiita)</description>
+      <pubDate>Wed, 16 Dec 2026 22:05:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/17/6049.html</link>
+      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/17/6049.html</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 08:19:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium</title>
+      <link>https://hikalium.hatenablog.jp/entry/2026/12/17/180618</link>
+      <guid isPermaLink="false">https://hikalium.hatenablog.jp/entry/2026/12/17/180618</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 09:14:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI駆動開発実践ガイドブック</title>
+      <link>https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</link>
+      <guid isPermaLink="false">https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Thu, 17 Dec 2026 06:08:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
