@@ -1,0 +1,765 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-19T10:13:03.983752+09:00",
+  "total_count": 43,
+  "success_count": 43,
+  "error_count": 0,
+  "gemini_model": "gemini-3.8-flash",
+  "articles": [
+    {
+      "title": "RedisがGitHub侵害を確認：乗っ取られたアカウント経由で署名鍵が露出",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "published": "2026-12-18T20:56:56+00:00",
+      "hn_score": 159,
+      "hn_comments": 60,
+      "summary": "Redis社は従業員の認証情報盗難によりGitHub CIパイプラインが侵害されたと発表しました。\nAPTリポジトリ向けのパッケージ署名鍵が保管された環境に不正アクセスが発生しました。\n同社は直ちに署名鍵をローテーションし、安全なKMS管理へ移行する対処を行いました。",
+      "tags": [
+        "サプライチェーン攻撃",
+        "CI/CD",
+        "セキュリティインシデント"
+      ],
+      "category": "セキュリティ",
+      "score": 92,
+      "score_reason": "世界中で広く使われる主要インフラOSSの公式パッケージ署名鍵が露出した重大なサプライチェーン侵害事例であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "CockroachDBが新バージョンから完全クローズドソースへ移行",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "Hacker News",
+      "published": "2026-12-18T20:50:26+00:00",
+      "hn_score": 196,
+      "hn_comments": 128,
+      "summary": "分散データベースのCockroachDBが次期バージョンよりソース非公開へ方針転換しました。\n従来はソース公開ライセンスを採用していましたが、完全なクローズドソースへと舵を切ります。\nAIの進化により公開コードから脆弱性が急速に突かれるリスクが高まったことを理由に挙げています。",
+      "tags": [
+        "CockroachDB",
+        "オープンソース",
+        "ソフトウェアライセンス"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 88,
+      "score_reason": "有力なオープンソース由来データベースが「AIによる脆弱性探索リスク」を理由にソース非公開化に踏み切った業界的影響の大きいニュースであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "published": "2026-12-10T22:01:44+00:00",
+      "summary": "Nx Console拡張機能の悪意あるバージョンを通じたサプライチェーン攻撃によるデータ流出の調査が完了しました。\n開発者環境から認証情報が窃取された件について影響範囲の特定と対象顧客への通知が行われました。\n根本原因の分析に基づき、同様の脅威を防ぐためのシステム保護策が講じられています。",
+      "tags": [
+        "GitHub",
+        "サプライチェーン攻撃",
+        "脆弱性・セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 88,
+      "score_reason": "大手開発プラットフォームにおけるVS Code拡張機能を通じたサプライチェーン攻撃の実例とその詳細な事後対応であり、業界への影響が大きいため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Muse Glimmer 1.5：ローカル実行可能な30BマルチモーダルAIモデル",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "published": "2026-12-18T21:24:54+00:00",
+      "hn_score": 270,
+      "hn_comments": 93,
+      "summary": "単一のコンシューマーGPUやMacで快適に動作する30Bオープンモデルが発表されました。\n画面認識やツール利用に優れ、セッションを跨ぐ状態維持などエージェント性能に特化しています。\nApache 2.0ライセンスで重みが公開され、vLLMやllama.cppで即座に利用可能です。",
+      "tags": [
+        "LLM",
+        "エージェント",
+        "マルチモーダル"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "個人開発者や一般的なPC環境で高度な自律エージェントをローカル実行できるオープンウェイトモデルとして実用性と波及効果が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Anthropicが開発する形式検証を重視したRust風言語「Rattle」",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T16:42:56+00:00",
+      "summary": "Anthropicが研究プレビューとして公開した、依存型を持つRust風プログラミング言語「Rattle」のリポジトリ。\nLLMがコードの大半を書く時代を見据え、モデルの知能を活用して証明を機械化し、高信頼・高性能なソフトウェア開発を実現することを目指している。\n関数への事前・事後条件の記述や、検証済みバックエンドによる中間表現（MIR）から実行ファイルへのコンパイル機構を備える。",
+      "tags": [
+        "Anthropic",
+        "プログラミング言語",
+        "形式検証"
+      ],
+      "category": "プログラミング言語",
+      "score": 85,
+      "score_reason": "大手AI企業AnthropicがAI時代のコード検証を見据えて設計した新規言語であり、技術的新規性と将来的な影響力が非常に高いため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "source": "Publickey",
+      "published": "2026-12-15T15:09:37+00:00",
+      "summary": "オープンなCPUアーキテクチャ「RISC-V」の命令セットが、ISO/IECの国際標準規格として正式に承認された。\n非特権および特権アーキテクチャの仕様が、加盟国による投票において満場一致の賛成を得て成立した。\n国際標準化によって法的・技術的な信頼性が大幅に高まり、半導体エコシステムでの採用と普及が一段と加速するとみられる。",
+      "tags": [
+        "RISC-V",
+        "CPU",
+        "半導体"
+      ],
+      "category": "ハードウェア・ガジェット",
+      "score": 85,
+      "score_reason": "オープンソースの命令セットが国際標準規格として公認されたことは、半導体・ハードウェア産業全体の将来構造を左右する重要な節目であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHub Copilot Fusionがモデルを選定する仕組みとGitHub Copilot DayのFAQ",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "published": "2026-12-17T23:34:10+00:00",
+      "summary": "GitHub Copilot Dayで寄せられた質問から、最適なモデルを自動選択するCopilot Fusionの仕組みを解説。\nタスクの性質（推論、コード生成、ツール利用等）や各モデルの健全性をリアルタイムに評価して適切なモデルへルーティング。\nコスト予測の維持やコードレビューのファインチューニングなど、Copilot運用の実務的な疑問に回答。",
+      "tags": [
+        "GitHub Copilot",
+        "生成AI",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "開発者向けAIアシスタントの最新動向および動的なマルチモデルルーティング機構に関する重要な知見を提供しています。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "GitHub Copilot Fusionがコーディングエージェントのタスクにおいてエネルギーを節約する仕組み",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "GitHub Copilot Fusionはベンチマークにおいて次点モデルと比べエネルギー消費量を約41%削減しました。\nタスクに応じて複数モデルをオーケストレーションし、効率的なモデルと高精度モデルを組み合わせて処理します。\nこれによりコーディング性能を落とすことなく、コストとエネルギー消費の大幅な削減を実現しています。",
+      "tags": [
+        "GitHub Copilot",
+        "LLM",
+        "省電力技術"
+      ],
+      "category": "AI・機械学習",
+      "score": 85,
+      "score_reason": "AIコーディングエージェントの運用コストおよび環境負荷の削減に直接つながる実用性の高い検証結果であるため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+      "source": "はてなブックマーク",
+      "published": "2026-12-16T05:16:13+00:00",
+      "summary": "NTTドコモビジネスが、ネットワークやクラウド運用の自律化に向けてAIエージェント用の「世界モデル」基盤Cogniumを開発した。\nLLMエージェントが抱える「判断根拠の欠如」「知識の分散」「行動結果が読めない」という3つの課題に対処するため、操作前に影響をシミュレーションできる環境を提供する。\n実機から取得した事実データのみを記録する独立層として設計され、MCP等のプロトコルを通じてエージェントに正確な状態を提供する。",
+      "tags": [
+        "AIエージェント",
+        "世界モデル",
+        "インフラ自動化"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "ITインフラ運用の自律化におけるLLMのハルシネーション対策として、世界モデルを活用した実践的なアーキテクチャを示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "evalsを活用してGitHub Copilotをより効果的に使う方法",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "published": "2026-12-16T17:31:44+00:00",
+      "summary": "GitHub Copilotで反復タスクを自動化する「スキル」の品質を担保するための評価（evals）手法を解説。\n入力や利用モデルの違いによる出力のブレを検証し、期待する結果とのギャップを特定して改善するサイクルを構築。\n対話形式または専用Canvasを用いてevalを作成・実行し、最適なモデル選定に役立てる実践ステップを提示。",
+      "tags": [
+        "GitHub Copilot",
+        "LLM評価",
+        "プロンプトエンジニアリング"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "LLMを活用したワークフローの品質を客観的に評価・改善する実践手法として実用性が高い内容です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "RTX 3090単体でMistral 5 Nano (95B) を107.9 tok/sで動作させる最適化",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "Hacker News",
+      "published": "2026-12-18T19:57:18+00:00",
+      "hn_score": 196,
+      "hn_comments": 72,
+      "summary": "95B規模の大規模モデルを単一のRTX 3090で超高速に推論する手法が公開されました。\nllama.cpp向けのパッチにより、低ビット量子化と投機的デコーディングを併用しています。\nコンシューマー向けGPU環境における大容量モデルの実行効率を飛躍的に向上させました。",
+      "tags": [
+        "llama.cpp",
+        "量子化",
+        "GPU推論"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "家庭用ハイエンドGPU1枚で95B級LLMを実用的な速度でローカル推論可能にする技術的工夫が極めて有用であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "source": "Zenn",
+      "published": "2026-12-18T08:03:09+00:00",
+      "summary": "Claude Codeの新機能「Projects」を導入し、開発環境をローカルターミナルからクラウド完結型へと移行した実践レポート。\n親となるコーディネーターClaudeが複数の並列スレッドにタスクを振り分けることで、マシンリソースを消費せず安全に並行開発が行える。\nスレッド間で作業メモや設定を共有できるようになり、複数リポジトリを横断する開発作業の効率が大幅に向上した。",
+      "tags": [
+        "Claude Code",
+        "AI駆動開発",
+        "開発環境"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "自律型AIエージェントの本格的な並列クラウド運用事例であり、今後のソフトウェアエンジニアリングワークフローの方向性を示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHub Appsがワークフローの認証情報としてGitHub Actionsを信頼可能に",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-18T19:31:57+00:00",
+      "summary": "GitHubは、GitHub AppsがGitHub Actionsワークフローをフェデレーション認証情報として信頼するワークロードID連携のパブリックプレビューを開始した。\n信頼されたワークフローのOIDCトークンをアクセストークンと交換可能にすることで、静的な秘密鍵の保存やローテーションが不要になる。\nまずは組織内限定のプライベートGitHub Appsと同一組織内のActionsワークフローを対象に提供され、認証情報の漏洩リスク低減と管理の簡素化を実現する。",
+      "tags": [
+        "GitHub",
+        "GitHub Actions",
+        "CI/CD"
+      ],
+      "category": "セキュリティ",
+      "score": 80,
+      "score_reason": "GitHub Appsのシークレット管理の手間と漏洩リスクを大幅に削減するOIDCベースの重要なセキュリティ機能強化であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Code ScanningへのカスタムCodeQLクエリの追加",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "GitHubの静的コード解析機能「Code Scanning」においてカスタムCodeQLクエリを導入する手順を解説。\nデフォルト設定では検知できないプロジェクト固有のバグや脆弱性パターンを検出するための高度な設定方法を紹介。\nExiv2やPyPIの実例を交えながら、CodeQLデータベースを利用した継続的なセキュリティ担保の仕組みを提示。",
+      "tags": [
+        "CodeQL",
+        "GitHub Actions",
+        "セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 80,
+      "score_reason": "オープンソースや企業リポジトリのセキュリティ自動化を深める実践的かつ有用な公式ガイドです。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Agent Arena：AI評価のための大規模ランダム化比較試験",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-18T05:00:00+00:00",
+      "summary": "AIエージェントの能力を厳密に評価するための大規模ランダム化比較試験（RCT）プラットフォームを提案します。\n動的かつ複雑な環境において複数のエージェント性能を公平に比較・検証する仕組みを提供します。\n従来の固定ベンチマークの限界を克服し、実践的なエージェント評価基準の確立を目指します。",
+      "tags": [
+        "AI評価",
+        "AIエージェント",
+        "ベンチマーク"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "急速に進化するAIエージェントの性能を客観的かつ大規模に比較評価するための新たな手法・基盤を提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Anthropicの形式検証済みRattleパーサーに潜む3つのバグ",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "published": "2026-12-18T23:17:24+00:00",
+      "hn_score": 179,
+      "hn_comments": 41,
+      "summary": "Anthropicが公開した検証済み言語Rattleのパーサーにバグが存在することが判明しました。\nパーサー実装自体は形式証明通りであるものの、仕様側の定義が意図と乖離していたことが原因です。\n形式検証を行っても仕様自体の不備は防げないという教訓的な実例となっています。",
+      "tags": [
+        "形式手法",
+        "プログラミング言語",
+        "コンパイラ"
+      ],
+      "category": "プログラミング言語",
+      "score": 78,
+      "score_reason": "形式検証されたソフトウェアでも仕様記述の誤りによってバグが生じるという興味深い実例であり、言語設計や検証技術に示唆を与えるため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "source": "Zenn",
+      "published": "2026-12-18T04:25:45+00:00",
+      "summary": "AIを活用した開発において情報過多と高並列タスクにより増大するエンジニアの「認知負荷」を下げるための実践手法が紹介されている。\nAIの生成出力を人間が直読せずAIプロキシを介して必要な要点のみを抽出し、敵対的な視点でのE2Eテストでデッドロックなどを早期検出させる。\n深掘りするテーマを絞り込んでマルチタスクによる疲弊を防ぐなど、現実的なAI共存ノウハウがまとめられている。",
+      "tags": [
+        "AI駆動開発",
+        "生産性",
+        "ソフトウェアテスト"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AI導入現場で顕在化しつつある認知負荷・コンテキストスイッチの増大という実務課題に対し、具体的で再現性の高い対処法を提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+      "url": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T16:47:57+00:00",
+      "summary": "GitHub Copilot in the cloudにdotfilesリポジトリ経由で個人用カスタムスキルやエージェントを持ち込める新機能の解説です。\n従来は端末ローカルに閉じられていた設定をクラウドセッション間でも統一して利用可能になりました。\n設定手順、同期の仕組み、Enterprise環境における注意点などが具体的に整理されています。",
+      "tags": [
+        "GitHub Copilot",
+        "dotfiles",
+        "生成AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "開発者の個人設定をクラウド環境にシームレスに同期できる待望の機能であり、開発体験を大きく向上させる実用的な情報です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+      "source": "Publickey",
+      "published": "2026-12-16T15:26:27+00:00",
+      "summary": "HashiCorpは不正アクセスの疑いにより一時停止していた「HCP Terraform」やソフトウェア提供サービスを再開した。\n社内CIシステム等への侵入調査を実施した結果、署名鍵の漏洩や不正なリリース、リポジトリの改ざんは確認されなかった。\nインフラ自動化の要となる主要クラウドサービスと提供バイナリの安全性が確認され、全面復旧に至った。",
+      "tags": [
+        "Terraform",
+        "セキュリティ",
+        "クラウド"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "クラウドインフラ管理で極めて広く使われているIaCサービスの不正アクセス疑いと安全確認の報告であり、業界への影響が大きいため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "アシスタントから協働者へ：エンタープライズにおけるAIエージェント",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-18T05:00:00+00:00",
+      "summary": "企業内におけるAIの役割が単なる補助ツールからチームの一員（協働者）へと進化する動向を分析しています。\n業務プロセスへの自律型AIエージェントの統合手法や組織構造への影響を論述しています。\nエンタープライズ領域でのAIエージェント導入に向けた課題とベストプラクティスを提示します。",
+      "tags": [
+        "AIエージェント",
+        "エンタープライズ",
+        "業務自動化"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "AIエージェントの企業導入が急速に進む中、組織や業務フローへの影響を体系的に論じた実用価値の高いテーマであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "経験は根拠にあらず：臨床診断エージェントのための根拠主導型メモリに向けて",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-18T05:00:00+00:00",
+      "summary": "臨床診断を行うAIエージェントにおいて、過去の経験と検証可能な医学的根拠を明確に区別する重要性を提示している。\n誤った対話履歴やバイアスに惑わされず、信頼性の高いエビデンスに基づいて判断を下す新しいメモリ機構を提案する。\n医療AIにおけるハルシネーションの抑制と説明可能性・信頼性の向上に大きく寄与するアプローチである。",
+      "tags": [
+        "医療AI",
+        "LLMエージェント",
+        "外部メモリ"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "高い信頼性と根拠が求められる医療診断AIにおいて、メモリ管理とエビデンス照合を改善する重要度の高い研究であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "source": "Publickey",
+      "published": "2026-12-17T15:14:45+00:00",
+      "summary": "ホスティングサービスのRailwayが、静的Webサイトを無料でホスティングできる新サービス「Railway Websites」を発表した。\nグローバルなRailway CDN経由で配信され、帯域幅やリクエスト数に関係なく無料で利用可能となっている。\nNext.jsやAstroなど主要フレームワークに対応し、ビルド結果に応じて静的サイトは無料、コンピュートが必要な動的処理のみ課金される。",
+      "tags": [
+        "Railway",
+        "ホスティング",
+        "CDN"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 76,
+      "score_reason": "主要なPaaSであるRailwayがフロントエンド/静的ホスティング市場に無料枠で参入し、開発者のインフラ選択肢を広げるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "source": "Zenn",
+      "published": "2026-12-18T08:40:17+00:00",
+      "summary": "AIが生成したコードの品質と正当性を保証する手段として、定理証明支援系言語「Lean」を学ぶためのエンジニア向け入門書。\n従来のユニットテストの限界に対し、依存型システムを活用して配列境界チェックや認可ロジックの厳密な数学的証明を扱う。\nAIに証明作成を依頼する際のレビュー観点など、AI駆動開発時代を見据えた形式手法の活用法を提示している。",
+      "tags": [
+        "Lean",
+        "形式検証",
+        "AI駆動開発"
+      ],
+      "category": "プログラミング言語",
+      "score": 75,
+      "score_reason": "AI生成コードの信頼性担保という現代的課題に対し、形式検証・定理証明という高度なアプローチを実務エンジニア向けに橋渡ししているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "source": "Zenn",
+      "published": "2026-12-18T03:00:06+00:00",
+      "summary": "Amazon Linux 2のサポート終了に伴い、EC2で運用されていた複数の踏み台サーバーをECS Fargateに移行した事例です。\n接続方式をSSHからAWS CLIとSSMプラグインに刷新し、Ansibleの実行環境を踏み台から分離してセキュリティを向上させました。\n事前アンケートで実態を把握し、コンテナ化によるステートレスな運用を実現しています。",
+      "tags": [
+        "AWS",
+        "ECS",
+        "Fargate"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 75,
+      "score_reason": "OSサポート終了を契機とした踏み台基盤のコンテナ化・セキュリティ向上という、多くのインフラ現場で参考になる実践的ノウハウです。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "source": "Publickey",
+      "published": "2026-12-16T15:28:18+00:00",
+      "summary": "GitHubはプルリクエストの理解を助ける新機能「Pull request artifacts」のパブリックプレビューを開始した。\nコードの差分やテキスト説明に加え、コミットに紐づくMarkdownやHTMLレポート、UI変更前後の比較画像などを添付できる。\n視覚的なエビデンスを直接共有可能にすることで、レビュー作業の大幅な効率化と精度向上が期待される。",
+      "tags": [
+        "GitHub",
+        "Git",
+        "開発ツール"
+      ],
+      "category": "その他",
+      "score": 75,
+      "score_reason": "日常的に行われるコードレビューの体験を向上させ、多くのソフトウェア開発チームの生産性に直結する実用的な新機能であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "サンプリング下における高信頼なアクティベーション・ステアリング",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-18T05:00:00+00:00",
+      "summary": "LLMの出力や挙動を内部活性値の操作（アクティベーション・ステアリング）により制御する手法を研究しています。\n確率的サンプリング環境下でも安定して効果を発揮する信頼性の高いステアリング手法を提案します。\nモデルの安全性向上や意図通りの生成誘導に向けた基盤技術としての応用が期待されます。",
+      "tags": [
+        "LLM",
+        "アクティベーション・ステアリング",
+        "AIアライメント"
+      ],
+      "category": "AI・機械学習",
+      "score": 74,
+      "score_reason": "サンプリング時のLLM挙動制御というAIの安全性および解釈性向上に直結する重要な技術研究であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+      "url": "https://anond.hatelabo.jp/20261205023035",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T13:18:03+00:00",
+      "summary": "生成AI「Claude」へのわずか8行の指示をもとに、約4時間で制作・公開された人生シミュレーションゲーム『80億分の1』のヒット経緯が語られている。\n広告費ゼロながら、韓国のThreadsから始まり配信者の実況配信を経て日本のSNSへと波及し、ピーク時には同時接続12万人に達した。\nAIを活用した爆速リリースと、ユーザーが自分事として受け取れるシンプルな「引き算の設計」が成功要因として分析されている。",
+      "tags": [
+        "生成AI",
+        "Claude",
+        "個人開発"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "生成AIを活用した個人開発の超高速プロトタイピングと世界的バイラル展開の成功事例として示唆に富むため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHubでトレンドの「Skills」だが、ラストワンマイルを実行するのは誰なのか？",
+      "url": "https://dev.to/fenju_fu/skills-are-trending-on-github-but-who-executes-the-last-mile-1bbg",
+      "source": "Dev.to",
+      "published": "2026-12-19T01:00:11+00:00",
+      "summary": "GitHubトレンドでAIエージェントの機能単位である「Skills」関連リポジトリが急増し人気を集めている。\n一方で、社内システムへの入力や承認処理といった実務の「ラストワンマイル」は依然として人間の手作業に残されている。\nこのギャップを埋めるため、AIエージェント主導でデスクトップやWeb操作を実行するエージェントネイティブなRPAツールが注目されている。",
+      "tags": [
+        "AIエージェント",
+        "RPA",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "AIエージェントの実務適用におけるボトルネックを指摘し、RPAと組み合わせた次世代の自動化アプローチを提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Rustでホットリロードを実現する仕組みを追う",
+      "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+      "source": "Zenn",
+      "published": "2026-12-18T09:40:47+00:00",
+      "summary": "Rustの長いコンパイル時間を回避するために動的ライブラリを用いたホットリロードを実現するツール「hot_lib_reloader」が解説されている。\nコードを共有ライブラリとして分離し、実行時に動的に再読み込みを行うことでプロセスを落とさずに変更を反映できる。\n関数シグネチャの変更時における制約など、ホットリロードが適用できないケースとその内部動作メカニズムが検証されている。",
+      "tags": [
+        "Rust",
+        "ホットリロード",
+        "コンパイラ"
+      ],
+      "category": "プログラミング言語",
+      "score": 70,
+      "score_reason": "Rust最大の課題の一つであるコンパイル待ち時間を劇的に短縮するアプローチと低レイヤの仕組みを丁寧に紐解いているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
+      "url": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-17T09:44:44+00:00",
+      "summary": "構成管理OSS「Exastro IT Automation」のAIアシスタントを用いてAnsible変数のパラメータシートを自動作成する手順を解説しています。\n変数の型判定や代入値登録をAIが根拠付きで提示し、人間が確認・選択することで設計ミスを防ぎます。\n作成前の事前検証とドライランを組み合わせ、工数のかかるパラメータシートの作り直しを削減できます。",
+      "tags": [
+        "Exastro",
+        "Ansible",
+        "生成AI"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 70,
+      "score_reason": "IaC運用における設定パラメータ設計の手間や手戻りをAIで効率化する実践的な手法が示されています。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-17T14:01:23+00:00",
+      "summary": "IPAと内閣官房国家サイバー統括室が、2026年度の年末年始休暇に向けたセキュリティ対策の注意喚起を発表した。\n長期休暇中はシステム管理者の不在などによりインシデントへの対応が遅れ、被害が拡大する恐れがあるため警戒を促している。\n脆弱性を悪用した標的調査や侵入においてAIが悪用される事例が増加していることなどを受け、事前の対策徹底を呼びかけている。",
+      "tags": [
+        "IPA",
+        "サイバーセキュリティ",
+        "インシデント対策"
+      ],
+      "category": "セキュリティ",
+      "score": 70,
+      "score_reason": "年末年始のセキュリティ体制強化に向けた公的機関の重要勧告であり、企業のシステム運用において必須の確認事項であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
+      "url": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-17T22:14:12+00:00",
+      "summary": "機械学習を用いた自作の競馬予測モデルがオッズ（市場予測）の精度に及ばない理由を検証した記事です。\n「AI普及で近年オッズがより正確になったのか」という疑問を検証するため、JRAの過去40年分・約13万レースのデータを分析しました。\nオッズから算出した勝率と実際の着順を照合し、集団的知性としてのオッズの予測精度の推移を調査しています。",
+      "tags": [
+        "機械学習",
+        "データ分析",
+        "Python"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "長期間の膨大なデータを扱ったデータ分析の実践例として面白く、市場予測と独自モデルの比較分析が論理的です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+      "source": "Publickey",
+      "published": "2026-12-15T15:08:15+00:00",
+      "summary": "調査会社のITRは、国内ソフトウェアおよびクラウドサービス市場が2029年に約6兆4200億円規模に達するとの予測を発表した。\nインフラ・運用管理市場がAI向け計算資源やクラウド移行の需要増を背景に最大規模を維持する見通しである。\nまた、ERP等のモダナイゼーション推進により、基幹業務アプリケーション分野が最も高い成長率を記録すると予測されている。",
+      "tags": [
+        "クラウド",
+        "ERP",
+        "市場予測"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "国内企業のDX投資動向やAI活用に伴うクラウド基盤の拡大見通しを示す有用なマクロデータであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Swarmholler：Anna's Archiveなどの書籍・論文カタログをオフライン検索できるツール",
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "Hacker News",
+      "published": "2026-12-18T18:04:36+00:00",
+      "hn_score": 194,
+      "hn_comments": 12,
+      "summary": "Anna's ArchiveやProject Gutenbergなどの膨大なカタログをオフラインで検索できるローカル検索エンジンが公開された。\nDuckDBとSQLite FTS5を活用して数千万件のメタデータをコンパクトなデータベースに構築し、高速に全文検索を行う。\nDOIによる論文のオープンアクセスPDF取得やTorrentピースの検証・ダウンロード機能も備えている。",
+      "tags": [
+        "SQLite",
+        "DuckDB",
+        "検索エンジン"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 65,
+      "score_reason": "大量の書誌データをローカル環境で効率的にインデックス化・検索する軽量なデータパイプラインの実用的な実装例となっているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
+      "url": "https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T07:08:58+00:00",
+      "summary": "個人経営飲食店のアレルギー情報不足を解決するために個人で情報提供サービスを開発した記録です。\n開発を進める中で飲食店の法的義務の範囲や、調理過程での混入（コンタミネーション）リスクの存在を認識しました。\n誤情報が健康被害に直結する責任の重さから、公開を躊躇した葛藤と学びが語られています。",
+      "tags": [
+        "個人開発",
+        "アレルギー",
+        "リスク管理"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "個人開発において技術面だけでなく法規制や実害リスクを考慮することの重要性を示す啓発的な事例です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "S3ファイルをダウンロードさせずにブラウザ上でプレビュー表示する方法",
+      "url": "https://dev.to/opndrive/preview-s3-files-in-the-browser-instead-of-downloading-them-3kkg",
+      "source": "Dev.to",
+      "published": "2026-12-19T01:00:08+00:00",
+      "summary": "S3や互換オブジェクトストレージ上のファイルを強制ダウンロードさせず、ブラウザ内でプレビュー表示する設定手法を解説している。\nブラウザ表示の成否はレスポンスヘッダーの「Content-Type」と「Content-Disposition」の設定に依存する。\nMIMEタイプを正しく指定し、inline表示を指定することでPDFや画像などを意図通りインライン展開できる。",
+      "tags": [
+        "Amazon S3",
+        "AWS",
+        "HTTP"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 62,
+      "score_reason": "クラウドストレージを用いたWebアプリケーション開発で頻出する挙動トラブルに対処するための実践的なTipsであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "医薬品安全性監視における重複報告の2段階判定のための確率準拠手法：アルゴリズムの開発と検証",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-18T05:00:00+00:00",
+      "summary": "ファーマコビジランス（医薬品安全性監視）における重複報告を判定する新しい確率ベースのアルゴリズムです。\n疑わしい報告の第2段階判定を精緻化することで、安全性データの品質向上を目指します。\n検証を通じてアルゴリズムの信頼性を実証し、医療データ解析の自動化・効率化に寄与します。",
+      "tags": [
+        "医療AI",
+        "データ品質",
+        "アルゴリズム"
+      ],
+      "category": "AI・機械学習",
+      "score": 62,
+      "score_reason": "医療安全性監視という特定領域における重複データ検出の精度向上に寄与する研究であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Anna's ArchiveのTorrentスウォーム健全性ダッシュボード「ATor」",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "Hacker News",
+      "published": "2026-12-18T18:06:01+00:00",
+      "hn_score": 846,
+      "hn_comments": 272,
+      "summary": "書籍アーカイブAnna's Archiveのスウォーム状態を可視化するダッシュボードが公開されました。\nシーダーが激減して消失危機にあるTorrentを優先度順に検出し、救援を促します。\nユーザーは空き容量に応じてマグネットリンクを取得し、分散保存に貢献できます。",
+      "tags": [
+        "BitTorrent",
+        "P2P",
+        "デジタルアーカイブ"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "デジタルデータの長期分散保管を支援する有益な取り組みですが、コミュニティ主導のニッチなツールにとどまるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "0msで読み込める一意解のSkyscraper＆Star Battleパズル1,000問の構築手法",
+      "url": "https://dev.to/jeon_pilgoo_e3b2c5df94af8/building-1000-unique-solution-skyscraper-star-battle-puzzles-that-load-in-0ms-1bpg",
+      "source": "Dev.to",
+      "published": "2026-12-19T01:00:05+00:00",
+      "summary": "SkyscraperとStar Battleパズルの一意解を持つ1,000ステージを高速かつクリーンに生成するアルゴリズムの工夫を解説。\n解の探索上限を2つに制限することで6×6パズルの生成を数ミリ秒で完了させ、シャード化されたJSONによる遅延読み込みを実現。\n初期バンドルサイズを極小に保ちつつ、ステージ遷移を瞬時に行うWebゲームの実装テクニックを紹介。",
+      "tags": [
+        "アルゴリズム",
+        "Web開発",
+        "パズル生成"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 55,
+      "score_reason": "パズル生成アルゴリズムの効率化やWebでの軽量配信に関する実践的な知見ですが、用途が特定領域に限られます。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+      "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-17T07:26:54+00:00",
+      "summary": "シマウマの縞模様がバーコードリーダーで読み取れるかを検証したユニークなネタ記事です。\nCOCOデータセットのシマウマ画像4,639頭分を切り出し、zxing-cppを用いて様々な角度や二値化条件で16万回以上試行しました。\n結果は0件ヒットであり、バーコードの規格上の余白（クワイエットゾーン）不足などが要因と分析しています。",
+      "tags": [
+        "画像認識",
+        "Python",
+        "zxing-cpp"
+      ],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "実用性はないものの、既存データセットとバーコード解析ライブラリを組み合わせたユーモア溢れる検証です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ゲームレポートのアーカイブ：テンプレート制御を損なわずに復号済みPDFのコピーを検証する",
+      "url": "https://dev.to/nielschristensen4981/gaming-report-archives-verifying-decrypted-pdf-copies-without-losing-template-control-4fom",
+      "source": "Dev.to",
+      "published": "2026-12-19T01:00:02+00:00",
+      "summary": "ゲームレポートのアーカイブにおいて、承認された復号処理と出力PDFの整合性を担保するワークフローを提示。\n単なるHTTPステータスコードやパスワード照合に頼らず、sha256やページ数などのメタデータでアーティファクトを検証。\n原本の不変性を維持しつつテンプレートの取り違えや破損を防ぐバックエンド設計パターンを解説。",
+      "tags": [
+        "PDF",
+        "データ検証",
+        "バックエンド"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 50,
+      "score_reason": "ドキュメントアーカイブ処理における整合性検証の堅実な設計パターンですが、一般的な影響度は限定的です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GTA VIがLinux上で30 FPSでプレイ可能に",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "Hacker News",
+      "published": "2026-12-18T21:47:17+00:00",
+      "hn_score": 193,
+      "hn_comments": 155,
+      "summary": "リークされたGTA VIのXbox SeriesビルドをPCやLinuxへ移植・動作させる試みを追跡するコミュニティプロジェクトが立ち上がった。\n動作状況を段階的に評価し、中スペックPCで30fps動作させることを目指す基準を設けている。\n現時点では完全にプレイ可能な段階ではなく、法的な動向やクラッシュ対策などをコミュニティ主導で検証している。",
+      "tags": [
+        "Linux",
+        "ゲーム開発",
+        "リバースエンジニアリング"
+      ],
+      "category": "その他",
+      "score": 45,
+      "score_reason": "リークデータに基づくグレーなコミュニティ検証プロジェクトであり、技術的な興味深さはあるものの正規の開発環境への影響は限定的であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "会議でサブ画面を使うなら共有前にWindowsキー + Pを確認しよう（Windows 11）",
+      "url": "https://dev.to/madobecraft/using-a-second-screen-in-a-meeting-check-windows-key-p-before-you-share-windows-11-2m4m",
+      "source": "Dev.to",
+      "published": "2026-12-19T01:00:00+00:00",
+      "summary": "Windows 11の画面共有時に「Windowsキー + P」を活用して複製と拡張を適切に切り替える方法を解説。\n意図しない画面情報の共有を防ぐためのディスプレイ識別や配置設定の手順を紹介。\nウルトラワイドモニター向けに16:9の仮想画面を作成・共有できる自作ツール「WideStage」の紹介も含む。",
+      "tags": [
+        "Windows 11",
+        "画面共有",
+        "Tips"
+      ],
+      "category": "その他",
+      "score": 40,
+      "score_reason": "日常のオンライン会議で役立つTipsおよび個人ツールの紹介であり、業界への技術的影響度は控えめです。",
+      "analysis_status": "ok",
+      "is_hot": false
+    }
+  ]
+}
