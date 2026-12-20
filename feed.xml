@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:13:03 +0000</lastBuildDate>
-    <item>
-      <title>RedisがGitHub侵害を確認：乗っ取られたアカウント経由で署名鍵が露出</title>
-      <link>https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</link>
-      <guid isPermaLink="false">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</guid>
-      <description>[Score: 92] Redis社は従業員の認証情報盗難によりGitHub CIパイプラインが侵害されたと発表しました。 / APTリポジトリ向けのパッケージ署名鍵が保管された環境に不正アクセスが発生しました。 / 同社は直ちに署名鍵をローテーションし、安全なKMS管理へ移行する対処を行いました。 (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 20:56:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>CockroachDBが新バージョンから完全クローズドソースへ移行</title>
-      <link>https://www.cockroachlabs.com/blog/source-code-protection/</link>
-      <guid isPermaLink="false">https://www.cockroachlabs.com/blog/source-code-protection/</guid>
-      <description>[Score: 88] 分散データベースのCockroachDBが次期バージョンよりソース非公開へ方針転換しました。 / 従来はソース公開ライセンスを採用していましたが、完全なクローズドソースへと舵を切ります。 / AIの進化により公開コードから脆弱性が急速に突かれるリスクが高まったことを理由に挙げています。 (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 20:50:26 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 00:47:41 +0000</lastBuildDate>
     <item>
       <title>2026年5月のGitHubセキュリティインシデントに関する最新情報</title>
       <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
       <guid isPermaLink="false">https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-      <description>[Score: 88] Nx Console拡張機能の悪意あるバージョンを通じたサプライチェーン攻撃によるデータ流出の調査が完了しました。 / 開発者環境から認証情報が窃取された件について影響範囲の特定と対象顧客への通知が行われました。 / 根本原因の分析に基づき、同様の脅威を防ぐためのシステム保護策が講じられています。 (Source: GitHub Blog)</description>
+      <description>[Score: 86] GitHubはサプライチェーン攻撃を受けたVS Code拡張機能「Nx Console」の悪意あるバージョンを通じた情報流出インシデントの調査を完了しました。 / 従業員環境で拡張機能が自動更新されたことで認証情報が窃取され、データ流出につながった根本原因が特定されました。 / 第三者調査機関とともに影響を受けたデータの精査と対象顧客への通知を完了し、再発防止策を講じています。 (Source: GitHub Blog)</description>
       <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
     </item>
     <item>
-      <title>Muse Glimmer 1.5：ローカル実行可能な30BマルチモーダルAIモデル</title>
-      <link>https://dev.meta.ai/models/muse-glimmer</link>
-      <guid isPermaLink="false">https://dev.meta.ai/models/muse-glimmer</guid>
-      <description>[Score: 85] 単一のコンシューマーGPUやMacで快適に動作する30Bオープンモデルが発表されました。 / 画面認識やツール利用に優れ、セッションを跨ぐ状態維持などエージェント性能に特化しています。 / Apache 2.0ライセンスで重みが公開され、vLLMやllama.cppで即座に利用可能です。 (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropicが開発する形式検証を重視したRust風言語「Rattle」</title>
-      <link>https://github.com/anthropics/rattle</link>
-      <guid isPermaLink="false">https://github.com/anthropics/rattle</guid>
-      <description>[Score: 85] Anthropicが研究プレビューとして公開した、依存型を持つRust風プログラミング言語「Rattle」のリポジトリ。 / LLMがコードの大半を書く時代を見据え、モデルの知能を活用して証明を機械化し、高信頼・高性能なソフトウェア開発を実現することを目指している。 / 関数への事前・事後条件の記述や、検証済みバックエンドによる中間表現（MIR）から実行ファイルへのコンパイル機構を備える。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 18 Dec 2026 16:42:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-      <link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-      <description>[Score: 85] オープンなCPUアーキテクチャ「RISC-V」の命令セットが、ISO/IECの国際標準規格として正式に承認された。 / 非特権および特権アーキテクチャの仕様が、加盟国による投票において満場一致の賛成を得て成立した。 / 国際標準化によって法的・技術的な信頼性が大幅に高まり、半導体エコシステムでの採用と普及が一段と加速するとみられる。 (Source: Publickey)</description>
-      <pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Copilot Fusionがモデルを選定する仕組みとGitHub Copilot DayのFAQ</title>
+      <title>GitHub Copilot Fusionがモデルを選択する仕組みとGitHub Copilot Dayでの質疑応答</title>
       <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
-      <description>[Score: 85] GitHub Copilot Dayで寄せられた質問から、最適なモデルを自動選択するCopilot Fusionの仕組みを解説。 / タスクの性質（推論、コード生成、ツール利用等）や各モデルの健全性をリアルタイムに評価して適切なモデルへルーティング。 / コスト予測の維持やコードレビューのファインチューニングなど、Copilot運用の実務的な疑問に回答。 (Source: GitHub Blog)</description>
+      <description>[Score: 85] GitHub Copilot Dayでの質疑応答を基に、Copilot Fusionが最適なAIモデルを動的に選択する仕組みを解説している。 / 推論やコード生成などのタスク特性とモデルの稼働状況を分析し、最適なプロバイダーのモデルへと自動ルーティングする。 / コードレビューの調整や予測可能なコスト管理など、開発現場における実用的な疑問に対する回答をまとめている。 (Source: GitHub Blog)</description>
       <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Copilot Fusionがコーディングエージェントのタスクにおいてエネルギーを節約する仕組み</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
-      <description>[Score: 85] GitHub Copilot Fusionはベンチマークにおいて次点モデルと比べエネルギー消費量を約41%削減しました。 / タスクに応じて複数モデルをオーケストレーションし、効率的なモデルと高精度モデルを組み合わせて処理します。 / これによりコーディング性能を落とすことなく、コストとエネルギー消費の大幅な削減を実現しています。 (Source: GitHub Blog)</description>
-      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog</title>
-      <link>https://engineers.ntt.com/entry/202612-cognium-world-model/entry</link>
-      <guid isPermaLink="false">https://engineers.ntt.com/entry/202612-cognium-world-model/entry</guid>
-      <description>[Score: 82] NTTドコモビジネスが、ネットワークやクラウド運用の自律化に向けてAIエージェント用の「世界モデル」基盤Cogniumを開発した。 / LLMエージェントが抱える「判断根拠の欠如」「知識の分散」「行動結果が読めない」という3つの課題に対処するため、操作前に影響をシミュレーションできる環境を提供する。 / 実機から取得した事実データのみを記録する独立層として設計され、MCP等のプロトコルを通じてエージェントに正確な状態を提供する。 (Source: はてなブックマーク)</description>
-      <pubDate>Wed, 16 Dec 2026 05:16:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>evalsを活用してGitHub Copilotをより効果的に使う方法</title>
+      <title>評価（evals）を活用してGitHub Copilotをより効果的にする方法</title>
       <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
       <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
-      <description>[Score: 82] GitHub Copilotで反復タスクを自動化する「スキル」の品質を担保するための評価（evals）手法を解説。 / 入力や利用モデルの違いによる出力のブレを検証し、期待する結果とのギャップを特定して改善するサイクルを構築。 / 対話形式または専用Canvasを用いてevalを作成・実行し、最適なモデル選定に役立てる実践ステップを提示。 (Source: GitHub Blog)</description>
+      <description>[Score: 82] GitHub Copilotで作成した定型タスク用スキルが正しく動作するかを検証する「evals（評価）」の活用ガイドを解説している。 / 期待する出力基準を設定し、異なる入力やモデル間でスキルの精度や性能を客観的に比較・改善できる手法を紹介する。 / Copilotとの対話や専用のCanvas機能を活用して、評価の作成から実行、修正までを効率化する手順をステップバイステップで示している。 (Source: GitHub Blog)</description>
       <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
     </item>
     <item>
-      <title>RTX 3090単体でMistral 5 Nano (95B) を107.9 tok/sで動作させる最適化</title>
-      <link>https://github.com/V3sr/chonk.cpp</link>
-      <guid isPermaLink="false">https://github.com/V3sr/chonk.cpp</guid>
-      <description>[Score: 80] 95B規模の大規模モデルを単一のRTX 3090で超高速に推論する手法が公開されました。 / llama.cpp向けのパッチにより、低ビット量子化と投機的デコーディングを併用しています。 / コンシューマー向けGPU環境における大容量モデルの実行効率を飛躍的に向上させました。 (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
+      <title>GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギー消費を削減する方法</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
+      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</guid>
+      <description>[Score: 82] GitHub Copilot Fusionはタスクに応じて最適なモデルを動的にオーケストレーションする仕組みを採用しています。 / Terminal-Bench 4.1の分析において、次点のモデルと比較して消費エネルギーを約41%、コストを58%削減することに成功しました。 / 高いコーディング性能を維持しながらAIエージェントのエネルギー効率を大幅に改善する実用的なアプローチを示しています。 (Source: GitHub Blog)</description>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
-      <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</link>
-      <guid isPermaLink="false">https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</guid>
-      <description>[Score: 80] Claude Codeの新機能「Projects」を導入し、開発環境をローカルターミナルからクラウド完結型へと移行した実践レポート。 / 親となるコーディネーターClaudeが複数の並列スレッドにタスクを振り分けることで、マシンリソースを消費せず安全に並行開発が行える。 / スレッド間で作業メモや設定を共有できるようになり、複数リポジトリを横断する開発作業の効率が大幅に向上した。 (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 08:03:09 +0000</pubDate>
+      <title>全盲のプログラマからコードはどう「見えて」いるのか</title>
+      <link>https://quin.fyi/posts/what-code-looks-like.html</link>
+      <guid isPermaLink="false">https://quin.fyi/posts/what-code-looks-like.html</guid>
+      <description>[Score: 80] 全盲のソフトウェアエンジニアが、画面を見ずにコードを認識・開発する日常のセットアップを解説している。 / 毎分900語以上の高速なスクリーンリーダー音声を活用し、記号や波括弧の読み上げ設定を最適化している。 / 視覚ではなく聴覚を通じてコード構造を把握しプログラミングを行う独自の認知プロセスが語られている。 (Source: Hacker News)</description>
+      <pubDate>Sat, 19 Dec 2026 14:10:05 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Appsがワークフローの認証情報としてGitHub Actionsを信頼可能に</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
-      <guid isPermaLink="false">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
-      <description>[Score: 80] GitHubは、GitHub AppsがGitHub Actionsワークフローをフェデレーション認証情報として信頼するワークロードID連携のパブリックプレビューを開始した。 / 信頼されたワークフローのOIDCトークンをアクセストークンと交換可能にすることで、静的な秘密鍵の保存やローテーションが不要になる。 / まずは組織内限定のプライベートGitHub Appsと同一組織内のActionsワークフローを対象に提供され、認証情報の漏洩リスク低減と管理の簡素化を実現する。 (Source: はてなブックマーク)</description>
-      <pubDate>Fri, 18 Dec 2026 19:31:57 +0000</pubDate>
+      <title>Unityでニューラルシェーディングを実装してみた</title>
+      <link>https://zenn.dev/romgameclient/articles/f5058db7c280d6</link>
+      <guid isPermaLink="false">https://zenn.dev/romgameclient/articles/f5058db7c280d6</guid>
+      <description>[Score: 80] UV座標からRGB色を復元するニューラルネットワークをUnityのHLSLシェーダー上で直接動かす手法を解説している。 / Python環境で画像データをニューラル表現として学習させ、出力した重みJSONをシェーダー内で推論に利用している。 / Unity公式パッケージを用いずに数式とHLSLで自作実装することで、ニューラルテクスチャ圧縮の基礎原理を深く解説している。 (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 02:27:36 +0000</pubDate>
     </item>
     <item>
-      <title>Code ScanningへのカスタムCodeQLクエリの追加</title>
+      <title>Code ScanningにカスタムCodeQLクエリを追加する</title>
       <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
       <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <description>[Score: 80] GitHubの静的コード解析機能「Code Scanning」においてカスタムCodeQLクエリを導入する手順を解説。 / デフォルト設定では検知できないプロジェクト固有のバグや脆弱性パターンを検出するための高度な設定方法を紹介。 / Exiv2やPyPIの実例を交えながら、CodeQLデータベースを利用した継続的なセキュリティ担保の仕組みを提示。 (Source: GitHub Blog)</description>
+      <description>[Score: 80] GitHubのCode Scanningにおいて、独自要件に対応するためのカスタムCodeQLクエリの設定方法を解説している。 / ソースコードからCodeQLデータベースを構築し、特定の脆弱性パターンを静的解析で検出する仕組みを紹介する。 / デフォルト設定から高度な設定への移行手順やオープンソースプロジェクトの実例を用いて設定の具体例を示している。 (Source: GitHub Blog)</description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Agent Arena：AI評価のための大規模ランダム化比較試験</title>
-      <link>https://arxiv.org/abs/2612.27331</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27331</guid>
-      <description>[Score: 80] AIエージェントの能力を厳密に評価するための大規模ランダム化比較試験（RCT）プラットフォームを提案します。 / 動的かつ複雑な環境において複数のエージェント性能を公平に比較・検証する仕組みを提供します。 / 従来の固定ベンチマークの限界を克服し、実践的なエージェント評価基準の確立を目指します。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <title>Tell HN: Opus 5.5が生体情報・生物学関連のコード作業を完全に拒否する</title>
+      <link>https://news.ycombinator.com/item?id=50968353</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50968353</guid>
+      <description>[Score: 78] 血液細胞解析を専門とするポスドクが、Claude Opus 5.5が生物学関連コードの生成を安全ガードにより拒否するようになったと報告した。 / 解析内容は健康なドナーのデータなど無害なものであるにもかかわらず、バイオセーフティ判定が過剰に作動している。 / 科学研究分野でのAI活用において、プロバイダの過剰なガードレールが研究開発の妨げになる懸念が示されている。 (Source: Hacker News)</description>
+      <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropicの形式検証済みRattleパーサーに潜む3つのバグ</title>
-      <link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-      <guid isPermaLink="false">https://modulovalue.com/blog/bugs-in-a-verified-parser/</guid>
-      <description>[Score: 78] Anthropicが公開した検証済み言語Rattleのパーサーにバグが存在することが判明しました。 / パーサー実装自体は形式証明通りであるものの、仕様側の定義が意図と乖離していたことが原因です。 / 形式検証を行っても仕様自体の不備は防げないという教訓的な実例となっています。 (Source: Hacker News)</description>
-      <pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
+      <title>Ceph から学ぶストレージ入門</title>
+      <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
+      <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
+      <description>[Score: 78] 普段クラウドの裏側に隠れているデータ複製や自動復旧、容量管理の仕組みをオープンソース分散ストレージ「Ceph」を題材に解説している。 / Cephの中核であるRADOSと、その上に構築されるブロック・ファイル・オブジェクトの各ストレージ方式の特徴を体系化している。 / ストレージのアクセス種別やSAN・NASなどの接続形態の基礎知識についても網羅的に整理されている。 (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
-      <link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
-      <guid isPermaLink="false">https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</guid>
-      <description>[Score: 78] AIを活用した開発において情報過多と高並列タスクにより増大するエンジニアの「認知負荷」を下げるための実践手法が紹介されている。 / AIの生成出力を人間が直読せずAIプロキシを介して必要な要点のみを抽出し、敵対的な視点でのE2Eテストでデッドロックなどを早期検出させる。 / 深掘りするテーマを絞り込んでマルチタスクによる疲弊を防ぐなど、現実的なAI共存ノウハウがまとめられている。 (Source: Zenn)</description>
-      <pubDate>Fri, 18 Dec 2026 04:25:45 +0000</pubDate>
+      <title>AIサミットの頂上からの手記</title>
+      <link>https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm</link>
+      <guid isPermaLink="false">https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm</guid>
+      <description>[Score: 75] Pinboardの創設者マチェイ・ツェグロフスキ氏が大学主催のAIサミットでの基調発言をまとめたエッセイである。 / 自身を「隕石の接近を待つ恐竜」に例え、プログラミングや執筆業が急速にLLMへ代替されていく危機感を表明した。 / 人間が介在せずLLM同士がテキストをやり取りする未来を予見し、開発者の役割の変容を鋭く問いかけている。 (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 13:52:39 +0000</pubDate>
     </item>
     <item>
-      <title>Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ</title>
-      <link>https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 78] GitHub Copilot in the cloudにdotfilesリポジトリ経由で個人用カスタムスキルやエージェントを持ち込める新機能の解説です。 / 従来は端末ローカルに閉じられていた設定をクラウドセッション間でも統一して利用可能になりました。 / 設定手順、同期の仕組み、Enterprise環境における注意点などが具体的に整理されています。 (Source: Qiita)</description>
-      <pubDate>Fri, 18 Dec 2026 16:47:57 +0000</pubDate>
+      <title>人に見せるREADMEをもっとリッチにしよう</title>
+      <link>https://zenn.dev/9me/articles/a56f10b524878f</link>
+      <guid isPermaLink="false">https://zenn.dev/9me/articles/a56f10b524878f</guid>
+      <description>[Score: 74] ハッカソンや個人開発でプロダクトの魅力を効果的に伝えるためのリッチなREADME作成ノウハウを紹介している。 / 見出しや目次、図解、アニメーションをSVG画像として作成しMarkdownに埋め込むことで高い表現力を得ている。 / HTMLのpicture要素を活用して画面幅に応じたレスポンシブレイアウトやダークモード切り替えに対応させている。 (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 03:59:45 +0000</pubDate>
     </item>
     <item>
-      <title>HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
-      <link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
-      <description>[Score: 78] HashiCorpは不正アクセスの疑いにより一時停止していた「HCP Terraform」やソフトウェア提供サービスを再開した。 / 社内CIシステム等への侵入調査を実施した結果、署名鍵の漏洩や不正なリリース、リポジトリの改ざんは確認されなかった。 / インフラ自動化の要となる主要クラウドサービスと提供バイナリの安全性が確認され、全面復旧に至った。 (Source: Publickey)</description>
-      <pubDate>Wed, 16 Dec 2026 15:26:27 +0000</pubDate>
+      <title>ClaudeのAPI料金を支払うな</title>
+      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
+      <description>[Score: 72] 著者はAnthropicのAPIが高額であり、価格に見合う競争力のある結果が得られないとして分析対象から除外したと主張している。 / ベンチマークの数値にとらわれず、実際のコストに対する知能のパフォーマンスを冷静に見極めるべきだと警鐘を鳴らす。 / モデルの選定はマーケティングではなく市場の実態や費用対効果に基づいて行うべきだと述べている。 (Source: Hacker News)</description>
+      <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
     </item>
     <item>
-      <title>アシスタントから協働者へ：エンタープライズにおけるAIエージェント</title>
-      <link>https://arxiv.org/abs/2612.27320</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27320</guid>
-      <description>[Score: 78] 企業内におけるAIの役割が単なる補助ツールからチームの一員（協働者）へと進化する動向を分析しています。 / 業務プロセスへの自律型AIエージェントの統合手法や組織構造への影響を論述しています。 / エンタープライズ領域でのAIエージェント導入に向けた課題とベストプラクティスを提示します。 (Source: arXiv cs.AI)</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <title>FLAME: ポッドキャスト向けに最適化されたLAME改変MP3エンコーダー</title>
+      <link>https://github.com/marcoarment/flame</link>
+      <guid isPermaLink="false">https://github.com/marcoarment/flame</guid>
+      <description>[Score: 72] ポッドキャスト配信用ツール「Forecast」のためにLAME MP3エンコーダーを最適化した「FLAME」が公開された。 / 特に64〜128kbpsのビットレート帯で高音質化を実現し、128kbps相当の聴感品質を96kbpsや80kbpsで達成できる。 / 出力は一般的なCBR MP3形式で完全な互換性を保持しており、改変作業や文書化の大半にAIが活用されている。 (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 01:47:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nano Banana 3のレイヤーでLive2Dバ美肉</title>
+      <link>https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku</link>
+      <guid isPermaLink="false">https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku</guid>
+      <description>[Score: 72] Googleの画像生成モデルNano Banana 3のレイヤー分解機能を活用してLive2Dアバターを制作した実践記事。 / 自動で前景・背景のパーツ分けや隠れた部分の描き足しが行われるため、作画スキルがなくてもアバターの素材作成が可能となった。 / 制作したモデルをnizima LIVEに読み込み、Webカメラでのトラッキングによるリアルタイム動作まで検証している。 (Source: Zenn)</description>
+      <pubDate>Fri, 18 Dec 2026 16:02:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>M5Stack との蜜月を目指して</title>
+      <link>https://zenn.dev/micchiebear/articles/58f75b779194bb</link>
+      <guid isPermaLink="false">https://zenn.dev/micchiebear/articles/58f75b779194bb</guid>
+      <description>[Score: 70] M5Stack CoreS3-LiteとTinyGoを用い、話しかけるとリアクションを返すAIパートナー端末を自作した記録である。 / OpenAI APIによる音声認識・返答生成とドット絵アニメーション表示を組み合わせ、対話体験を実現している。 / マイクICのクロック供給やネットワーク通信をTinyGoで動作させるためのOSS修正知見が共有されている。 (Source: Zenn)</description>
+      <pubDate>Sat, 19 Dec 2026 07:46:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIで自分の仕事は速くなった。でもチームの仕事は？</title>
+      <link>https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] 生成AIによって個人の文章作成や調査が高速化した反面、共有される情報量が増加して受け手の負担が増える課題を指摘。 / 生産者・消費者モデルに例え、情報の生成速度だけが上がり受信側の処理能力を超えると組織全体の非効率を招くリスクを解説している。 / AI活用時代においては単に高速出力するだけでなく、相手の文脈に合わせた情報の取捨選択が不可欠であると論じている。 (Source: Qiita)</description>
+      <pubDate>Fri, 18 Dec 2026 22:06:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」</title>
+      <link>https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 68] 経験豊富な担当者が独断で対応してしまうことによる属人化やエスカレーション漏れを防ぐアプローチを提案。 / 個人の意識やルール頼みを排除するため、Claude CodeのHooks機能を活用して作業の開始・完了時に自動チェックを組み込んだ。 / 社内基準に沿ったエスカレーション要否の確認や不要理由の記録をワークフロー内で強制し、再発防止を実現している。 (Source: Qiita)</description>
+      <pubDate>Sat, 19 Dec 2026 10:45:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPTのライブ動画機能：サポートチームが備えるべきこと</title>
+      <link>https://dev.to/naveed_ahmed_datics/chatgpt-live-video-what-support-teams-should-plan-for-4f13</link>
+      <guid isPermaLink="false">https://dev.to/naveed_ahmed_datics/chatgpt-live-video-what-support-teams-should-plan-for-4f13</guid>
+      <description>[Score: 68] ChatGPTにライブ動画機能が追加された動向を踏まえ、顧客サポートチームへの影響と準備すべき事項を論じている。 / 顧客が機器のトラブル等を映像で見せて解決を求めるスタイルへの期待値シフトが予測される。 / 現時点ではAPIなどの詳細が未確定なため、即座の実装ではなく顧客行動の変化を見据えた計画策定を推奨している。 (Source: Dev.to)</description>
+      <pubDate>Sun, 20 Dec 2026 00:28:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>シティWikiがインターネットを再び楽しくするかもしれない</title>
+      <link>https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</link>
+      <guid isPermaLink="false">https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again</guid>
+      <description>[Score: 65] 著者は、都市内の細かな情報を網羅する「シティWiki」がウェブコミュニティを再活性化させる可能性を論じている。 / かつて住民の4分の1が投稿に参加したカリフォルニア州デービスの「DavisWiki」の大成功事例を紹介する。 / 大手プラットフォーム中心の現代において、地域密着型で草の根のコラボレーションを取り戻す試みを提唱している。 (Source: Hacker News)</description>
+      <pubDate>Fri, 18 Dec 2026 18:47:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
+      <link>https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 65] 個人契約しているClaudeの利用制限枠が余りがちな問題を解決するため、AIが自動でタスクを消化する常時稼働システムを構築。 / 余ったノートPCにUbuntu Serverを導入してClaude Codeを常駐させ、外出先やスマホからでも操作可能な基盤を用意した。 / タイマー実行やDiscord連携を組み合わせることで、手動操作の手間なくリポジトリの整理や日々の学習支援を自律実行させている。 (Source: Qiita)</description>
+      <pubDate>Fri, 18 Dec 2026 08:14:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
