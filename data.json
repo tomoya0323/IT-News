@@ -1,252 +1,205 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T10:10:09.782513+09:00",
-  "total_count": 37,
-  "success_count": 37,
-  "error_count": 0,
+  "generated_at": "2026-12-22T12:21:15.885415+09:00",
+  "total_count": 42,
+  "success_count": 30,
+  "error_count": 12,
   "gemini_model": "gemini-3.8-flash",
   "articles": [
     {
-      "title": "全ユーザーのGeminiチャットタイトルをリアルタイム取得できてしまった脆弱性",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Claude Opus 5.6およびSonnet 5.6のリリース",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News",
-      "published": "2026-12-20T19:52:05+00:00",
-      "hn_score": 411,
-      "hn_comments": 130,
-      "summary": "Google Geminiのリアルタイム更新サービス「Punctual」における認可チェックの不備を報告した記事。\n自身のアカウントフィルタを削除するだけで未認証状態でも他人のチャットタイトルが流れてくる状態になっていた。\nわずか4つのHTTPリクエストで再現可能な重大なプライバシー侵害の欠陥であった。",
-      "tags": [
-        "Google Gemini",
-        "脆弱性",
-        "IDOR"
-      ],
-      "category": "セキュリティ",
-      "score": 88,
-      "score_reason": "大手LLMサービスにおける深刻なプライバシー漏洩の具体例であり、APIやストリーミング設計における認可制御の重要性を示している。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Mistral 5のアーキテクチャ解説",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News",
-      "published": "2026-12-18T14:51:24+00:00",
-      "hn_score": 327,
-      "hn_comments": 44,
-      "summary": "Mistralが発表した新モデル「Mistral 5 Flash」と「Nano」の構造を解説した技術メモ。\nNVIDIAのNemotronチームと共同開発され、MoE層と密なFFN層を混在させたハイブリッド設計が採用されている。\nアテンション層では線形アテンションを多用しつつMulti-Query Attentionを組み合わせるなど推論効率の最適化が進められている。",
-      "tags": [
-        "Mistral 5",
-        "LLM",
-        "深層学習アーキテクチャ"
-      ],
-      "category": "AI・機械学習",
-      "score": 85,
-      "score_reason": "最先端オープンモデルの内部構造と効率化技術を詳細に解説しており、AI開発者にとって非常に有益な知見を提供している。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
-      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "source": "Zenn",
-      "published": "2026-12-19T14:50:47+00:00",
-      "summary": "Anthropicが新たに公開したプログラムの正しさを数学的に証明できる新言語「Rattle」をコードから調査。\nRustに近い構文を持ち、依存型理論に基づく定理証明支援システム「AnTT」が統合されている。\nx86プロセッサやLinuxプロセスの形式モデルも含み、安全性と形式検証を重視したシステム開発言語として注目される。",
+      "published": "2026-12-21T19:36:02+00:00",
+      "hn_score": 1027,
+      "hn_comments": 1182,
+      "summary": "Anthropicが次世代モデル「Claude Opus 5.6」と「Sonnet 5.6」を従来モデルと同価格で正式発表した。\nOpus 5.6は視覚・空間認識能力が大幅に強化され、シミュレーション構築や3Dモデル生成などの作業精度が向上した。\nSonnet 5.6は無料プランの標準モデルに設定され、新エージェント機能「Claude Duet」にも展開される。",
       "tags": [
         "Anthropic",
-        "プログラミング言語",
-        "形式検証"
+        "Claude",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 92,
+      "score_reason": "業界をリードする主力フロンティアモデルのメジャーアップデートであり、開発者および産業界全体に与える影響が極めて大きいため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T15:51:38+00:00",
+      "summary": "JetBrainsが既存の言語別IDEの後継製品となる統合環境「JetBrains Focus」を発表した。\nすべてのプログラミング言語に基本無料で対応し、従来のプロジェクトやプラグインとの完全な互換性を維持する。\nAIエージェントを標準搭載し、ClaudeやCodexを活用した次世代の開発ワークフローを構築可能にした。",
+      "tags": [
+        "JetBrains",
+        "IDE",
+        "AIエージェント"
       ],
       "category": "プログラミング言語",
-      "score": 85,
-      "score_reason": "主要AI企業であるAnthropicがAI時代における高信頼・形式検証可能な新言語基盤を提示した重要度の高い話題である。",
+      "score": 90,
+      "score_reason": "長年開発者環境を牽引してきたJetBrains製品群の大刷新であり、基本無料化とAI統合は開発者コミュニティ全体に極めて大きな影響を与えるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "GitHub Copilot Fusionがモデルを選択する仕組みとGitHub Copilot Dayの主要Q&A",
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "source": "Publickey",
+      "published": "2026-12-21T02:30:23+00:00",
+      "summary": "JavaScript/TypeScriptランタイム「Bun 1.5」に、コードをマシンコードへ変換するAOTコンパイラが搭載された。\n新設された「bun compile」コマンドにより、JIT比でアプリの起動速度が最大4.7倍高速化される。\nウォームアップ不要かつ省メモリでの実行が可能となり、本番環境で実用可能な品質を達成している。",
+      "tags": [
+        "Bun",
+        "TypeScript",
+        "コンパイラ"
+      ],
+      "category": "プログラミング言語",
+      "score": 88,
+      "score_reason": "JavaScript/TypeScriptの事前コンパイルによる大幅な高速化と省メモリ化を実現し、Webおよびサーバーサイド開発基盤に大きなインパクトを与えるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Git 2.98のハイライトとGit 3.0への布石",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98がリリースされ、大規模リポジトリへのプッシュ高速化やalternatesによるオブジェクト共有性能の向上が実施された。\n次期メジャーリリースであるGit 3.0への接近を示すため、バージョン番号が2.56から2.98へと意図的に大きくジャンプされた。\nGit 3.0ではSHA-256やreftableのデフォルト化、ビルド時のRust要件化など重要な破壊的変更が予定されており、早期検証が推奨されている。",
+      "tags": [
+        "Git",
+        "バージョン管理",
+        "オープンソース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 88,
+      "score_reason": "開発者全員に関わるGitの性能向上に加え、Git 3.0でのSHA-256移行やRust要件といった重大な破壊的変更の計画が公表されたため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): 安全でスケーラブルなコンピュータ操作",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "NVIDIA-Labsが安全かつスケーラブルにPC操作を自動化するエージェントフレームワーク「NOCA」を発表しました。\nマウスやキーボード操作、GUI理解を介してPC上のタスクを自律的に遂行するComputer Useモデルの基盤を提供します。\nセキュリティとスケーラビリティに配慮した設計となっており、実用的な自律型エージェントの普及を後押しします。",
+      "tags": [
+        "NVIDIA",
+        "Computer Use",
+        "AI Agent"
+      ],
+      "category": "AI・機械学習",
+      "score": 88,
+      "score_reason": "注目を集めるComputer Use分野においてNVIDIAが提供するオープンフレームワークであり、自律エージェントの発展に大きな影響を与えます。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
+      "url": "https://blog.asial.co.jp/7249/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T00:41:41+00:00",
+      "summary": "AIによる暗号弱点発見や政府の要請を背景に、耐量子暗号（PQC）への移行が急務となっている現状を解説。\n「今盗んで後で解く」攻撃への懸念や、直近の証明書対応期限に向けた暗号資産の洗い出し手順を整理。\n既存の機器更新感覚で取り組める具体的な手順や移行コスト、AI連携時の注意点などを実践的に紹介している。",
+      "tags": [
+        "耐量子暗号",
+        "PQC",
+        "暗号セキュリティ"
+      ],
+      "category": "セキュリティ",
+      "score": 85,
+      "score_reason": "大手企業や政府の動向を受けて急速に現実味を帯びている耐量子暗号への企業対応手順を、分かりやすく解説した有益な記事であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Claude 5.6 SonnetとOpus、ただしAnthropicが利用を許可するならば",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Hacker News",
+      "published": "2026-12-22T00:09:39+00:00",
+      "hn_score": 136,
+      "hn_comments": 30,
+      "summary": "Claude 5.6系モデルが発表された一方、Anthropicが新モデルを用いたLLM事前学習の研究を禁止したことが注目を集めている。\n共同創業者は、モデル自身が計算効率を高めるアルゴリズムを発見する危険性や制御不能な知能爆発の防止を理由に挙げた。\n高性能化が進むフロンティアモデルにおいて、安全性と利用制限のバランスを巡る議論がコミュニティで加速している。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI倫理"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 82,
+      "score_reason": "モデルの高性能化と同時に課された事前学習利用禁止という規約変更が、今後のAI研究エコシステムに大きな波紋を呼んでいるため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68521/",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T12:08:08+00:00",
+      "summary": "仕様把握者が不在となった10年物のレガシーSNSを、AIをフル活用して1年で再開発した事例の振り返り。\n初期に試みたスペック駆動開発でのハルシネーションやレビュー負荷の課題と、その方針転換プロセスを対談形式で解説。\nGoやFlutterへの言語移行とインフラ刷新を少人数体制で成し遂げた、実践的なAI活用知見を共有している。",
+      "tags": [
+        "AI駆動開発",
+        "レガシーマイグレーション",
+        "システム設計"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "仕様不在のレガシー刷新という現場でよくある課題に対し、AI活用におけるリアルな失敗と成功の知見を提供しており実用価値が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHub Copilot Fusionがモデルを選択する仕組みと、GitHub Copilot Dayの質問まとめ",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "source": "GitHub Blog",
       "published": "2026-12-17T23:34:10+00:00",
-      "summary": "推論、コード生成、デバッグなどのタスク要件やモデルの稼働状況に応じて最適モデルを自動選択するFusionの仕組みを解説。\nタスクの難易度やエフォートレベルに応じた3つの実行パターンと、組織設定に基づいたモデルプール選定基準を説明。\nCopilot CLIやIDE連携、AI利用コストの予測管理などGitHub Copilot Dayで寄せられた代表的な疑問に回答。",
+      "summary": "GitHub Copilot Fusionが、推論やコーディング、デバッグなどのタスク特性やリアルタイムの稼働状況に応じて最適なモデルを動的ルーティングする仕組みを解説。\n組織の設定やプランの範囲内で複数プロバイダのモデルを柔軟に選択・実行できるアーキテクチャが採用されている。\nイベントで寄せられたAIコストの予測管理やコードレビューの微調整など、開発者からの12の疑問に対する公式見解をまとめている。",
       "tags": [
         "GitHub Copilot",
         "LLM",
-        "AIエージェント"
-      ],
-      "category": "AI・機械学習",
-      "score": 85,
-      "score_reason": "GitHub Copilotのモデルオーケストレーション基盤「Fusion」の内部ロジックや仕様を公式に解説した重要情報です。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "2026年5月のGitHubセキュリティインシデントに関する調査報告",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "published": "2026-12-10T22:01:44+00:00",
-      "summary": "GitHubはサプライチェーン攻撃を契機としたデータ流出インシデントの詳細調査を完了したと発表した。\n人気VS Code拡張機能「Nx Console」の悪意ある更新により、従業員環境から認証情報が窃取されたことが原因である。\n影響を受けた顧客への通知および第三者機関による精査を終え、これ以上の影響拡大は見込まれていないとしている。",
-      "tags": [
-        "GitHub",
-        "セキュリティ",
-        "サプライチェーン攻撃"
-      ],
-      "category": "セキュリティ",
-      "score": 85,
-      "score_reason": "主要な開発プラットフォームであるGitHubが開発環境を狙ったサプライチェーン攻撃を受けた実被害の報告であり、業界全体にとって極めて重要な教訓となるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-      "source": "はてなブックマーク",
-      "published": "2026-12-20T22:41:46+00:00",
-      "summary": "MetaはAIエージェント「Muse」での会話から関心事を抽出し広告配信に活用する機能を発表した。\n新規ユーザーはデフォルトで有効となり、機能をオフにしても過去の抽出データは利用され続ける可能性がある。\nAIとの対話データを主力の広告事業に統合する方針転換であり、プライバシーに関する議論を呼びそうだ。",
-      "tags": [
-        "Meta",
-        "AIエージェント",
-        "プライバシー"
+        "ルーティング"
       ],
       "category": "AI・機械学習",
       "score": 82,
-      "score_reason": "大手プラットフォームがAI対話履歴を広告ターゲティングに本格適用する動きであり、プライバシーと広告ビジネスの観点から業界への影響が非常に大きいため。",
+      "score_reason": "マルチモデル時代におけるGitHub Copilotのインテリジェントな最適モデル選択機能やコスト管理の仕様が明かされており注目度が高い。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-      "source": "Publickey",
-      "published": "2026-12-16T15:28:18+00:00",
-      "summary": "GitHubはプルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」のパブリックプレビューを開始しました。\nコミットに紐づく証拠としてMarkdownやHTMLベースのデモ、分析レポートを専用タブで共有可能になります。\nコード変更前後のUI比較や視覚的検証がPR上で行いやすくなり、レビュー効率の大幅な向上が期待されます。",
-      "tags": [
-        "GitHub",
-        "Git",
-        "開発支援ツール"
-      ],
-      "category": "その他",
-      "score": 82,
-      "score_reason": "多くの開発者が日常的に利用するGitHubのPRレビュー体験を大幅に改善する実用的な新機能であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "コーディングエージェントタスクにおいてGitHub Copilot Fusionがエネルギー消費を削減する仕組み",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "Terminal-Bench 4.1において、Copilot Fusionが競合手法と比べタスクあたり約41%の省エネルギーを達成した調査結果を報告。\nCopilot Fusion Maxはコストを58%削減しつつ、最先端のコーディング精度を維持できることを実証。\n単一モデルを常時使うのではなく、軽量モデルの下書きを強力なモデルが検証するカスケード方式等の協調ルーティングが奏功。",
-      "tags": [
-        "GitHub Copilot",
-        "グリーンAI",
-        "AIエージェント"
-      ],
-      "category": "AI・機械学習",
-      "score": 82,
-      "score_reason": "大規模AIエージェントにおける消費電力削減と高性能維持を両立するモデルルーティング手法として業界への影響が大きいです。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "2026年にハッキング被害が急増、CVE公表ペースは32倍に到達",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "source": "Hacker News",
-      "published": "2026-12-20T23:18:37+00:00",
-      "hn_score": 65,
-      "hn_comments": 49,
-      "summary": "2026年のサイバー侵害件数とCVE公表件数が過去最高のペースで急増している現状を分析した記事。\n米国でのデータ侵害やFBIへの被害届出額が爆発的に増加し、1件あたりの平均損失額も高騰している。\n個々のデータセンター停止は減る一方で、共有クラウドインフラの集中点や重要施設への攻撃被害が甚大化している。",
-      "tags": [
-        "サイバーセキュリティ",
-        "CVE",
-        "クラウドインフラ"
-      ],
-      "category": "セキュリティ",
-      "score": 80,
-      "score_reason": "近年のインフラ集中に伴うサイバーリスクの高まりと被害額の急増を統計的に示しており、組織のセキュリティ戦略に影響を与える。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
-      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "source": "Zenn",
-      "published": "2026-12-19T22:00:07+00:00",
-      "summary": "盗難時に誰でも悪用可能な従来のBearerトークンのセキュリティリスクと弱点を指摘。\nクライアントの公開鍵にアクセストークンを紐づけるRFC 9449標準仕様「DPoP」の仕組みと利点を平易に解説。\n主要IdPやライブラリでの対応状況を踏まえ、実際のAPIリクエスト実装への切り替えを促している。",
-      "tags": [
-        "OAuth",
-        "セキュリティ",
-        "認証・認可"
-      ],
-      "category": "セキュリティ",
-      "score": 80,
-      "score_reason": "広く使われているBearerトークンの脆弱性を克服する最新標準DPoPの実践的な導入をわかりやすく解説した有用な記事である。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-      "source": "Publickey",
-      "published": "2026-12-16T15:26:27+00:00",
-      "summary": "HashiCorpは社内システムへの不正アクセス検知に伴い一時停止していた「HCP Terraform」のサービスを再開しました。\n詳細な調査の結果、ソフトウェアの署名鍵の漏洩や不正なバイナリリリース、リポジトリの改ざんは確認されませんでした。\n今回のインシデントへの対応を完了し、顧客に対して設定確認や監視強化を促しつつ安全性を宣言しています。",
-      "tags": [
-        "HashiCorp",
-        "Terraform",
-        "セキュリティ"
-      ],
-      "category": "セキュリティ",
-      "score": 80,
-      "score_reason": "インフラ運用のデファクトスタンダードであるTerraformのクラウド基盤停止インシデントが収束し、安全性確認が報告された重要ニュースのため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "GitHub Copilotをより効果的に活用するための「Evals」実践ガイド",
+      "title": "Evalsを活用してGitHub Copilotをより効果的に利用する方法",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub Blog",
       "published": "2026-12-16T17:31:44+00:00",
-      "summary": "GitHub Copilotの反復タスク自動化スキルを作成・改善するための評価（Evals）の活用手法をステップバイステップで解説。\n期待する出力と実際の実行結果を比較し、モデルの差異やプロンプトの不備を客観的に検証するワークフローを紹介。\nチャット対話やGitHub Copilot Evals Canvasを用いて手軽に評価スイートを構築・運用する手順を提示。",
+      "summary": "GitHub Copilotの反復タスク用スキルを改善するためのEvals（評価機能）の活用ガイドが公開されました。\n異なるモデルや入力に対して期待通りの結果を返すかをテスト・検証し、スキルの精度を高める手順を解説しています。\nCopilotとの対話や専用のCanvas機能を通じて、評価の作成・実行・見直しを直感的に行えます。",
       "tags": [
         "GitHub Copilot",
-        "プロンプトエンジニアリング",
-        "LLM評価"
+        "LLM",
+        "Prompt Engineering"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "GitHub Copilotを活用した開発業務の自動化や精度向上に直結する実践的なガイドであり、多くのエンジニアにとって実用性が高いです。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "source": "はてなブックマーク",
+      "published": "2026-12-22T01:21:25+00:00",
+      "summary": "Metaが個人向けAIエージェント「Muse」同士を連携させる新機能「Muse Network」を発表した。\n家族や同僚のMuseと暗号化通信で直接接続し、予定調整や進捗共有をバックグラウンドで自動実行できる。\n共有範囲は相手ごとに細かく制御可能で、共同作業用の共有スペース機能もあわせて提供される。",
+      "tags": [
+        "Meta",
+        "AIエージェント",
+        "マルチエージェント"
       ],
       "category": "AI・機械学習",
       "score": 80,
-      "score_reason": "LLMベースのカスタムスキルの品質を定量的に担保・改善するための実践的プラクティスを提示しています。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
-      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-      "source": "Publickey",
-      "published": "2026-12-20T15:34:00+00:00",
-      "summary": "開発者調査「State of JavaScript 2026」が公開され、回答者数が大幅に減少したことが報告された。\n調査主宰者は、AIコーディングの進展によりフレームワーク論争自体の意義が薄れている可能性を指摘した。\nAIが実装を代替する時代におけるフロントエンド開発者の役割や関心の変化を示唆している。",
-      "tags": [
-        "JavaScript",
-        "フロントエンド",
-        "AIコーディング"
-      ],
-      "category": "Web・フロントエンド",
-      "score": 79,
-      "score_reason": "AIによる自動生成が普及したことで、従来のJSフレームワーク選定や議論のあり方が根本から見直されている動向を示しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "GitHubのCode ScanningにカスタムCodeQLクエリを追加する方法",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "source": "GitHub Blog",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "GitHubの静的解析機能Code Scanningで、プロジェクト固有の脆弱性を検出するためのカスタムCodeQL設定を解説。\nソースコードをCodeQLデータベース化して脆弱性パターンをクエリ検索する仕組みとメリットを提示。\nGitHub Actionsの高度なセットアップオプションや公開リポジトリでの実例をもとに導入手順を詳解。",
-      "tags": [
-        "CodeQL",
-        "GitHub",
-        "静的解析"
-      ],
-      "category": "セキュリティ",
-      "score": 78,
-      "score_reason": "CI/CDパイプラインにおいて独自ルールで静的セキュリティ解析を柔軟に強化できるため実務上の価値が高いです。",
+      "score_reason": "個人向けAIエージェント同士が自律連携する実用的なネットワーク機能であり、今後のAI活用形態を示す重要な発表であるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
@@ -255,155 +208,244 @@
       "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
       "source": "Publickey",
       "published": "2026-12-17T15:14:45+00:00",
-      "summary": "Railwayは静的Webサイトを無料でホスティングできる新サービス「Railway Websites」を発表しました。\nGitHubリポジトリやNext.js、Vite等のビルド成果物を世界28拠点のCDN経由で帯域無制限・無料で配信できます。\nサーバーサイド処理を含む動的サイトの場合はコンピュート実行時のみ課金され、同一プロジェクト内で柔軟にスケール可能です。",
+      "summary": "クラウドホスティングのRailwayが、静的Webサイトを完全無料で提供する「Railway Websites」を発表した。\n帯域幅やリクエスト数に制限なくグローバルCDN経由で配信され、主要なフロントエンドフレームワークをゼロ構成でサポートする。\nビルド成果物から静的・動的を自動識別し、サーバーサイド処理が実行された場合のみコンピュート課金される仕組みを採用している。",
       "tags": [
         "Railway",
-        "ホスティング",
-        "CDN"
-      ],
-      "category": "Web・フロントエンド",
-      "score": 76,
-      "score_reason": "開発者に人気のホスティングサービスが静的サイトの無料提供を開始し、VercelやNetlifyに対抗する選択肢として実用性が高いため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
-      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "source": "Zenn",
-      "published": "2026-12-19T13:37:16+00:00",
-      "summary": "一般家庭のPCで巨大なMoEモデルを動作させる個人開発推論エンジン「Sync-Strata」の実測レポート。\n独自量子化技術を用いて、RTX 3060環境でQwen4の生成速度がllama.cpp比で約4倍（約100トークン/秒）に向上。\nコンシューマー向けGPU環境でのメモリ制約と推論速度を両立する具体的なベンチマーク結果を示している。",
-      "tags": [
-        "LLM",
-        "推論高速化",
-        "GPU"
-      ],
-      "category": "AI・機械学習",
-      "score": 75,
-      "score_reason": "普及価格帯の民生用GPUで大規模モデルを実用的な速度でローカル実行できることを示した貴重な検証情報である。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
-      "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-20T18:38:01+00:00",
-      "summary": "GitHub Copilot code reviewのAdaptiveおよびMax機能が一般提供（GA）となった。\nMax強度は1回あたり平均10ドルが目安となり、Adaptiveは期間限定で30%割引が提供される。\n1月14日には未設定時の既定強度がAdaptiveへ自動変更されるため、費用管理や運用設定の確認が急務である。",
-      "tags": [
-        "GitHub Copilot",
-        "コードレビュー",
-        "DevOps"
-      ],
-      "category": "AI・機械学習",
-      "score": 75,
-      "score_reason": "GitHub Copilotの自動レビュー機能がGAとなり、費用発生やデフォルト値変更など多くの開発現場に直結する重要情報が含まれている。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ",
-      "url": "https://togetter.com/li/2786760",
-      "source": "はてなブックマーク",
-      "published": "2026-12-20T12:48:41+00:00",
-      "summary": "AI検索の台頭や流入元の変化により出版社系WebメディアのPVが激減し、編集長が危機感を表明した。\nこれに対し読者からは、過剰なオーバーレイ広告や過度なページ分割によるユーザー体験の悪化が指摘された。\n単なる情報提供モデルの限界と、過剰広告が招くプラットフォーム離れが浮き彫りとなっている。",
-      "tags": [
-        "Webメディア",
-        "SEO",
-        "ユーザー体験"
-      ],
-      "category": "ビジネス・業界動向",
-      "score": 74,
-      "score_reason": "AI検索の普及に伴うPV低下と、過剰な広告UIによる読者離れというWebメディア産業全体の構造的危機を示しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "macOSに17年間潜んでいたバグの真相",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "source": "Hacker News",
-      "published": "2026-12-20T18:11:16+00:00",
-      "hn_score": 141,
-      "hn_comments": 19,
-      "summary": "macOSのinstallコマンドやchflags APIで、圧縮ファイルが空に見えてしまう17年来のバグを解説した記事。\nuvなどのツールを開発するAstralのエンジニアがCI/CD基盤のメンテナンス中に遭遇し調査した。\n透過的なHFS圧縮処理とファイルフラグ更新APIの組み合わせによって発生するエッジケースの不具合を解明している。",
-      "tags": [
-        "macOS",
-        "リバースエンジニアリング",
-        "ファイルシステム"
-      ],
-      "category": "その他",
-      "score": 72,
-      "score_reason": "長年見過ごされてきたOSレベルのファイルシステムとAPIの相互作用バグを突き止めた秀逸な技術調査記事である。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Ceph から学ぶストレージ入門",
-      "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
-      "source": "Zenn",
-      "published": "2026-12-19T12:00:05+00:00",
-      "summary": "OSSの分散ストレージ「Ceph」を題材に、クラウド裏で動く分散ストレージの仕組みを解説する入門記事。\nコアとなるRADOSを中心に、ブロック・ファイル・オブジェクトの3大ストレージの特徴と差異を整理。\nデータの冗長化、障害復旧、データ配置アルゴリズムなどインフラ内部の基本動作を体系的に学べる構成になっている。",
-      "tags": [
-        "Ceph",
-        "分散ストレージ",
-        "インフラ"
+        "CDN",
+        "Webホスティング"
       ],
       "category": "バックエンド・インフラ",
-      "score": 72,
-      "score_reason": "クラウドサービスに隠蔽されがちな分散ストレージの内部動作とアーキテクチャを体系的に理解できる良質な技術解説である。",
+      "score": 78,
+      "score_reason": "人気インフラプラットフォームによる静的ホスティングの完全無料化は、フロントエンド開発者のデプロイ環境の選択に大きな影響を与えるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
-      "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-18T22:06:54+00:00",
-      "summary": "生成AIにより個人の執筆や調査は効率化された一方、チーム全体の作業負荷が増える問題を考察している。\nAIで作成した長文の未整理な共有は、情報の取捨選択というタスクを読み手側に転嫁させてしまう。\nProducer-Consumerモデルに例え、個人の生産性向上だけでなく組織全体の情報伝達効率を意識すべきだと説く。",
+      "title": "Code ScanningにカスタムCodeQLクエリを追加する方法",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "GitHubの静的コード解析機能Code Scanningにおいて、プロジェクト固有の脆弱性パターンを検出するためのカスタムCodeQLクエリ追加方法が解説された。\nCodeQLはソースコードをファクトデータベース化して解析を行い、高度な設定を行うことで標準設定以上の詳細な検証が可能になる。\nExiv2やWarehouseなどの実例をもとに、ワークフロー設定やクエリ適用の具体的な手順が示されている。",
       "tags": [
+        "CodeQL",
+        "セキュリティ",
+        "GitHub"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "プロジェクト固有のバグやセキュリティリスクを自動検出するための高度な静的解析設定手順を実践的に解説している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHub社員が日常的に活用しているCopilotスキル",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "GitHub社員が日々の業務効率化のために作成・活用しているカスタムCopilotスキルの事例が紹介された。\nスキルはSKILL.mdファイルを用いて定義され、リポジトリ内でGit管理しながらチームで共有やレビュー、改善を行うことができる。\nドキュメント更新時の対象ページ分類など、手作業のセットアップを自動化しつつ最終判断を人間が下す実践的な自動化ワークフローを提示している。",
+      "tags": [
+        "GitHub Copilot",
         "生成AI",
-        "チーム開発",
-        "コミュニケーション"
+        "開発効率化"
+      ],
+      "category": "AI・機械学習",
+      "score": 76,
+      "score_reason": "GitHub公式によるCopilotスキルの設計思想と、実務での具体的な活用パターンが解説されており現場の生産性向上に直結する。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 2,
+      "topic_size": 2
+    },
+    {
+      "title": "Kimi K3.2 Flashの発表",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "published": "2026-12-22T02:10:43+00:00",
+      "hn_score": 140,
+      "hn_comments": 36,
+      "summary": "Moonshot AIが日常業務向けに速度とコスト効率を追求した軽量モデル「Kimi K3.2 Flash」を発表した。\n100万トークンのコンテキスト窓を備え、画像や動画入力に対応しつつコード生成や推論タスクで高い性能を示す。\n中国製チップへの最適化が行われており、今後API提供やモデル重みのオープン化が予定されている。",
+      "tags": [
+        "Kimi",
+        "LLM",
+        "マルチモーダル"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "長大なコンテキスト窓と低コストを両立し、将来的な重みのオープン化も予定されている注目モデルであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "source": "Publickey",
+      "published": "2026-12-20T15:34:00+00:00",
+      "summary": "JavaScriptエコシステムの年次調査「State of JavaScript 2026」の結果が公開された。\n回答者数が前回の約1万2000人から約2600人へと激減し、AIコーディング台頭の影響が指摘されている。\n開発者の役割自体が変革を迎える中、従来のフレームワーク論争の意義が薄れつつある現状が示唆されている。",
+      "tags": [
+        "JavaScript",
+        "Web標準",
+        "生成AI"
+      ],
+      "category": "Web・フロントエンド",
+      "score": 75,
+      "score_reason": "AI技術の普及に伴うWeb開発者の意識変化やエコシステムの構造的変革を示唆する注目度の高い調査結果であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "生成推薦は言語処理ではない：生成型検索におけるアイテム系列と離散トークンの分離",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "推薦システムにおける生成型検索手法が自然言語処理とは本質的に異なる課題を持つことを指摘した研究です。\nアイテムのシーケンスを単純な離散トークンとして扱うのではなく、推薦ドメインに適した表現への分離手法を提案しています。\n推薦精度の向上とアイテム表現の最適化を実現する新しい生成型レコメンドアーキテクチャを示しています。",
+      "tags": [
+        "推薦システム",
+        "情報検索",
+        "深層学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "Eコマースやコンテンツ配信プラットフォームの推薦アルゴリズムに革新をもたらす可能性があり、実務上の応用価値が高いです。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "LLMにおける自己認識と自己評価性向指標にわたるスケーリング関係と家族的類似効果",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "大規模言語モデルのパラメータ規模と「自己認識」やモデル固有の性向との相関をスケーリング則の観点から調査した論文です。\nモデル系列間でみられる特徴の共通性（家族的類似）が評価指標に与える影響を多角的に分析しています。\nモデルのサイズ拡大に伴うアライメントや自己意識的振る舞いの変化を理解する手がかりを提供します。",
+      "tags": [
+        "LLM",
+        "スケーリング則",
+        "AIアライメント"
+      ],
+      "category": "AI・機械学習",
+      "score": 73,
+      "score_reason": "モデルの拡大に伴う振る舞いやアライメントの評価に関する重要な洞察を提供しており、モデルの安全性設計において価値があります。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "DeepSeekの低価格化がAnthropicによる政府規制への働きかけを誘発している可能性",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "published": "2026-12-22T02:18:16+00:00",
+      "hn_score": 52,
+      "hn_comments": 16,
+      "summary": "DeepSeekなどのオープンモデルが提示する極めて安価なAPI価格が、Anthropicなど主要企業の価格競争力に打撃を与えている。\n筆者はこの経済的圧力が、AnthropicによるフロンティアAIモデル規制に向けたロビー活動の動機になっていると考察する。\nモデルの低価格化とAPI利用の急増がAI市場全体の勢力図や規制の行方に大きな影響を及ぼしつつある。",
+      "tags": [
+        "DeepSeek",
+        "Anthropic",
+        "AI規制"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 72,
+      "score_reason": "オープンモデルの価格破壊が既存の大手AI企業の戦略や政策ロビー活動に与える影響を鋭く分析しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "AWS Serverless MCPの検索ヒット4件はコード参照であり、クラウドアセットの露出ではない",
+      "url": "https://dev.to/ioneyrezende/four-aws-serverless-mcp-page-hits-are-code-references-not-cloud-inventories-4kc5",
+      "source": "Dev.to",
+      "published": "2026-12-22T03:02:37+00:00",
+      "summary": "ローカル環境でAWSクレデンシャルを扱うMCPサーバーのテンプレートインジェクション脆弱性（CVE-2026-155803）を検証している。\n検索ツールで検出された該当ヒットは公開ドキュメント等の参照に過ぎず、稼働中のMCPサーバーやAWS環境が露出したわけではないと指摘。\n安全なバージョン0.2.5へのアップデートや書き込み権限の制限、CloudFormationのスタック点検といった対応策を推奨している。",
+      "tags": [
+        "AWS",
+        "MCP",
+        "脆弱性"
+      ],
+      "category": "セキュリティ",
+      "score": 72,
+      "score_reason": "急速に普及するAI連携ツール（MCP）の脆弱性リスクと、セキュリティスキャン結果の誤認を防ぐための適切な分析を提供しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "夕食計画エージェントが架空のツールを捏造してトークンを11.9倍消費した問題と、Sentryトレースによるデバッグ",
+      "url": "https://dev.to/mitianrun3022/my-dinner-agent-invented-a-tool-and-burned-119x-the-tokens-sentrys-trace-tree-showed-me-both-gnk",
+      "source": "Dev.to",
+      "published": "2026-12-22T03:02:14+00:00",
+      "summary": "夕食提案を行う自作LLMエージェントにおいて、ツール利用の不具合により架空ツールを捏造しトークン消費が11.9倍に跳ね上がるバグが発生した。\nSentryのエージェント向けトレーシング機能を導入することで、ツリー構造からトークン消費や遅延、問題の呼び出しを可視化・特定できた。\nフレームワークを使わないループ実装でも、適切な計装によりAIエージェントの予測不能な挙動を効果的に監視できる知見を提供している。",
+      "tags": [
+        "AIエージェント",
+        "Sentry",
+        "オブザーバビリティ"
       ],
       "category": "AI・機械学習",
       "score": 72,
-      "score_reason": "AIによる個人の作業高速化が逆にチームの負荷を高めてしまう構造的な落とし穴を的確に言語化している。",
+      "score_reason": "LLMエージェント開発で直面しがちなトークン浪費や異常動作をトレーシングツールで可視化・デバッグする実践的なノウハウが示されている。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "Iskierka – 合成データ生成のためのプログラミング言語",
-      "url": "https://github.com/wojfil/iskierka",
+      "title": "画像から動画への変換パイプラインがエッジケースで失敗する理由と、入力検証の重要性",
+      "url": "https://dev.to/safaktepecik/why-image-to-video-pipelines-fail-on-edge-cases-and-how-to-validate-inputs-first-13c4",
+      "source": "Dev.to",
+      "published": "2026-12-22T03:02:14+00:00",
+      "summary": "1枚の画像から動画を生成する際のエッジケースでの失敗原因の多くは、モデルではなく入力画像自体にある。\n極端な照明や強い反射、非標準的なアスペクト比などがディテール捏造や画面のチラつき、予期せぬトリミングを引き起こす。\n計算リソースを浪費する前に、輝度ヒストグラムや縦横比のチェックを行い入力を事前検証することが不可欠である。",
+      "tags": [
+        "画像生成AI",
+        "動画生成",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "画像から動画を生成する実運用パイプラインにおける典型的な失敗要因と実践的な入力検証手法を提示しており実用性が高い。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "サブスクを解約するな、実行トレースをオープンソース化せよ",
+      "url": "https://www.jonat.li/writing/share-your-traces",
       "source": "Hacker News",
-      "published": "2026-12-20T20:53:11+00:00",
-      "hn_score": 47,
-      "hn_comments": 3,
-      "summary": "自然言語とプログラミング言語の相関を文法規則として定義する宣言型言語のオープンソースプロジェクト。\n確率的Lindenmayerシステムに似た構造を活用し、AIモデル学習用の疑似乱数合成データを無限に生成できる。\nC++ヘッダーオンリー実装のIskierkaGenが提供され、ルールに基づいたテキストとコードのペアを自動構築する。",
+      "published": "2026-12-21T20:45:25+00:00",
+      "hn_score": 702,
+      "hn_comments": 147,
+      "summary": "Anthropicがモデルを用いた新たなLLMの事前学習を禁止したことに対し、サブスク解約以外の対抗策が提案された。\n商用モデルの利用を継続しつつ、コーディングエージェントの実行トレースを公開することでオープンモデルの研究を支援すべきだと主張する。\n一握りの巨大企業による知能の独占を防ぐため、トレース共有プラットフォーム「commontraces」が立ち上げられた。",
       "tags": [
-        "プログラミング言語",
-        "合成データ",
-        "AI"
+        "オープンソース",
+        "LLM",
+        "AIコミュニティ"
       ],
-      "category": "プログラミング言語",
-      "score": 70,
-      "score_reason": "AI学習用のペア合成データを宣言的文法から体系的に生成できるユニークで実用的なアプローチを提示している。",
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "独占的な商用AIへの対抗策として実データやトレースのオープン化という実践的なアプローチを提示しているため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
-      "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-20T05:53:45+00:00",
-      "summary": "コーディングAI導入で開発速度が向上した一方、コードに対する開発者自身の技術的解像度の低下を指摘している。\nAIとの壁打ち結果の転記により、人間同士のコミュニケーションが希薄化・形式化する弊害に警鐘を鳴らす。\n現場でシステム理解を深め、直接言語化して対話する能力を取り戻すための社内勉強会の取り組みを紹介している。",
+      "title": "静かに停止する定期タスク：1つのプロジェクトで遭遇した4つの失敗パターン",
+      "url": "https://dev.to/zhen_yang_5707b1c516dea6c/hui-qiao-qiao-ting-bai-de-ding-shi-ren-wu-ge-xiang-mu-li-cai-dao-de-si-chong-shi-bai-mo-shi-d86",
+      "source": "Dev.to",
+      "published": "2026-12-22T03:02:40+00:00",
+      "summary": "定期実行タスクがクラッシュすることなく正常終了を装いながら、実際には処理をスキップしてしまう障害事例をまとめている。\nコンテンツ配信の元となるデータプールが枯渇した際に、異常検知されずに放置されるリスクと具体的な発生メカニズムを解説。\n残量監視による事前警告ログの出力やタイマーによる自動補充など、沈黙する障害を防ぐ多層防御の実装方法を紹介している。",
       "tags": [
-        "エンジニア組織",
-        "生成AI",
-        "コミュニケーション"
+        "Cron",
+        "タスクスケジューラ",
+        "トラブルシューティング"
       ],
-      "category": "ビジネス・業界動向",
-      "score": 70,
-      "score_reason": "AI依存によるエンジニアの理解力低下という業界共通の課題に対し、対話力向上を通じた具体的アプローチを提案している。",
+      "category": "バックエンド・インフラ",
+      "score": 68,
+      "score_reason": "エラーコードを残さずに沈黙するバッチ処理の失敗パターンと、その実践的な予防・監視設計を具体的に示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "言語モデルによるユーザーシミュレーションに向けた観察行動からの包括的人格推定",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "観察されたユーザーの行動ログからLLMを用いて統合的なペルソナ（人格特性）を推定・構築する手法を提案しています。\n構築されたペルソナにより、より高精度で一貫性のあるユーザーシミュレーションが可能になります。\nUI/UX評価や対話AIの個別最適化テストなどへの応用が期待される研究です。",
+      "tags": [
+        "LLM",
+        "ユーザーモデリング",
+        "エージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "ユーザー行動シミュレーションの精度向上はUX設計や自動テストに寄与するものの、現段階では理論・学術的側面が強い研究です。",
       "analysis_status": "ok",
       "is_hot": false
     },
@@ -412,242 +454,245 @@
       "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
       "source": "Publickey",
       "published": "2026-12-20T15:29:42+00:00",
-      "summary": "IPAが年末年始の長期休暇を前に、企業の経営者層に向けてセキュリティ対策の徹底を呼びかけた。\n重大なサイバー攻撃や情報漏洩インシデントが相次いでいる現状を受け、経営課題としての認識を求めている。\n休暇前の対策状況の確認や、緊急時におけるインシデント対応体制の事前整備を促している。",
+      "summary": "IPAが年末年始の長期休暇に向けて、企業の経営者らに対し事前のセキュリティ対策徹底を要請した。\n重大なサイバー攻撃や情報漏洩事件の頻発を受け、組織的なリスク管理体制の確認が強く求められている。\n休暇期間中のインシデント発生や緊急脆弱性の公表に備え、迅速な対応方針と手順の確立を呼びかけている。",
       "tags": [
         "セキュリティ",
-        "インシデント対応",
-        "IPA"
+        "IPA",
+        "インシデント対応"
       ],
       "category": "セキュリティ",
-      "score": 70,
-      "score_reason": "重大サイバー攻撃の頻発を背景に、長期休暇に伴うリスク管理と体制構築を促す重要かつ実践的な注意喚起であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "複数プロジェクトを並行で回すときに意識していたこと",
-      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
-      "source": "Zenn",
-      "published": "2026-12-19T11:41:33+00:00",
-      "summary": "短期間で複数のプロジェクトを並行開発する実務におけるスクラム運用の工夫を解説している。\nタスクの思考負荷に応じてClaudeの並列指示数を調整し、脳のリソースと生成速度を釣り合わせた。\nスプリント中は実装に集中できるよう、前スプリントまでに仕様合意を完了させる運用を徹底した。",
-      "tags": [
-        "アジャイル開発",
-        "スクラム",
-        "Claude"
-      ],
-      "category": "その他",
-      "score": 68,
-      "score_reason": "複数プロジェクト並行開発での実践的なスクラム運用と、生成AIタスクの並列制御ノウハウが具体的に共有されている。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "眠っていたEcho Show 5を再生！中身をLinux化してMetaのAI「Muse」専用端末にした｜noz.app",
-      "url": "https://note.com/noz_app/n/nefff0f6cc9e8",
-      "source": "はてなブックマーク",
-      "published": "2026-12-20T13:28:40+00:00",
-      "summary": "第1世代Echo Show 5に軽量Linuxを導入し、MetaのAI「Muse」専用の対話端末として再利用した事例。\nオープンソースファームウェア「TECHO5」とGo製の「hey-muse」を組み合わせて構築されている。\nローカルでウェイクワードを検知し、暗号化通信を介してMuseと双方向連携する仕組みを実現した。",
-      "tags": [
-        "スマートスピーカー",
-        "Linux",
-        "IoT"
-      ],
-      "category": "ハードウェア・ガジェット",
-      "score": 68,
-      "score_reason": "使われなくなった既存のスマートディスプレイをカスタムLinuxと最新AIエージェントで再生させる実践的なハックとして技術的知見に富むため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "SwiftUIで長大なスーパーのレシート合計や品目割引を元の写真と照合・検証する方法",
-      "url": "https://dev.to/feng_zhang/how-we-verify-long-grocery-receipt-totals-and-line-discounts-against-the-original-photo-in-swiftui-2mdk",
-      "source": "Dev.to",
-      "published": "2026-12-21T00:51:00+00:00",
-      "summary": "iOS向け食料品管理アプリ「SlipFresh」における、長大なレシート画像の解析とデータ検証の取り組みを紹介しています。\n非現実的な完全自動在庫管理を避け、購入履歴のリマインドと実物レシート照合に特化したUI設計を採用しています。\nSwiftUIを用いた複数画像合成やPDF取り込み、端末内処理によるプライバシー保護など実装ノウハウが解説されています。",
-      "tags": [
-        "SwiftUI",
-        "iOS",
-        "OCR"
-      ],
-      "category": "モバイル",
-      "score": 68,
-      "score_reason": "SwiftUIを用いた複雑なレシート画像処理と実用的なUI設計について、個人開発の具体的な実践例が示されているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "source": "Hacker News",
-      "published": "2026-12-20T22:37:03+00:00",
-      "hn_score": 17,
-      "hn_comments": 1,
-      "summary": "Transformerモデルにループ機構を動的に混合・適応させる新たなアーキテクチャに関する論文。\n従来の固定レイヤー反復とは異なり、入力に応じてループ処理を切り替えることで推論効率とパラメータ効率の両立を図る。\n大規模言語モデルにおける計算コスト削減と推論能力向上の新たなアプローチを提示している。",
-      "tags": [
-        "Transformer",
-        "機械学習",
-        "深層学習"
-      ],
-      "category": "AI・機械学習",
       "score": 65,
-      "score_reason": "Transformerのループ処理を混合・最適化する新規性の高いアーキテクチャ提案であり今後のモデル設計に影響し得る。",
+      "score_reason": "長期休暇期間中に高まるサイバーインシデントリスクへの警戒と組織的な備えを啓発する実務上重要な注意喚起であるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！",
-      "url": "https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-18T08:14:46+00:00",
-      "summary": "個人契約したClaudeの余剰利用枠を有効活用するため、AIを自律稼働させる仕組みを紹介している。\n余剰ノートPCにUbuntu Serverを導入し、Claude Codeをsystemdサービスとして常駐化させた。\nスマホやDiscord経由で遠隔指示できる環境を整え、GitHub Issue等のタスクを定期自動処理させている。",
-      "tags": [
-        "Claude",
-        "Claude Code",
-        "自動化"
-      ],
-      "category": "AI・機械学習",
-      "score": 65,
-      "score_reason": "休眠PCを活用してClaude Codeをサーバー常駐化し、個人の契約枠を余さず自動消費させるユニークで実践的なアイデアである。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "ドイツの2027年1月電子請求書義務化まで10日：ピュアNode.js（JVM不要）でハイブリッドZUGFeRD 2.3 PDFを生成する",
-      "url": "https://dev.to/s_l_d1e1e748350b92d29c733/10-days-until-germanys-jan-2027-e-invoice-mandate-generating-hybrid-zugferd-23-pdfs-in-pure-1o3f",
+      "title": "1ビットコイン採掘コストの背後にある数学 — リアルタイムの難易度と価格に基づく試算",
+      "url": "https://dev.to/sheinsha/the-math-behind-cost-to-mine-1-bitcoin-with-live-difficulty-and-price-205k",
       "source": "Dev.to",
-      "published": "2026-12-21T00:51:39+00:00",
-      "summary": "ドイツのB2B電子請求書義務化を目前に控え、規格適合のハイブリッドZUGFeRD 2.3 PDF生成が課題となっています。\n従来の重厚なJava/JVMスタックに依存せず、外部依存ゼロのNode.js 22環境のみでPDF/AにXMLを埋め込む実装方法を解説しています。\nzlib伸張時のチェックサム処理など、純粋なJavaScript実装において直面する技術的な落とし穴と対策を共有しています。",
+      "published": "2026-12-22T03:02:44+00:00",
+      "summary": "1ビットコインを採掘するために必要なコストを正確に算出するための数理モデルと計算式を解説している。\nマイニングコストは固定値ではなく、ASICの電力効率、電気料金、変動するネットワーク難易度の関数であると論じている。\n日々の期待獲得BTCや損益分岐点となる電力コストを導出し、環境変化に応じた実践的な採算性評価を可能にしている。",
       "tags": [
-        "Node.js",
-        "PDF",
-        "電子請求書"
-      ],
-      "category": "プログラミング言語",
-      "score": 65,
-      "score_reason": "欧州の法規制対応という実務的課題に対して、軽量なNode.js単体でPDF操作を行う深い技術知見を提供しているため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
-      "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "source": "Qiita",
-      "published": "2026-12-19T18:28:53+00:00",
-      "summary": "GitHubのIssue statusesとRepository boardsのパブリックプレビュー改善内容を解説している。\nIssueとProjectのStatus自動同期が任意設定（既定OFF）可能になり、チーム運用に応じた使い分けができる。\n同期設定をONにしても即時反映されず次の更新契機で動く点や、クローズ系ステータスの整理など仕様上の注意点をまとめている。",
-      "tags": [
-        "GitHub",
-        "GitHub Projects",
-        "プロジェクト管理"
-      ],
-      "category": "その他",
-      "score": 62,
-      "score_reason": "GitHub Projectsの新機能における挙動の罠やステータス同期の運用判断基準をわかりやすく整理している。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "JavaScriptで相対輝度とアンダートーン判定を用いて外壁・トリム用塗料のコントラストをチェックする",
-      "url": "https://dev.to/davidhoot/checking-siding-and-trim-paint-contrast-in-javascript-with-relative-luminance-and-undertone-checks-5965",
-      "source": "Dev.to",
-      "published": "2026-12-21T00:50:21+00:00",
-      "summary": "画面上と実際の屋外での見え方の差異を防ぐため、相対輝度を用いた塗料間のコントラスト比計算手法を解説。\nWCAG準拠の輝度計算式を応用し、外壁とトリムの間に必要なコントラスト比（約1.6:1以上）を算出するコードを提示。\n明暗だけでなく、暖色系と寒色系のアンダートーンの衝突をRGB比率から検出する手法を紹介。",
-      "tags": [
-        "JavaScript",
-        "アクセシビリティ",
-        "色彩工学"
-      ],
-      "category": "Web・フロントエンド",
-      "score": 62,
-      "score_reason": "Webアクセシビリティのコントラスト基準を建築カラーコーディネートに応用した興味深い実用Tipsです。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "2026 年に読んでよかった本",
-      "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026",
-      "source": "はてなブックマーク",
-      "published": "2026-12-20T12:06:34+00:00",
-      "summary": "AIエージェントが日常化した開発環境の中で、ソフトウェアエンジニアリングの基礎を捉え直す読書記録。\n開発ライフサイクルの定番書からプログラミングの歴史、デザイン原則論まで幅広い推薦図書を紹介している。\nAIへの過度な制約指定を避け、本質的な性質を伝える設計思考の重要性などにも言及されている。",
-      "tags": [
-        "ソフトウェアエンジニアリング",
-        "アジャイル",
-        "書籍"
-      ],
-      "category": "その他",
-      "score": 60,
-      "score_reason": "AIコーディング時代におけるエンジニアの思考法や基礎理論の再評価に関する良質な知見が得られる読書録であるため。",
-      "analysis_status": "ok",
-      "is_hot": false
-    },
-    {
-      "title": "JavaScriptで家具の矩形を縮尺付き2D間取り図にスナップし通路幅を検証する手法",
-      "url": "https://dev.to/davidhoot/snapping-furniture-rectangles-to-a-scaled-2d-floor-plan-with-clearance-checks-in-javascript-35l4",
-      "source": "Dev.to",
-      "published": "2026-12-21T00:50:59+00:00",
-      "summary": "2D間取り図アプリにおいて家具データをピクセルではなく実寸法で保持し、描画時に変換する設計手法を解説。\nグリッドへのスナップ機能や部屋の境界内に収めるクランプ処理の具体的なJavaScript実装を紹介。\n家具同士の軸並行クリアランスを計算し、十分な歩行通路幅が確保されているかを判定するロジックを提供。",
-      "tags": [
-        "JavaScript",
-        "Canvas",
+        "Bitcoin",
+        "ブロックチェーン",
         "アルゴリズム"
       ],
-      "category": "Web・フロントエンド",
-      "score": 60,
-      "score_reason": "間取り図エディタなどのリッチなWeb UI実装に直結する具体的かつ実用的な計算ロジックを提供しています。",
+      "category": "その他",
+      "score": 62,
+      "score_reason": "暗号資産マイニングの経済性と計算理論を具体的な数式とリアルタイム変数を用いて理論的に解説した有用な技術記事であるため。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "Ask HN：2027年の技術・社会動向の予測は？",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "source": "Hacker News",
-      "published": "2026-12-20T15:06:01+00:00",
-      "hn_score": 361,
-      "hn_comments": 859,
-      "summary": "Hacker News上で毎年開催されている技術者コミュニティによる未来予測スレッド。\n参加者からはAIによる未解決数学問題の解決や形式検証言語の普及、計算理論の進展などが挙げられている。\n技術者が今後数年間でどこに大きなブレイクスルーや変化を期待しているかを窺い知ることができる。",
+      "title": "除算フリーな終結式、全密度モジュラー部分和問題、および楕円曲線上の代数的合流関係",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "代数幾何学および計算複雑性理論における終結式の効率的な計算手法を探求した研究です。\n全密度条件下におけるモジュラー部分和問題と楕円曲線上の代数的構造との関係性を解明しています。\n公開鍵暗号や代数アルゴリズムの理論的安全性解析などに貢献する基礎数学的成果です。",
       "tags": [
-        "Hacker News",
-        "未来予測",
-        "技術トレンド"
+        "暗号理論",
+        "計算複雑性",
+        "代数アルゴリズム"
       ],
-      "category": "ビジネス・業界動向",
+      "category": "セキュリティ",
+      "score": 62,
+      "score_reason": "暗号アルゴリズムの基礎理論に関わる重要な数学的研究ですが、一般のソフトウェア開発への直接的影響は限定的です。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Opus 5.6はトークナイザーを書くことができない",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "published": "2026-12-21T23:34:20+00:00",
+      "hn_score": 989,
+      "hn_comments": 319,
+      "summary": "最新モデルClaude Opus 5.6にトークナイザーの実装を依頼した際の試行例が共有された。\n高度な推論能力を持つフロンティアモデルであっても特定の基礎的コーディングタスクで失敗することが指摘されている。\nLLMによる自律的なコード生成の限界やエッジケースに対する堅牢性について議論を呼んでいる。",
+      "tags": [
+        "Claude",
+        "LLM",
+        "コーディング"
+      ],
+      "category": "AI・機械学習",
       "score": 55,
-      "score_reason": "個別の技術発表ではないものの、第一線の技術者コミュニティの関心や期待の方向性を知る指標として参考になる。",
+      "score_reason": "最新モデルの具体的なコーディング能力の限界や弱点に関するコミュニティの検証事例として参考になります。",
       "analysis_status": "ok",
       "is_hot": false
     },
     {
-      "title": "荷物の固定を素早く安全にするオーストラリアの発明「Load Choker」",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
-      "published": "2026-12-17T14:00:17+00:00",
-      "hn_score": 129,
-      "hn_comments": 40,
-      "summary": "トラックの荷台で積載物を安全かつ迅速に固定するための新しいツール「Load Choker」の紹介。\n従来のラチェットストラップを上からかけるだけの方式では、輸送中の荷崩れや大事故につながる危険があった。\nストラップを荷物の周囲全体に締め込むチョーク構造を可能にし、荷崩れを効果的に防ぐ。",
-      "tags": [
-        "物流",
-        "安全技術",
-        "ハードウェア"
-      ],
-      "category": "ハードウェア・ガジェット",
-      "score": 45,
-      "score_reason": "物理的な輸送安全器具に関する記事であり、実用的な工夫ではあるがIT技術への直接的な影響度は限定的である。",
-      "analysis_status": "ok",
+      "published": "2026-12-21T19:52:37+00:00",
+      "hn_score": 497,
+      "hn_comments": 54,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
       "is_hot": false
     },
     {
-      "title": "カリフォルニア州における20万ドルの設備投資：12月のレーザー導入が40%基準の境界線となる税務計算",
-      "url": "https://dev.to/gjsdly1star/a-200000-california-equipment-year-the-december-laser-is-exactly-40-of-the-test-and-1-more-41d7",
-      "source": "Dev.to",
-      "published": "2026-12-21T00:51:03+00:00",
-      "summary": "米カリフォルニア州の工場を例に、20万ドルの設備投資に対する連邦税および州税の減価償却計算メカニズムを解説しています。\n第4四半期の投資額が40%を超えるかどうかの基準が、州税控除額を大きく左右する分岐点となることを示しています。\nJavaScriptベースの計算エンジン「CapExDocket」を用いて、複雑な税法規則のシミュレーション結果を検証しています。",
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "source": "Hacker News",
+      "published": "2026-12-21T23:42:42+00:00",
+      "hn_score": 136,
+      "hn_comments": 22,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "止まらないプログレスバーの作り方",
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "source": "Zenn",
+      "published": "2026-12-21T15:00:07+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
+      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
+      "source": "Zenn",
+      "published": "2026-12-21T14:45:03+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
+      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
+      "source": "Zenn",
+      "published": "2026-12-21T13:09:44+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "source": "Zenn",
+      "published": "2026-12-21T12:30:05+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
+      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
+      "source": "Zenn",
+      "published": "2026-12-21T09:18:55+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "猫に加速度センサーを乗せたら、毎秒27回震えていた",
+      "url": "https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T22:07:21+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+      "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-18T22:06:54+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
+      "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T05:53:45+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "年末の大掃除として、自宅のUSBケーブル22本をUSBテスターで測って9本捨てた",
+      "url": "https://qiita.com/Suemura/items/93fc04fb11fdbf146566?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T22:08:47+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話",
+      "url": "https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-20T22:07:53+00:00",
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "「IQが30違うと会話が成り立たない」は本当か",
+      "url": "https://blog.tinect.jp/?p=91686",
+      "source": "はてなブックマーク",
+      "published": "2026-12-21T23:34:54+00:00",
+      "summary": "「IQが離れると会話が成立しない」という俗説について、認知機能検査の観点から考察した解説記事。\n知能検査の下位項目のばらつきや個人の特性によってコミュニケーションの成立可否は大きく左右されると指摘。\n高い側が配慮する難しさや文脈依存性を整理し、単純な数値差だけで判断できない実態を解説している。",
       "tags": [
-        "JavaScript",
-        "税務計算",
-        "フィンテック"
+        "コミュニケーション",
+        "認知機能",
+        "メンタルヘルス"
       ],
-      "category": "ビジネス・業界動向",
-      "score": 45,
-      "score_reason": "米国の特定州の税法規則に特化した内容であり、一般的なITエンジニアへの技術的波及効果は限定的なため。",
+      "category": "その他",
+      "score": 35,
+      "score_reason": "IT技術そのものではなく、人間関係や認知科学に関する考察記事であるため。",
       "analysis_status": "ok",
       "is_hot": false
     }
