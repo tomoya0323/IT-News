@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:21:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:14:23 +0000</lastBuildDate>
     <item>
-      <title>Claude Opus 5.6およびSonnet 5.6のリリース</title>
-      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-      <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
-      <description>[Score: 92] Anthropicが次世代モデル「Claude Opus 5.6」と「Sonnet 5.6」を従来モデルと同価格で正式発表した。 / Opus 5.6は視覚・空間認識能力が大幅に強化され、シミュレーション構築や3Dモデル生成などの作業精度が向上した。 / Sonnet 5.6は無料プランの標準モデルに設定され、新エージェント機能「Claude Duet」にも展開される。 (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+      <title>スターシップの空中キャッチに成功</title>
+      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
+      <guid isPermaLink="false">https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
+      <description>[Score: 85] SpaceXは第16回飛行試験において、スターシップ上段とSuper Heavyブースターの両方の空中キャッチに成功した。 / 軌道宇宙船の完全回収を達成した初の事例となり、ロケット再利用技術における歴史的なマイルストーンとなった。 / 今回の22.5時間のミッションでは、軌道上に24機のStarlink V3衛星を展開することにも成功している。 (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 19:46:26 +0000</pubDate>
     </item>
     <item>
-      <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
-      <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
-      <description>[Score: 90] JetBrainsが既存の言語別IDEの後継製品となる統合環境「JetBrains Focus」を発表した。 / すべてのプログラミング言語に基本無料で対応し、従来のプロジェクトやプラグインとの完全な互換性を維持する。 / AIエージェントを標準搭載し、ClaudeやCodexを活用した次世代の開発ワークフローを構築可能にした。 (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 21 Dec 2026 15:51:38 +0000</pubDate>
+      <title>Mistral Discovery：科学者の手に最先端AIを</title>
+      <link>https://mistral.ai/news/mistral-discovery/</link>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery/</guid>
+      <description>[Score: 80] Mistral AIはオープンかつ主権的な最先端モデルで科学の進歩を目指す研究チーム「Mistral Discovery」を発足した。 / 一部の大手テック企業によるAIツールの独占に対抗し、科学者自身がアクセス可能なオープンな研究基盤を提供する。 / CNRSやCERNなどの国際研究機関と提携し、量子物理学のシミュレーション等へのAI統合を進める方針である。 (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 15:58:09 +0000</pubDate>
     </item>
     <item>
-      <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
-      <link>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</guid>
-      <description>[Score: 88] JavaScript/TypeScriptランタイム「Bun 1.5」に、コードをマシンコードへ変換するAOTコンパイラが搭載された。 / 新設された「bun compile」コマンドにより、JIT比でアプリの起動速度が最大4.7倍高速化される。 / ウォームアップ不要かつ省メモリでの実行が可能となり、本番環境で実用可能な品質を達成している。 (Source: Publickey)</description>
-      <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
+      <title>OpenRouterが「Verified ZDR（検証済みデータ非保持）」を導入</title>
+      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
+      <guid isPermaLink="false">https://openrouter.ai/blog/announcements/verified-zdr/</guid>
+      <description>[Score: 75] OpenRouterはプロバイダーのデータ完全非保持を厳格に確認する新基準「Verified ZDR」を発表した。 / 従来の契約上の約束だけでなく、ソースコード監査やカナリアテストにより偶発的なログやキャッシュ保存を防ぐ仕組みを設けた。 / 初日から127モデルが対応し、企業利用においてより信頼性の高いプライバシー保護を実現する。 (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 20:33:31 +0000</pubDate>
     </item>
     <item>
-      <title>Git 2.98のハイライトとGit 3.0への布石</title>
-      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-      <guid isPermaLink="false">https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
-      <description>[Score: 88] Git 2.98がリリースされ、大規模リポジトリへのプッシュ高速化やalternatesによるオブジェクト共有性能の向上が実施された。 / 次期メジャーリリースであるGit 3.0への接近を示すため、バージョン番号が2.56から2.98へと意図的に大きくジャンプされた。 / Git 3.0ではSHA-256やreftableのデフォルト化、ビルド時のRust要件化など重要な破壊的変更が予定されており、早期検証が推奨されている。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+      <title>Mistralが新プラン「Max」を発表：AIエージェントVibeの利用上限を大幅拡大</title>
+      <link>https://mistral.ai/pricing/</link>
+      <guid isPermaLink="false">https://mistral.ai/pricing/</guid>
+      <description>[Score: 72] Mistral AIは個人向けAIエージェント「Vibe」の上位プランとなる「Max」（月額74.99ドル）を公開した。 / 最新のMistral 5 FlashやNanoモデルを利用でき、ピーク時の優先アクセスや高速レスポンスを提供する。 / Proプランの5倍の利用制限が設定され、CLI、IDE、Webを通じた長時間のコーディングやタスク自動化に対応する。 (Source: Hacker News)</description>
+      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
     </item>
     <item>
-      <title>NVIDIA-Labs Open Computer Agent (NOCA): 安全でスケーラブルなコンピュータ操作</title>
-      <link>https://arxiv.org/abs/2612.29645</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29645</guid>
-      <description>[Score: 88] NVIDIA-Labsが安全かつスケーラブルにPC操作を自動化するエージェントフレームワーク「NOCA」を発表しました。 / マウスやキーボード操作、GUI理解を介してPC上のタスクを自律的に遂行するComputer Useモデルの基盤を提供します。 / セキュリティとスケーラビリティに配慮した設計となっており、実用的な自律型エージェントの普及を後押しします。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+      <title>New York governor vetoes threat to the open web</title>
+      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
+      <guid isPermaLink="false">https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Mon, 21 Dec 2026 22:11:36 +0000</pubDate>
     </item>
     <item>
-      <title>耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用</title>
-      <link>https://blog.asial.co.jp/7249/</link>
-      <guid isPermaLink="false">https://blog.asial.co.jp/7249/</guid>
-      <description>[Score: 85] AIによる暗号弱点発見や政府の要請を背景に、耐量子暗号（PQC）への移行が急務となっている現状を解説。 / 「今盗んで後で解く」攻撃への懸念や、直近の証明書対応期限に向けた暗号資産の洗い出し手順を整理。 / 既存の機器更新感覚で取り組める具体的な手順や移行コスト、AI連携時の注意点などを実践的に紹介している。 (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 00:41:41 +0000</pubDate>
+      <title>さようならRails</title>
+      <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
+      <guid isPermaLink="false">https://zenn.dev/iototaku/articles/deb065a8ddb58a</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 09:10:40 +0000</pubDate>
     </item>
     <item>
-      <title>Claude 5.6 SonnetとOpus、ただしAnthropicが利用を許可するならば</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
-      <description>[Score: 82] Claude 5.6系モデルが発表された一方、Anthropicが新モデルを用いたLLM事前学習の研究を禁止したことが注目を集めている。 / 共同創業者は、モデル自身が計算効率を高めるアルゴリズムを発見する危険性や制御不能な知能爆発の防止を理由に挙げた。 / 高性能化が進むフロンティアモデルにおいて、安全性と利用制限のバランスを巡る議論がコミュニティで加速している。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+      <title>AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた</title>
+      <link>https://zenn.dev/sdb_blog/articles/ai-politeness-persona</link>
+      <guid isPermaLink="false">https://zenn.dev/sdb_blog/articles/ai-politeness-persona</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:06 +0000</pubDate>
     </item>
     <item>
-      <title>仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog</title>
-      <link>https://developers.cyberagent.co.jp/blog/archives/68521/</link>
-      <guid isPermaLink="false">https://developers.cyberagent.co.jp/blog/archives/68521/</guid>
-      <description>[Score: 82] 仕様把握者が不在となった10年物のレガシーSNSを、AIをフル活用して1年で再開発した事例の振り返り。 / 初期に試みたスペック駆動開発でのハルシネーションやレビュー負荷の課題と、その方針転換プロセスを対談形式で解説。 / GoやFlutterへの言語移行とインフラ刷新を少人数体制で成し遂げた、実践的なAI活用知見を共有している。 (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 21 Dec 2026 12:08:08 +0000</pubDate>
+      <title>技術ブログを「書いてみようかな」と思うために、私が意識していること</title>
+      <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
+      <guid isPermaLink="false">https://zenn.dev/mossan06/articles/mossann-blog-motivate</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 04:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub Copilot Fusionがモデルを選択する仕組みと、GitHub Copilot Dayの質問まとめ</title>
-      <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
-      <description>[Score: 82] GitHub Copilot Fusionが、推論やコーディング、デバッグなどのタスク特性やリアルタイムの稼働状況に応じて最適なモデルを動的ルーティングする仕組みを解説。 / 組織の設定やプランの範囲内で複数プロバイダのモデルを柔軟に選択・実行できるアーキテクチャが採用されている。 / イベントで寄せられたAIコストの予測管理やコードレビューの微調整など、開発者からの12の疑問に対する公式見解をまとめている。 (Source: GitHub Blog)</description>
-      <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
+      <title>PdMのロールを担いたいエンジニアがやるべきこと</title>
+      <link>https://zenn.dev/my_vision/articles/62811e649f3912</link>
+      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/62811e649f3912</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 03:05:48 +0000</pubDate>
     </item>
     <item>
-      <title>Evalsを活用してGitHub Copilotをより効果的に利用する方法</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</guid>
-      <description>[Score: 82] GitHub Copilotの反復タスク用スキルを改善するためのEvals（評価機能）の活用ガイドが公開されました。 / 異なるモデルや入力に対して期待通りの結果を返すかをテスト・検証し、スキルの精度を高める手順を解説しています。 / Copilotとの対話や専用のCanvas機能を通じて、評価の作成・実行・見直しを直感的に行えます。 (Source: GitHub Blog)</description>
-      <pubDate>Wed, 16 Dec 2026 17:31:44 +0000</pubDate>
+      <title>越境が大事っぽいけどむずい</title>
+      <link>https://zenn.dev/levtech/articles/0795f69b112afd</link>
+      <guid isPermaLink="false">https://zenn.dev/levtech/articles/0795f69b112afd</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
+      <pubDate>Tue, 22 Dec 2026 03:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge</title>
-      <link>https://www.techno-edge.net/article/2026/12/22/6092.html</link>
-      <guid isPermaLink="false">https://www.techno-edge.net/article/2026/12/22/6092.html</guid>
-      <description>[Score: 80] Metaが個人向けAIエージェント「Muse」同士を連携させる新機能「Muse Network」を発表した。 / 家族や同僚のMuseと暗号化通信で直接接続し、予定調整や進捗共有をバックグラウンドで自動実行できる。 / 共有範囲は相手ごとに細かく制御可能で、共同作業用の共有スペース機能もあわせて提供される。 (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 01:21:25 +0000</pubDate>
+      <title>AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった</title>
+      <link>https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 20 Dec 2026 22:12:04 +0000</pubDate>
     </item>
     <item>
-      <title>WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ</title>
-      <link>https://www.publickey1.jp/blog/26/webrailwayweb.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/webrailwayweb.html</guid>
-      <description>[Score: 78] クラウドホスティングのRailwayが、静的Webサイトを完全無料で提供する「Railway Websites」を発表した。 / 帯域幅やリクエスト数に制限なくグローバルCDN経由で配信され、主要なフロントエンドフレームワークをゼロ構成でサポートする。 / ビルド成果物から静的・動的を自動識別し、サーバーサイド処理が実行された場合のみコンピュート課金される仕組みを採用している。 (Source: Publickey)</description>
-      <pubDate>Thu, 17 Dec 2026 15:14:45 +0000</pubDate>
+      <title>読んだら♡を送りませんか、というご提案</title>
+      <link>https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 21 Dec 2026 06:41:01 +0000</pubDate>
     </item>
     <item>
-      <title>Code ScanningにカスタムCodeQLクエリを追加する方法</title>
-      <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
-      <guid isPermaLink="false">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</guid>
-      <description>[Score: 78] GitHubの静的コード解析機能Code Scanningにおいて、プロジェクト固有の脆弱性パターンを検出するためのカスタムCodeQLクエリ追加方法が解説された。 / CodeQLはソースコードをファクトデータベース化して解析を行い、高度な設定を行うことで標準設定以上の詳細な検証が可能になる。 / Exiv2やWarehouseなどの実例をもとに、ワークフロー設定やクエリ適用の具体的な手順が示されている。 (Source: GitHub Blog)</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <title>Claude Codeで毎週1〜2分の機能説明動画を作っている話</title>
+      <link>https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 21 Dec 2026 22:07:22 +0000</pubDate>
     </item>
     <item>
-      <title>GitHub社員が日常的に活用しているCopilotスキル</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</guid>
-      <description>[Score: 76] GitHub社員が日々の業務効率化のために作成・活用しているカスタムCopilotスキルの事例が紹介された。 / スキルはSKILL.mdファイルを用いて定義され、リポジトリ内でGit管理しながらチームで共有やレビュー、改善を行うことができる。 / ドキュメント更新時の対象ページ分類など、手作業のセットアップを自動化しつつ最終判断を人間が下す実践的な自動化ワークフローを提示している。 (Source: GitHub Blog)</description>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+      <title>謝罪（大嘘）ロボット &quot;御免田礼二&quot;</title>
+      <link>https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Tue, 22 Dec 2026 01:20:05 +0000</pubDate>
     </item>
     <item>
-      <title>Kimi K3.2 Flashの発表</title>
-      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
-      <guid isPermaLink="false">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
-      <description>[Score: 75] Moonshot AIが日常業務向けに速度とコスト効率を追求した軽量モデル「Kimi K3.2 Flash」を発表した。 / 100万トークンのコンテキスト窓を備え、画像や動画入力に対応しつつコード生成や推論タスクで高い性能を示す。 / 中国製チップへの最適化が行われており、今後API提供やモデル重みのオープン化が予定されている。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+      <title>なぜJetpack ComposeじゃなくViewなのか</title>
+      <link>https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 21 Dec 2026 14:15:56 +0000</pubDate>
     </item>
     <item>
-      <title>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</title>
-      <link>https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html</guid>
-      <description>[Score: 75] JavaScriptエコシステムの年次調査「State of JavaScript 2026」の結果が公開された。 / 回答者数が前回の約1万2000人から約2600人へと激減し、AIコーディング台頭の影響が指摘されている。 / 開発者の役割自体が変革を迎える中、従来のフレームワーク論争の意義が薄れつつある現状が示唆されている。 (Source: Publickey)</description>
-      <pubDate>Sun, 20 Dec 2026 15:34:00 +0000</pubDate>
+      <title>情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構</title>
+      <link>https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</link>
+      <guid isPermaLink="false">https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 07:26:21 +0000</pubDate>
     </item>
     <item>
-      <title>生成推薦は言語処理ではない：生成型検索におけるアイテム系列と離散トークンの分離</title>
-      <link>https://arxiv.org/abs/2612.29693</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29693</guid>
-      <description>[Score: 75] 推薦システムにおける生成型検索手法が自然言語処理とは本質的に異なる課題を持つことを指摘した研究です。 / アイテムのシーケンスを単純な離散トークンとして扱うのではなく、推薦ドメインに適した表現への分離手法を提案しています。 / 推薦精度の向上とアイテム表現の最適化を実現する新しい生成型レコメンドアーキテクチャを示しています。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+      <title>Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO</title>
+      <link>https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</link>
+      <guid isPermaLink="false">https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 12:06:15 +0000</pubDate>
     </item>
     <item>
-      <title>LLMにおける自己認識と自己評価性向指標にわたるスケーリング関係と家族的類似効果</title>
-      <link>https://arxiv.org/abs/2612.29685</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29685</guid>
-      <description>[Score: 73] 大規模言語モデルのパラメータ規模と「自己認識」やモデル固有の性向との相関をスケーリング則の観点から調査した論文です。 / モデル系列間でみられる特徴の共通性（家族的類似）が評価指標に与える影響を多角的に分析しています。 / モデルのサイズ拡大に伴うアライメントや自己意識的振る舞いの変化を理解する手がかりを提供します。 (Source: arXiv cs.AI)</description>
-      <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+      <title>デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)</title>
+      <link>https://www.oac.or.jp/news/6116/</link>
+      <guid isPermaLink="false">https://www.oac.or.jp/news/6116/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 06:48:34 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeekの低価格化がAnthropicによる政府規制への働きかけを誘発している可能性</title>
-      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-      <guid isPermaLink="false">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
-      <description>[Score: 72] DeepSeekなどのオープンモデルが提示する極めて安価なAPI価格が、Anthropicなど主要企業の価格競争力に打撃を与えている。 / 筆者はこの経済的圧力が、AnthropicによるフロンティアAIモデル規制に向けたロビー活動の動機になっていると考察する。 / モデルの低価格化とAPI利用の急増がAI市場全体の勢力図や規制の行方に大きな影響を及ぼしつつある。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
+      <title>さよなら Dev Containers｜TechRacho by BPS株式会社</title>
+      <link>https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344</link>
+      <guid isPermaLink="false">https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 08:46:35 +0000</pubDate>
     </item>
     <item>
-      <title>AWS Serverless MCPの検索ヒット4件はコード参照であり、クラウドアセットの露出ではない</title>
-      <link>https://dev.to/ioneyrezende/four-aws-serverless-mcp-page-hits-are-code-references-not-cloud-inventories-4kc5</link>
-      <guid isPermaLink="false">https://dev.to/ioneyrezende/four-aws-serverless-mcp-page-hits-are-code-references-not-cloud-inventories-4kc5</guid>
-      <description>[Score: 72] ローカル環境でAWSクレデンシャルを扱うMCPサーバーのテンプレートインジェクション脆弱性（CVE-2026-155803）を検証している。 / 検索ツールで検出された該当ヒットは公開ドキュメント等の参照に過ぎず、稼働中のMCPサーバーやAWS環境が露出したわけではないと指摘。 / 安全なバージョン0.2.5へのアップデートや書き込み権限の制限、CloudFormationのスタック点検といった対応策を推奨している。 (Source: Dev.to)</description>
-      <pubDate>Tue, 22 Dec 2026 03:02:37 +0000</pubDate>
+      <title>究極のDocker代替コンテナ環境を求めて - Qiita</title>
+      <link>https://qiita.com/shibukawa/items/b11cd590952783b2b04a</link>
+      <guid isPermaLink="false">https://qiita.com/shibukawa/items/b11cd590952783b2b04a</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Tue, 22 Dec 2026 16:02:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
