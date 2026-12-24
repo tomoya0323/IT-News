@@ -5,83 +5,97 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:14:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:33:17 +0000</lastBuildDate>
     <item>
-      <title>スターシップの空中キャッチに成功</title>
-      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
-      <guid isPermaLink="false">https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
-      <description>[Score: 85] SpaceXは第16回飛行試験において、スターシップ上段とSuper Heavyブースターの両方の空中キャッチに成功した。 / 軌道宇宙船の完全回収を達成した初の事例となり、ロケット再利用技術における歴史的なマイルストーンとなった。 / 今回の22.5時間のミッションでは、軌道上に24機のStarlink V3衛星を展開することにも成功している。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 19:46:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mistral Discovery：科学者の手に最先端AIを</title>
-      <link>https://mistral.ai/news/mistral-discovery/</link>
-      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery/</guid>
-      <description>[Score: 80] Mistral AIはオープンかつ主権的な最先端モデルで科学の進歩を目指す研究チーム「Mistral Discovery」を発足した。 / 一部の大手テック企業によるAIツールの独占に対抗し、科学者自身がアクセス可能なオープンな研究基盤を提供する。 / CNRSやCERNなどの国際研究機関と提携し、量子物理学のシミュレーション等へのAI統合を進める方針である。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 15:58:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenRouterが「Verified ZDR（検証済みデータ非保持）」を導入</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid isPermaLink="false">https://openrouter.ai/blog/announcements/verified-zdr/</guid>
-      <description>[Score: 75] OpenRouterはプロバイダーのデータ完全非保持を厳格に確認する新基準「Verified ZDR」を発表した。 / 従来の契約上の約束だけでなく、ソースコード監査やカナリアテストにより偶発的なログやキャッシュ保存を防ぐ仕組みを設けた。 / 初日から127モデルが対応し、企業利用においてより信頼性の高いプライバシー保護を実現する。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 20:33:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mistralが新プラン「Max」を発表：AIエージェントVibeの利用上限を大幅拡大</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid isPermaLink="false">https://mistral.ai/pricing/</guid>
-      <description>[Score: 72] Mistral AIは個人向けAIエージェント「Vibe」の上位プランとなる「Max」（月額74.99ドル）を公開した。 / 最新のMistral 5 FlashやNanoモデルを利用でき、ピーク時の優先アクセスや高速レスポンスを提供する。 / Proプランの5倍の利用制限が設定され、CLI、IDE、Webを通じた長時間のコーディングやタスク自動化に対応する。 (Source: Hacker News)</description>
-      <pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>New York governor vetoes threat to the open web</title>
-      <link>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</link>
-      <guid isPermaLink="false">https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</guid>
+      <title>We are entering the software singularity</title>
+      <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+      <guid isPermaLink="false">https://borischerny.com/ai/2026/12/21/software-singularity.html</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 22:11:36 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 00:22:44 +0000</pubDate>
     </item>
     <item>
-      <title>さようならRails</title>
-      <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
-      <guid isPermaLink="false">https://zenn.dev/iototaku/articles/deb065a8ddb58a</guid>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid isPermaLink="false">https://eieio.games/shellvetica/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid isPermaLink="false">https://micjm.com/blog/opus-5.6-most-condescending/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Stand with ASML</title>
+      <link>https://lithowar.com/stand-with-asml/</link>
+      <guid isPermaLink="false">https://lithowar.com/stand-with-asml/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 23:10:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Neon vs. Opus: we measured what benchmarks can't tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="false">https://devin.ai/blog/neon-vs-opus</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="false">https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</title>
+      <link>https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</link>
+      <guid isPermaLink="false">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 21:18:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</title>
+      <link>http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</link>
+      <guid isPermaLink="false">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
+      <pubDate>Wed, 23 Dec 2026 20:02:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
+      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
+      <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 09:10:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
     </item>
     <item>
-      <title>AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた</title>
-      <link>https://zenn.dev/sdb_blog/articles/ai-politeness-persona</link>
-      <guid isPermaLink="false">https://zenn.dev/sdb_blog/articles/ai-politeness-persona</guid>
+      <title>将棋で「双方負け」になる局面があることをLean 4で証明する</title>
+      <link>https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</link>
+      <guid isPermaLink="false">https://zenn.dev/ymg_aq/articles/dd26b9afa43de4</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:06 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 09:00:07 +0000</pubDate>
     </item>
     <item>
-      <title>技術ブログを「書いてみようかな」と思うために、私が意識していること</title>
-      <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
-      <guid isPermaLink="false">https://zenn.dev/mossan06/articles/mossann-blog-motivate</guid>
+      <title>メタフレームワークと Hono</title>
+      <link>https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</link>
+      <guid isPermaLink="false">https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 04:00:05 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 08:54:25 +0000</pubDate>
     </item>
     <item>
-      <title>PdMのロールを担いたいエンジニアがやるべきこと</title>
-      <link>https://zenn.dev/my_vision/articles/62811e649f3912</link>
-      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/62811e649f3912</guid>
+      <title>その処理 wasm で書く？ JS で書く？</title>
+      <link>https://zenn.dev/progate/articles/when-to-use-wasm</link>
+      <guid isPermaLink="false">https://zenn.dev/progate/articles/when-to-use-wasm</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 03:05:48 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:14:35 +0000</pubDate>
     </item>
     <item>
-      <title>越境が大事っぽいけどむずい</title>
-      <link>https://zenn.dev/levtech/articles/0795f69b112afd</link>
-      <guid isPermaLink="false">https://zenn.dev/levtech/articles/0795f69b112afd</guid>
+      <title>Google Cloud の FDE について紹介</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</link>
+      <guid isPermaLink="false">https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Tue, 22 Dec 2026 03:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった</title>
-      <link>https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Sun, 20 Dec 2026 22:12:04 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 04:22:47 +0000</pubDate>
     </item>
     <item>
       <title>読んだら♡を送りませんか、というご提案</title>
@@ -91,60 +105,46 @@
       <pubDate>Mon, 21 Dec 2026 06:41:01 +0000</pubDate>
     </item>
     <item>
-      <title>Claude Codeで毎週1〜2分の機能説明動画を作っている話</title>
-      <link>https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？</title>
+      <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Mon, 21 Dec 2026 22:07:22 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 02:22:56 +0000</pubDate>
     </item>
     <item>
-      <title>謝罪（大嘘）ロボット &quot;御免田礼二&quot;</title>
-      <link>https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト</title>
+      <link>https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 22 Dec 2026 01:20:05 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 15:33:54 +0000</pubDate>
     </item>
     <item>
-      <title>なぜJetpack ComposeじゃなくViewなのか</title>
-      <link>https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <title>AI年表2026</title>
+      <link>https://qiita.com/shinnosuke_takami/items/562185b04f6402886e8e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/shinnosuke_takami/items/562185b04f6402886e8e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Mon, 21 Dec 2026 14:15:56 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 22:09:30 +0000</pubDate>
     </item>
     <item>
-      <title>情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構</title>
-      <link>https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</link>
-      <guid isPermaLink="false">https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 07:26:21 +0000</pubDate>
+      <title>AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった</title>
+      <link>https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 20 Dec 2026 22:12:04 +0000</pubDate>
     </item>
     <item>
-      <title>Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO</title>
-      <link>https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</link>
-      <guid isPermaLink="false">https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/</guid>
+      <title>セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog</title>
+      <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
+      <guid isPermaLink="false">https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 12:06:15 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 14:14:57 +0000</pubDate>
     </item>
     <item>
-      <title>デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)</title>
-      <link>https://www.oac.or.jp/news/6116/</link>
-      <guid isPermaLink="false">https://www.oac.or.jp/news/6116/</guid>
+      <title>Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG</title>
+      <link>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</link>
+      <guid isPermaLink="false">https://tech-blog.optim.co.jp/entry/2026/12/23/100000</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 06:48:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>さよなら Dev Containers｜TechRacho by BPS株式会社</title>
-      <link>https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344</link>
-      <guid isPermaLink="false">https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 08:46:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>究極のDocker代替コンテナ環境を求めて - Qiita</title>
-      <link>https://qiita.com/shibukawa/items/b11cd590952783b2b04a</link>
-      <guid isPermaLink="false">https://qiita.com/shibukawa/items/b11cd590952783b2b04a</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Tue, 22 Dec 2026 16:02:41 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 14:40:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
