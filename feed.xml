@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:31:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:21:49 +0000</lastBuildDate>
     <item>
-      <title>コーディングエージェントとライブラリの進化</title>
-      <link>https://zenn.dev/sisiodos/articles/25b075a80f269f</link>
-      <guid isPermaLink="false">https://zenn.dev/sisiodos/articles/25b075a80f269f</guid>
-      <description>[Score: 83] コーディングエージェントが既存共通ライブラリを再利用せず、直接再実装を選択する現象と課題を論じている。 / 生成コスト低下により個別最適の実装が選ばれ、ライブラリへの仕様フィードバックが失われる問題を指摘する。 / 機能テストは通過しても構造的健全性が損なわれる点を示し、AI時代のソフトウェア設計論として示唆に富む。 (Source: Zenn)</description>
-      <pubDate>Thu, 24 Dec 2026 01:21:11 +0000</pubDate>
+      <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
+      <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
+      <description>[Score: 90] JetBrainsが既存の個別IDE群の後継となる統合環境「JetBrains Focus」を発表しました。 / 全プログラミング言語に対応し、既存プロジェクトやプラグインとの完全な互換性を維持しています。 / AIエージェントが標準搭載され、基本機能は無料で提供される予定です。 (Source: Publickey)</description>
+      <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
     </item>
     <item>
-      <title>暗黙知をAIで言語化する</title>
-      <link>https://zenn.dev/mkj/articles/2a126f37f30b4a</link>
-      <guid isPermaLink="false">https://zenn.dev/mkj/articles/2a126f37f30b4a</guid>
-      <description>[Score: 80] 人間の熟練者の判断基準など、言語化が難しい「暗黙知」をAIエージェントとの対話で抽出する手法を提案。 / 心理学の知識抽出手法や機械学習の能動学習を取り入れ、仮説を効率的に弁別する比較質問を動的生成する。 / 検証可能性が重視されるAI自動化において、業務判断ルールの形式知化と再現性向上を可能にする試みである。 (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 15:00:06 +0000</pubDate>
+      <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
+      <link>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</guid>
+      <description>[Score: 88] JavaScript/TypeScriptランタイムのBun 1.5に事前（AOT）コンパイラ機能が搭載されました。 / 「bun compile」によりマシンコードへ直接変換し、最大4.7倍の高速起動と大幅な省メモリを実現します。 / 本番環境で利用可能な品質に達しており、CLIツールなどの配布や実行効率が大幅に向上します。 (Source: Publickey)</description>
+      <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
     </item>
     <item>
-      <title>オランダの裁判所、Metaに対して同国内でのスマートグラス販売停止を命じる</title>
-      <link>https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</link>
-      <guid isPermaLink="false">https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</guid>
-      <description>[Score: 78] オランダの裁判所が、Meta社に対して同国内でのスマートグラス製品の販売停止を命じた。 / プライバシー侵害の懸念やデータ保護規制、あるいは知的財産権の係争に関連した司法判断と推測される。 / ウェアラブルAI・スマートグラス市場の急速な普及に伴う法規制リスクを浮き彫りにする動きである。 (Source: Hacker News)</description>
-      <pubDate>Thu, 24 Dec 2026 11:23:22 +0000</pubDate>
+      <title>「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2167905.html</link>
+      <guid isPermaLink="false">https://forest.watch.impress.co.jp/docs/news/2167905.html</guid>
+      <description>[Score: 85] Windows Server 2022/2025のタスクスケジューラで、1月1日00:00:00開始のタスクが実行されない不具合が判明した。 / タスク未実行時でもイベントログに記録が残らないため、重要データのバックアップ等が失敗しても検知が困難なリスクがある。 / マイクロソフトは回避策として開始時刻を「00:01:00」へ1分遅らせるよう注意を呼びかけている。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 25 Dec 2026 06:29:34 +0000</pubDate>
     </item>
     <item>
-      <title>社内でローカルLLMを構築して使ってみた話</title>
-      <link>https://zenn.dev/genda_jp/articles/fbf3d38427d8cc</link>
-      <guid isPermaLink="false">https://zenn.dev/genda_jp/articles/fbf3d38427d8cc</guid>
-      <description>[Score: 75] ユニファイドメモリ構成のミニPCを検証機として導入し、社内向けローカルLLM環境を構築した事例記事。 / 外向き通信を絞りつつ、Cloudflare TunnelとOktaによるSSO認証を組み合わせて安全なリモート利用を実現した。 / 設計書レビュー等での評価を行い、クラウドモデルと並ぶ実用性や課題発見能力を確認している。 (Source: Zenn)</description>
-      <pubDate>Thu, 24 Dec 2026 02:39:11 +0000</pubDate>
+      <title>モンスト DB の Aurora 移行奮闘記</title>
+      <link>https://zenn.dev/mixi/articles/3f3206091ff47f</link>
+      <guid isPermaLink="false">https://zenn.dev/mixi/articles/3f3206091ff47f</guid>
+      <description>[Score: 82] 『モンスターストライク』の大規模オンプレミスMariaDB群をAWS Auroraへ移行した詳細レポート。 / 数百台規模・79組のデータベースを無停止・低影響で移行するため、backup機からのbinlogレプリケーションを活用。 / AWS DMS Validationによる文字セット衝突など、実際の運用移行で遭遇した具体的な落とし穴と解決策を解説。 (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 07:01:38 +0000</pubDate>
     </item>
     <item>
-      <title>チームビルディングとしての雑談のすすめ</title>
-      <link>https://zenn.dev/gonsee/articles/28b252377563f5</link>
-      <guid isPermaLink="false">https://zenn.dev/gonsee/articles/28b252377563f5</guid>
-      <description>[Score: 60] カレンダー共有サービスTimeTreeの開発チームが、定例会議で実践している「雑談会」の工夫を紹介している。 / 業務報告の前に日常や趣味を話すアイスブレイクを設け、希望者が事前にエントリーできる運用などを導入した。 / メンバー全員が良い効果を実感しており、リモート下での心理的安全性やコミュニケーション向上に寄与している。 (Source: Zenn)</description>
-      <pubDate>Thu, 24 Dec 2026 03:21:08 +0000</pubDate>
+      <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
+      <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
+      <description>[Score: 82] AWSの大規模分散データベース「Amazon Aurora DSQL」にナノ秒単位のポイントインタイムリカバリが追加されました。 / 最大35日前までの任意時刻の状態へ、既存クラスタに影響を与えず新規クラスタとして復元可能です。 / 誤操作や不具合時の細かい巻き戻しや、特定状態の検証を極めて高い精度で実現します。 (Source: Publickey)</description>
+      <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
     </item>
     <item>
-      <title>Open-source AI backers are organizing for a Washington fight</title>
-      <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-      <guid isPermaLink="false">https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</guid>
+      <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
+      <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
+      <guid isPermaLink="false">https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</guid>
+      <description>[Score: 78] リバースエンジニアリングコンテスト「Flare-On Challenge」で筆者が初めて全問攻略を達成した。 / 従来は数年かかると見られていた解析の自動化が、最新LLMへのプロンプト入力だけで次々と解ける水準に達している。 / これまで高度な職人芸とされていたマルウェア解析やリバースエンジニアリングがAIに代替されつつある現実が綴られている。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 25 Dec 2026 15:08:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>CI/CD をコツコツ改善したら、半分の時間になった</title>
+      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
+      <guid isPermaLink="false">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
+      <description>[Score: 76] AI（Claude Code）による開発加速でPRやテストが増加し、ボトルネック化したCI/CDの改善事例。 / E2Eテストや検証環境デプロイの並列化、oxlint/oxfmt導入などを積み重ね、全体の実行時間を大幅に短縮した。 / 検証環境デプロイとE2Eの所要時間を30分から11分に削減し、開発チーム全体の開発生産性を向上させた。 (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 07:41:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title>
+      <link>https://www.publickey1.jp/blog/26/ai3040.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/ai3040.html</guid>
+      <description>[Score: 76] 矢野経済研究所の調査によると、国内企業の30.4%が全社的、42.4%が一部署で生成AIを活用しており、合計7割を超えた。 / 2023年時点の利用率約10%からわずか3年で急速に企業の現場へと浸透したことが示された。 / 導入率の急伸に伴い、現在は単なる導入から「基幹業務に組み込んで成果を出せるか」へ焦点が移っていると分析している。 (Source: Publickey)</description>
+      <pubDate>Wed, 23 Dec 2026 15:37:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</title>
+      <link>https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</link>
+      <guid isPermaLink="false">https://zenn.dev/deepgroove_blog/articles/89eb867105ef99</guid>
+      <description>[Score: 75] 歴史上「計算手」からプログラマーへ役割が変わった経緯を手がかりに、AI時代におけるエンジニアのキャリアを考察。 / コード生成をAIが担う時代において、エンジニアは単なる実装ではなく「価値」と「体験」を定義する側への移行が求められる。 / Anthropicの分析などを交え、「何をするか」を判断する人間の本質的な役割と向き合い方を提示している。 (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 05:23:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+      <link>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</link>
+      <guid isPermaLink="false">https://zenn.dev/ubie_dev/articles/42b611fb439c4b</guid>
+      <description>[Score: 73] 「単体テストを捨てて全部E2Eにすべき」という過激な議論を題材に、テスト自動化の本質を考察した記事。 / テストの価値は実際の使われ方に近いほど高まるため、ユーザー導線や振る舞いを網羅するE2Eの重要性を再評価している。 / ツールやインフラの進化によりE2Eテストの実行コストや不安定さが改善されつつある背景を解説している。 (Source: Zenn)</description>
+      <pubDate>Fri, 25 Dec 2026 01:08:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara</title>
+      <link>https://note.com/universax/n/n24a54bb0d268</link>
+      <guid isPermaLink="false">https://note.com/universax/n/n24a54bb0d268</guid>
+      <description>[Score: 72] LLMやAIエージェントの進化により設計からコードレビューまでが自動化され、開発プロセスから人間が排除されつつある。 / 「生産性」向上の作業は機械に任せて人間はあえて「暇と退屈」を獲得し、個人のユニークな凹凸を再発見すべきと提唱している。 / エンジニア業務を丸ごとAI化するための言語化基準や、AI前提時代における組織のあり方を論じている。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 25 Dec 2026 12:08:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inference Cooperative：協同組合型の倫理的AI推論プラットフォーム</title>
+      <link>https://docs.inference.coop/</link>
+      <guid isPermaLink="false">https://docs.inference.coop/</guid>
+      <description>[Score: 68] 参加メンバーが共同でガバナンスを担う、倫理的AI推論を提供するプロジェクトが登場した。 / 利用者はスライド制の会費を支払うことで、共有の協同管理インフラを介したチャットやAPIアクセスを利用可能。 / 非営利団体のMetagovが支援し、Open Collectiveを通じて資金を募りながら持続可能なAI基盤を目指す。 (Source: Hacker News)</description>
+      <pubDate>Fri, 25 Dec 2026 15:49:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Express APIをJWTリフレッシュトークンでセキュアにする方法</title>
+      <link>https://dev.to/udevart/cara-mengamankan-api-express-dengan-jwt-refresh-token-1524</link>
+      <guid isPermaLink="false">https://dev.to/udevart/cara-mengamankan-api-express-dengan-jwt-refresh-token-1524</guid>
+      <description>[Score: 68] LocalStorageへのアクセストークン保存によるXSS経由のクレデンシャル盗難リスクを解説しています。 / 有効期限の短いアクセストークンとHttpOnly Cookieを用いたリフレッシュトークンの二重構成を推奨しています。 / 利便性を保ちつつExpress.jsでの安全な認証基盤を構築する実装ベストプラクティスです。 (Source: Dev.to)</description>
+      <pubDate>Sat, 26 Dec 2026 02:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！</title>
+      <link>https://www.publickey1.jp/blog/26/2026publickey_10.html</link>
+      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/2026publickey_10.html</guid>
+      <description>[Score: 65] IT系技術メディアPublickeyが2026年に最も読まれた年間アクセスランキングトップ10を発表した。 / 1位の「Coreutils for Windows」や2位の「WSL containers」など、Windows上でのLinux環境強化が上位を独占した。 / 3位にはGoogleの「Antigravity 2.0」が入り、開発環境やOS基盤に関する進化が強い関心を集めている。 (Source: Publickey)</description>
+      <pubDate>Thu, 24 Dec 2026 14:12:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>開発者とQA向けに構築したサーバー送信ゼロのブラウザツール6選</title>
+      <link>https://dev.to/subgo-id/6-zero-upload-browser-tools-we-built-for-developers-qa-59f0</link>
+      <guid isPermaLink="false">https://dev.to/subgo-id/6-zero-upload-browser-tools-we-built-for-developers-qa-59f0</guid>
+      <description>[Score: 65] 外部サーバーへデータを送信せずブラウザ内で完結する開発者・QA向けWebツール「Subgo.id」が紹介されています。 / JSON整形やCSVビューワー、テキスト差分比較など日常業務で頻出するツールを提供します。 / 機密データや本番ログの漏洩を防ぎつつ、快適にデータ検証・フォーマットが可能です。 (Source: Dev.to)</description>
+      <pubDate>Sat, 26 Dec 2026 02:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>会議室の共有インタラクティブディスプレイ：初回オンライントライアル前にIT部門が完了すべき7つの準備</title>
+      <link>https://dev.to/taddisplay/man-hinh-tuong-tac-dung-chung-o-phong-hop-7-viec-it-nen-xong-truoc-buoi-hop-truc-tuyen-dau-tien-49bi</link>
+      <guid isPermaLink="false">https://dev.to/taddisplay/man-hinh-tuong-tac-dung-chung-o-phong-hop-7-viec-it-nen-xong-truoc-buoi-hop-truc-tuyen-dau-tien-49bi</guid>
+      <description>[Score: 60] 会議室のインタラクティブディスプレイを導入する際にIT担当者が行うべき事前設定を解説しています。 / ネットワークの有線接続、企業LANへのデバイス事前登録、ゲスト用HDMIの用意などを推奨しています。 / 個人アカウントの利用を避けて専用共有アカウントを作成するなどセキュリティ配慮も網羅しています。 (Source: Dev.to)</description>
+      <pubDate>Sat, 26 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」</title>
+      <link>https://togetter.com/li/2789654</link>
+      <guid isPermaLink="false">https://togetter.com/li/2789654</guid>
+      <description>[Score: 55] システムの適正価格をソースコードの文字数とライターの原稿単価から算出されたという理不尽な体験談がSNSで話題を呼んでいる。 / 文字数やステップ数などの表面的な分量だけで成果物の価値を測ろうとする非IT職との認識ギャップが浮き彫りとなった。 / 多くのエンジニアから共感や呆れの声が上がり、冗長なコード記述などの皮肉を交えた反響が寄せられている。 (Source: はてなブックマーク)</description>
+      <pubDate>Fri, 25 Dec 2026 20:03:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid isPermaLink="false">https://freenet.org/about/news/freenet-1-0/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Wed, 23 Dec 2026 19:17:45 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:01:56 +0000</pubDate>
     </item>
     <item>
-      <title>Getting Started with Open Models</title>
-      <link>https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</link>
-      <guid isPermaLink="false">https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</guid>
+      <title>Bash is the only tool a coding agent needs</title>
+      <link>https://ytimesy.com/blog/bash-only</link>
+      <guid isPermaLink="false">https://ytimesy.com/blog/bash-only</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 21 Dec 2026 14:59:51 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
     </item>
     <item>
-      <title>Backdoor in upstream anacron since Dec 2025</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
-      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/24/12</guid>
+      <title>Ask HN: What fiction books have you been reading in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51053147</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51053147</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 24 Dec 2026 19:48:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>A full 0-click AirDrop chain from a TLS bug</title>
-      <link>https://calif.io/research/airdrop</link>
-      <guid isPermaLink="false">https://calif.io/research/airdrop</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 24 Dec 2026 21:42:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
-      <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
-      <guid isPermaLink="false">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Thu, 24 Dec 2026 15:42:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly</title>
-      <link>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</link>
-      <guid isPermaLink="false">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 25 Dec 2026 01:04:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>フロントエンドテストを速くしたいならVitestの設定を見直そう</title>
-      <link>https://zenn.dev/socialplus/articles/a06277d632f76d</link>
-      <guid isPermaLink="false">https://zenn.dev/socialplus/articles/a06277d632f76d</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>技術者倫理のないバイブコーダー増えすぎじゃないですか？？</title>
-      <link>https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Wed, 23 Dec 2026 02:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト</title>
-      <link>https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 22 Dec 2026 15:33:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>開発以外でバリューを出す</title>
-      <link>https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 22 Dec 2026 23:22:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>【AI vs サンタ】1歳の娘へのクリスマスプレゼント対決！サンタ（親）がAIに負けるわけないよね（フラグ）</title>
-      <link>https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Thu, 24 Dec 2026 01:10:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた</title>
-      <link>https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Tue, 22 Dec 2026 15:55:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年末、AI コーディング環境の現在地</title>
-      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
-      <guid isPermaLink="false">https://zenn.dev/route06/articles/ada3490bde22a4</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 24 Dec 2026 10:07:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ</title>
-      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
-      <guid isPermaLink="false">https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 24 Dec 2026 16:32:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>3Dモデリングの用語と手法</title>
-      <link>https://kotokata.makery.co.jp/modeling</link>
-      <guid isPermaLink="false">https://kotokata.makery.co.jp/modeling</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Thu, 24 Dec 2026 00:54:30 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 19:53:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
