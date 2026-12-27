@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-13T18:40:45.123475+09:00",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "article_count": 222,
-  "overview": "今週はOpenAIの最新フラグシップモデル「GPT-6.3 Astra」の発表や、API消費の大半を自律型エージェントが占める実態など、AIエージェント化の急加速を象徴するニュースが目立ちました。これに伴い、AI生成コードの信頼性担保やシステム堅牢化を目的として、Lean 4をはじめとする形式手法を導入する動きが急速に広がりを見せています。また、Chromeの耐量子暗号（PQC）への迅速な移行やサプライチェーン侵害の報告など、次世代のセキュリティ脅威への対抗策も重要な焦点となりました。",
+  "generated_at": "2026-12-27T10:32:38.389843+09:00",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "article_count": 220,
+  "overview": "今週はClaude 5.6シリーズの登場やNVIDIAのPC操作エージェント「NOCA」の発表など、フロンティアAIモデルとその自律的タスク遂行能力の進化が大きな注目を集めました。あわせてJetBrainsによる次世代IDE「JetBrains Focus」の発表やBunのAOTコンパイラ搭載など、開発者ツールチェーンの抜本的な刷新も加速しています。一方でGeminiの認可不備による情報漏洩など、急速に普及するAI基盤のセキュリティ課題も浮き彫りとなった1週間でした。",
   "trends": [
-    "次世代マルチモーダルモデルと自律型AIエージェントの台頭",
-    "Lean 4等の形式手法を活用したコード検証・仕様整合",
-    "耐量子計算機暗号（PQC）の実装と移行課題",
-    "開発者エコシステムを標的としたサプライチェーンセキュリティ"
+    "フロンティアモデルの空間認識・自律PC操作能力の進化",
+    "AIエージェント協調を前提とした開発環境・ランタイムの再設計",
+    "生成AIサービスおよび開発サプライチェーンのセキュリティリスク",
+    "AIエージェント普及に伴うソフトウェア設計思想の変容"
   ],
   "highlights": [
     {
-      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言",
-      "url": "https://japan.cnet.com/article/35256246/",
-      "comment": "ネイティブでの動画・音声処理や長時間自律改善モードを備えたOpenAIの新たな主力モデルであり、今後のAI業界に決定的な影響を与える発表です。"
+      "title": "Claude Opus 5.6およびSonnet 5.6のリリース",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "comment": "視覚・空間認識能力が飛躍的に向上した最高峰モデルの登場であり、今後のAI開発のベンチマークとなるため。"
     },
     {
-      "title": "AIの現状 2026年版（OpenRouterレポート）",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "comment": "トークン消費の約8割を自律型AIエージェントが占めている実態が示され、ソフトウェア利用のパラダイムシフトが数値で実証された重要なレポートです。"
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "comment": "老舗IDEベンダーが基本無料・全言語対応・AIエージェント統合へと大きく舵を切った歴史的な転換点であるため。"
     },
     {
-      "title": "コンパイル時に検証するメモリ安全なCおよびC++",
-      "url": "https://safe-c-project.github.io/",
-      "comment": "定理証明系Leanを活用してC/C++のメモリ安全性をコンパイル時に形式検証する野心的な取り組みであり、レガシー基盤の安全性向上に一石を投じています。"
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): 安全でスケーラブルなコンピュータ操作",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "comment": "安全かつ大規模にPC操作を自律遂行するフレームワークであり、Computer Useモデルの実用化を加速させる重要発表のため。"
     },
     {
-      "title": "Chrome、設定署名をP-256から耐量子ハイブリッド（MLDSA + P-256）へ迅速に切り替え",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "comment": "ブラウザ設定署名を耐量子ハイブリッド暗号へいち早く完全展開した先駆的事例であり、PQC実用化の現実的な進展を示しています。"
+      "title": "全ユーザーのGeminiチャットタイトルをリアルタイム取得できてしまった脆弱性",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "comment": "認可チェックの不備が全ユーザーのチャットタイトル漏洩につながるという、AIサービス設計における重大な警鐘となったため。"
     },
     {
-      "title": "2026年5月のGitHubセキュリティインシデントに関する最新情報",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "comment": "VS Code拡張機能を通じた開発者認証情報の持ち出しインシデントであり、開発ツールチェーンを狙うサプライチェーン攻撃の深刻さを浮き彫りにしています。"
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "comment": "JS/TSコードのネイティブバイナリ変換により起動速度を最大4.7倍に向上させ、ランタイムエコシステムに大きな影響を与えるため。"
     }
   ]
 }
