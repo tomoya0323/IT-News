@@ -5,139 +5,97 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:21:43 +0000</lastBuildDate>
     <item>
-      <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
-      <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</guid>
-      <description>[Score: 92] JetBrainsは既存のIDE製品群の後継となる新統合開発環境「JetBrains Focus」を発表した。 / 基本無料で全プログラミング言語に対応し、既存プラグインやプロジェクトとの完全互換性を備える。 / ClaudeやCodexなどのAIエージェントが標準搭載され、次世代のコーディング環境を提供する。 (Source: Publickey)</description>
-      <pubDate>Mon, 21 Dec 2026 15:05:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載</title>
-      <link>https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html</guid>
-      <description>[Score: 86] Bun 1.5にて、JS/TSをマシンコードに直接変換するAOT（事前）コンパイラ機能が搭載された。 / ウォームアップ不要で起動できるため起動速度が最大4.7倍高速化し、メモリやCPUの消費も大幅削減する。 / 「bun compile」コマンドにより、プロダクション利用可能な品質で高速なスタンドアロン実行を実現する。 (Source: Publickey)</description>
-      <pubDate>Mon, 21 Dec 2026 02:30:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>わずか34MBで75言語対応：Telegramの音声認識モデル「TinyASR」の優れた点</title>
-      <link>https://dev.to/dishant0406/34-mb-75-languages-what-telegrams-tinyasr-gets-right-1gjf</link>
-      <guid isPermaLink="false">https://dev.to/dishant0406/34-mb-75-languages-what-telegrams-tinyasr-gets-right-1gjf</guid>
-      <description>[Score: 81] Telegramが公開した音声認識ライブラリ「TinyASR」が、モデルサイズ約30〜38MBと超軽量で注目を集めている。 / ブラウザのWasm環境でも約46MBのRAMで動作し、クラウドAPIに頼らないオンデバイス音声認識を実現する。 / 英語以外の一部言語（ヒンディー語やベンガル語など）では既存の大手モデルを上回る単語誤り率の低さを記録している。 (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 01:57:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
-      <link>https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html</guid>
-      <description>[Score: 75] AWSの大規模分散データベース「Amazon Aurora DSQL」に新機能が追加された。 / 最大35日前までナノ秒単位で任意の時刻を指定し、データベースを復旧できるポイントインタイムリカバリに対応した。 / 誤操作や不具合時のデータ復旧だけでなく、テスト環境での特定状態の再現にも高精度で役立つ。 (Source: Publickey)</description>
-      <pubDate>Tue, 22 Dec 2026 15:27:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title>
-      <link>https://www.publickey1.jp/blog/26/ai3040.html</link>
-      <guid isPermaLink="false">https://www.publickey1.jp/blog/26/ai3040.html</guid>
-      <description>[Score: 68] 矢野経済研究所の調査によると、国内企業の約70％以上が生成AIを活用していることが判明した。 / 全社活用が30.4％、一部部署活用が42.4％となり、3年前の約10％から急速に普及が進んでいる。 / 今後は単なる導入にとどまらず、基幹業務に組み込んで組織全体の成果へ繋げることが焦点となる。 (Source: Publickey)</description>
-      <pubDate>Wed, 23 Dec 2026 15:37:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>データベースなしで編集済み動画を共有する：編集内容そのものをURLにする試み</title>
-      <link>https://dev.to/sai_venkat_challa/sharing-an-edited-film-with-no-database-the-edit-is-the-url-50od</link>
-      <guid isPermaLink="false">https://dev.to/sai_venkat_challa/sharing-an-edited-film-with-no-database-the-edit-is-the-url-50od</guid>
-      <description>[Score: 64] 動画をMP4ではなくSVGとアニメーションスクリプトで扱い、変更点のみをURLに持たせるアーキテクチャを紹介。 / サーバー側のデータベースやファイル保存、ユーザー登録を一切行わずに編集状態の共有を可能にする。 / スクリプトインジェクション等の脆弱性を防ぐため、URLには実行コードではなく定義済み識別子のみを許可する工夫が施されている。 (Source: Dev.to)</description>
-      <pubDate>Mon, 28 Dec 2026 01:57:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>M4 Max on Linux: up to 2.8× the battery life</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <guid isPermaLink="false">https://axxzywastaken.github.io/aurora-feed/</guid>
+      <title>Claymation with Three.js</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid isPermaLink="false">https://github.com/fournarin/claymation</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
     </item>
     <item>
-      <title>Ansible Galaxy down over 24 hours, no ETA for recovery</title>
-      <link>https://status.ansible.community</link>
-      <guid isPermaLink="false">https://status.ansible.community</guid>
+      <title>What will enter the public domain in 2027?</title>
+      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
+      <guid isPermaLink="false">https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 19:39:32 +0000</pubDate>
     </item>
     <item>
-      <title>Pulling up the ladder, locking down the future</title>
-      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-      <guid isPermaLink="false">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
+      <title>Humane</title>
+      <link>https://www.yanirnulman.com/humane</link>
+      <guid isPermaLink="false">https://www.yanirnulman.com/humane</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 15:02:38 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 01:13:50 +0000</pubDate>
     </item>
     <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <guid isPermaLink="false">http://chunkofcoal.com/posts/gpu-json/</guid>
+      <title>Major breach of Ansible's official registry</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
     </item>
     <item>
-      <title>Ask HN: What are you building in your Christmas holidays?</title>
-      <link>https://news.ycombinator.com/item?id=51080177</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51080177</guid>
+      <title>The recovery of the Morris Worm's original source code, after 38 years</title>
+      <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
+      <guid isPermaLink="false">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 01:14:56 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 22:13:22 +0000</pubDate>
     </item>
     <item>
-      <title>Running neural nets in Super Mario Bros. via arbitrary code execution</title>
-      <link>https://echo.ls/smb1-ace/</link>
-      <guid isPermaLink="false">https://echo.ls/smb1-ace/</guid>
+      <title>Time to DeClaude</title>
+      <link>https://de-claude.net/</link>
+      <guid isPermaLink="false">https://de-claude.net/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 00:21:13 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
     </item>
     <item>
-      <title>New Collision Attacks on SHA-512</title>
-      <link>https://eprint.iacr.org/2026/3595</link>
-      <guid isPermaLink="false">https://eprint.iacr.org/2026/3595</guid>
+      <title>The Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
     </item>
     <item>
-      <title>Everything I know about arithmetic tensor geometry</title>
-      <link>http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html</link>
-      <guid isPermaLink="false">http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html</guid>
+      <title>OpenRouter for Uncensored Models</title>
+      <link>https://openuncensored.com</link>
+      <guid isPermaLink="false">https://openuncensored.com</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Fri, 25 Dec 2026 02:05:02 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 01:30:04 +0000</pubDate>
     </item>
     <item>
-      <title>パスキーだから安全だとは思うなよ</title>
-      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
-      <guid isPermaLink="false">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
+      <title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
+      <link>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</link>
+      <guid isPermaLink="false">https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 09:00:08 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>ping はもう setuid されていないし、raw socket も使ってない</title>
-      <link>https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</link>
-      <guid isPermaLink="false">https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264</guid>
+      <title>守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した</title>
+      <link>https://zenn.dev/tikedash/articles/3b46fbb542f949</link>
+      <guid isPermaLink="false">https://zenn.dev/tikedash/articles/3b46fbb542f949</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 07:43:48 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
     </item>
     <item>
-      <title>RTX4090で日本語LLMはフルスクラッチできるのか</title>
-      <link>https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</link>
-      <guid isPermaLink="false">https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc</guid>
+      <title>WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった</title>
+      <link>https://zenn.dev/herosoundiy/articles/96fcd2c266f74b</link>
+      <guid isPermaLink="false">https://zenn.dev/herosoundiy/articles/96fcd2c266f74b</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 07:41:58 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 22:09:52 +0000</pubDate>
     </item>
     <item>
-      <title>投資界隈の「逆神」を数理モデルで考えてみた</title>
-      <link>https://zenn.dev/ageonsen/articles/d1a97a62989d29</link>
-      <guid isPermaLink="false">https://zenn.dev/ageonsen/articles/d1a97a62989d29</guid>
+      <title>重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる</title>
+      <link>https://zenn.dev/fujishu/articles/331aae2596d568</link>
+      <guid isPermaLink="false">https://zenn.dev/fujishu/articles/331aae2596d568</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Sun, 27 Dec 2026 02:55:35 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 11:45:19 +0000</pubDate>
     </item>
     <item>
-      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
-      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
-      <guid isPermaLink="false">https://zenn.dev/karamage/articles/0ef44d8437e7b7</guid>
+      <title>SNSの隅に小さな広場を作った話</title>
+      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
+      <guid isPermaLink="false">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Sat, 26 Dec 2026 08:42:17 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
     </item>
     <item>
       <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
@@ -145,6 +103,48 @@
       <guid isPermaLink="false">https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
       <pubDate>Sun, 27 Dec 2026 01:25:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>「人が書きました」っていいよね</title>
+      <link>https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 00:18:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
+      <link>https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 17:04:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>装飾画像のaltは空（alt=&quot;&quot;）なんじゃなかったの？</title>
+      <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>データ指向アプリケーションデザインを読んでみた！</title>
+      <link>https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <pubDate>Mon, 28 Dec 2026 08:13:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博</title>
+      <link>https://note.com/takahiroanno/n/n3e38ba985fbb</link>
+      <guid isPermaLink="false">https://note.com/takahiroanno/n/n3e38ba985fbb</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 13:54:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）</title>
+      <link>https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/</link>
+      <guid isPermaLink="false">https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/</guid>
+      <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
+      <pubDate>Mon, 28 Dec 2026 05:58:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
