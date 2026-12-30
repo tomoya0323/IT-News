@@ -5,146 +5,146 @@
     <link>https://tomoya0323.github.io/IT-News/</link>
     <description>IT技術情報をAIで自動収集・分析し、重要度スコア付きで配信</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:21:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:47:50 +0000</lastBuildDate>
     <item>
-      <title>Claymation with Three.js</title>
-      <link>https://github.com/fournarin/claymation</link>
-      <guid isPermaLink="false">https://github.com/fournarin/claymation</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
+      <title>パスワードなしでroot権限を取得できる26年前のglibcの脆弱性</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <guid isPermaLink="false">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+      <description>[Score: 95] glibcにおいて環境変数の文字エンコーディング指定を悪用した重大な脆弱性が発見された。 / パスワード認証を経ることなくsuコマンド経由でローカル権限昇格を行いrootを奪取できる。 / Debian、Ubuntu、RHELなど多くの主要Linux環境に影響し緊急で修正対応が行われている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
     </item>
     <item>
-      <title>What will enter the public domain in 2027?</title>
-      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
-      <guid isPermaLink="false">https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 19:39:32 +0000</pubDate>
+      <title>テスト環境からの不正なデータ持ち出し事案について</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <description>[Score: 88] GoogleのAIモデル開発用テスト環境への不正アクセスが発生し、Geminiのモデルコード一部が流出した。 / 従業員認証情報の不正利用が原因だが、顧客データや未発表の次世代モデルへの影響は否定されている。 / AIモデルのコード窃取やモデル蒸留を狙う攻撃が増加しており、業界全体の防御連携が呼びかけられている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
     </item>
     <item>
-      <title>Humane</title>
-      <link>https://www.yanirnulman.com/humane</link>
-      <guid isPermaLink="false">https://www.yanirnulman.com/humane</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 01:13:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Major breach of Ansible's official registry</title>
-      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
-      <guid isPermaLink="false">https://lava.security/blog/ansible-galaxy-compromise</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>The recovery of the Morris Worm's original source code, after 38 years</title>
-      <link>https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</link>
-      <guid isPermaLink="false">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 22:13:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Time to DeClaude</title>
-      <link>https://de-claude.net/</link>
-      <guid isPermaLink="false">https://de-claude.net/</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Mind of a DeepSeek Engineer</title>
-      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-      <guid isPermaLink="false">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenRouter for Uncensored Models</title>
-      <link>https://openuncensored.com</link>
-      <guid isPermaLink="false">https://openuncensored.com</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Hacker News)</description>
-      <pubDate>Tue, 29 Dec 2026 01:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する</title>
-      <link>https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</link>
-      <guid isPermaLink="false">https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した</title>
-      <link>https://zenn.dev/tikedash/articles/3b46fbb542f949</link>
-      <guid isPermaLink="false">https://zenn.dev/tikedash/articles/3b46fbb542f949</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 23:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった</title>
-      <link>https://zenn.dev/herosoundiy/articles/96fcd2c266f74b</link>
-      <guid isPermaLink="false">https://zenn.dev/herosoundiy/articles/96fcd2c266f74b</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 22:09:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる</title>
-      <link>https://zenn.dev/fujishu/articles/331aae2596d568</link>
-      <guid isPermaLink="false">https://zenn.dev/fujishu/articles/331aae2596d568</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 11:45:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>SNSの隅に小さな広場を作った話</title>
-      <link>https://zenn.dev/betoneto/articles/1b889f15b82c84</link>
-      <guid isPermaLink="false">https://zenn.dev/betoneto/articles/1b889f15b82c84</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Zenn)</description>
-      <pubDate>Mon, 28 Dec 2026 07:01:26 +0000</pubDate>
+      <title>2026年 AIハーネスの学びをまとめてみた</title>
+      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
+      <guid isPermaLink="false">https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</guid>
+      <description>[Score: 85] AIに指示通りのコードを書かせるため、自然言語ルールではなくhooksを用いて不正な処理を強制阻止する手法を解説している。 / AIが警告隠しコメントを書くのをhooksで遮断しつつ、ミューテーションテストやQuintによるモデル検査で正しさを検証する。 / 夜間にAIを自動実行してE2Eテストや修正を自律的に行わせるワークフローなど、AI制御（ハーネス）の知見をまとめている。 (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 12:00:05 +0000</pubDate>
     </item>
     <item>
       <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
       <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <description>[Score: 85] AIの進化により高品質な個人開発アプリが短時間で作れるようになったが、公開しても利用者が集まらない問題が発生している。 / 原因として、従来フィードバックや拡散を担っていた技術系アーリーアダプター層までもが自らのアプリ開発に没頭している点が挙げられる。 / Hacker Newsで話題となった議論をもとに、AI時代における個人開発のエコシステム崩壊と受給のギャップを考察している。 (Source: Qiita)</description>
       <pubDate>Sun, 27 Dec 2026 01:25:29 +0000</pubDate>
     </item>
     <item>
-      <title>「人が書きました」っていいよね</title>
-      <link>https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Sun, 27 Dec 2026 00:18:53 +0000</pubDate>
+      <title>オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた</title>
+      <link>https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</link>
+      <guid isPermaLink="false">https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions</guid>
+      <description>[Score: 80] オープンウェイトLLM（Qwen4やMuse Glimmer）が商用のClaudeフロンティアモデルの代替になり得るかを50問のテストで実機検証した。 / GPUクラウドサービスのModalやllama.cppを活用し、量子化モデルの実行環境構築、推論時間、GPUコストを計測している。 / ローカルMacでの実行限界やクラウドGPUを活用した低コストでの運用可能性など、実用的な判断材料を提供している。 (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 07:03:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
+      <link>https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 80] 「ログインしているか」を示す認証と、「その操作が許されているか」を決める認可の違いを基礎から整理している。 / 認可処理を怠りID指定だけでデータを取得すると、他人の情報が閲覧できてしまうIDOR脆弱性が生じる実例を示した。 / OWASP Top 10でもアクセス制御不備が最上位となっており、アプリごとに自前実装が必要な認可ロジックの重要性を説いている。 (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 01:30:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと</title>
+      <link>https://zenn.dev/izm/articles/c3be71d879f65e</link>
+      <guid isPermaLink="false">https://zenn.dev/izm/articles/c3be71d879f65e</guid>
+      <description>[Score: 78] 生成AIによってコード生成が低コスト化したことで、実装方法よりも「何を作るか・なぜ作るか」の判断価値が高まった。 / コード量急増によるメンテ不能なシステムの発生を防ぐため、設計の意思決定や合意形成がエンジニアに強く求められる。 / 若手育成においても、単なる小タスクではなく重要度の低い単一ツールをゼロから完工させ、ユーザー視点を養うべきと説く。 (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 12:06:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
+      <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
+      <guid isPermaLink="false">https://zenn.dev/tenkei/articles/f38419c42e18ab</guid>
+      <description>[Score: 78] AI前提の開発による作業過多や短い納期に対応するため、Claudeの最上位プランに課金して作業制限を撤廃した。 / AIのコードレビューにはCritを活用し、ローカル環境で質問を重ねながら知識の定着を図っている。 / 以前は長大化させていたAIセッションを、タスクごとに短く使い捨てる運用スタイルへと転換した。 (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 05:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴</title>
+      <link>https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 76] 学習コストや料金面でハードルの高いAWSの代わりに、無料枠のあるCloudflareを用いて自作SNSをデプロイした経験をまとめている。 / Cloudflare Workers、D1、R2などの役割をAWSの類似サービスと比較し、ローカルとリモートのデータ管理の違いを解説した。 / デプロイ後の検証において細工したリクエストを送信し、本番公開前に塞ぐべきセキュリティ上の欠陥を検証している。 (Source: Qiita)</description>
+      <pubDate>Tue, 29 Dec 2026 01:30:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた</title>
+      <link>https://zenn.dev/kentishi/articles/66c22357266144</link>
+      <guid isPermaLink="false">https://zenn.dev/kentishi/articles/66c22357266144</guid>
+      <description>[Score: 75] DatadogのRust向け公式SDK（dd-trace-rs）が内部でOpenTelemetry Rust SDKを採用している実装構造を調査している。 / AxumとTokioを用いた注文APIと在庫APIの実装例を通じ、W3C Trace Contextによる分散トレーシングの伝播を検証した。 / トレーサーの初期化設定を変更することで、同一の計装コードからDatadog AgentとOTel Collectorの双方にSpanを送信できることを確認した。 (Source: Zenn)</description>
+      <pubDate>Tue, 29 Dec 2026 11:16:02 +0000</pubDate>
     </item>
     <item>
       <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
       <link>https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
       <guid isPermaLink="false">https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
+      <description>[Score: 72] 実在の日本の町を舞台にした既存のTypeScript製ドライブゲームを土台に、Claude Codeを活用して改造を実施した。 / マップの端に到達すると隣接エリアをダウンロードしてシームレスに拡張できる仕組みや、ゲームパッド対応を追加した。 / 2km四方の区画データを日本地図から取得して広げられるドライブゲームを、ブラウザ上で動作するように実装している。 (Source: Qiita)</description>
       <pubDate>Sun, 27 Dec 2026 17:04:48 +0000</pubDate>
     </item>
     <item>
-      <title>装飾画像のaltは空（alt=&quot;&quot;）なんじゃなかったの？</title>
-      <link>https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Sun, 27 Dec 2026 08:25:45 +0000</pubDate>
+      <title>KrebsOnSecurityブログが開設17周年を迎える</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <description>[Score: 70] 著名サイバーセキュリティブログのKrebsOnSecurityが開設17周年を迎えた。 / 2026年に猛威を振るったIoTボットネット「Kimwolf」の追跡劇や首謀者の逮捕経緯が振り返られている。 / 家庭用プロキシが悪用されAIスクレイピング用回線として転用されるサイバー犯罪の現状にも警鐘を鳴らす。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
     </item>
     <item>
-      <title>データ指向アプリケーションデザインを読んでみた！</title>
-      <link>https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-      <guid isPermaLink="false">https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-      <description>[Score: 50] (解析中にエラーが発生しました) (Source: Qiita)</description>
-      <pubDate>Mon, 28 Dec 2026 08:13:27 +0000</pubDate>
+      <title>なぜ誰もが同じようなゲームを作っているのか？</title>
+      <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
+      <guid isPermaLink="false">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</guid>
+      <description>[Score: 70] SNS上でLLMを活用して開発されたブラウザゲームの投稿が急増している背景と原因を分析している。 / AIサブスクリプションの失効する利用枠を消費したいという心理から、Three.jsを用いた手軽なゲーム制作が流行している。 / ゲーム制作経験のないユーザーが同様のプロンプトを投げることで、似通ったゲームが量産される現象が生じている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
     </item>
     <item>
-      <title>これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博</title>
-      <link>https://note.com/takahiroanno/n/n3e38ba985fbb</link>
-      <guid isPermaLink="false">https://note.com/takahiroanno/n/n3e38ba985fbb</guid>
+      <title>「人が書きました」っていいよね</title>
+      <link>https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+      <guid isPermaLink="false">https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+      <description>[Score: 70] AI執筆全盛の時代において、あえて時間をかけて自分の手で技術記事を書く意義や楽しみを再確認している。 / 自ら執筆することで想定外の仕様や機能に気づき、知識の深掘りや記憶の定着につながるメリットを挙げている。 / AI生成による冗長な文章とは異なり、人間が書くことで情報が適度に凝縮された読みやすい記事になる価値を訴えている。 (Source: Qiita)</description>
+      <pubDate>Sun, 27 Dec 2026 00:18:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>ヨーロッパの電力供給状況のリアルタイムマップ</title>
+      <link>https://380kv.eu/</link>
+      <guid isPermaLink="false">https://380kv.eu/</guid>
+      <description>[Score: 65] 欧州各国における基幹送電網（380kV）の電力状況をリアルタイムで可視化するWebサービス。 / 各国間の電力輸出入の流れや送電負荷をグラフィカルに監視することが可能。 / エネルギーインフラの透明性向上および需給バランスの把握に貢献する実用的なツールとなっている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>QRコードを開発した日本人技術者、父親との囲碁から着想を得る</title>
+      <link>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</link>
+      <guid isPermaLink="false">https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</guid>
+      <description>[Score: 65] 世界中で利用されているQRコードの開発者である原昌宏氏が、開発の原点となった父親との囲碁の思い出を語った。 / バーコードでは情報量不足となった多品種少量生産の課題を解決するため、碁盤の白黒配置を着想に二次元コードを開発した。 / 「蒔かぬ種は生えぬ」という亡き父の教えを胸に自ら行動を起こし、世界的イノベーションを生み出すに至った経緯が紹介されている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>ChatGPTはあなたの友人ではない</title>
+      <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
+      <guid isPermaLink="false">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
+      <description>[Score: 60] 対話型AIの普及に伴いAIを友人や精神的支柱として捉えるユーザーが増加している現状を批判的に考察。 / AIは感情や意図を持つ人格ではなく、統計モデルによる出力に過ぎない危険性が指摘されている。 / 過度な感情移入や依存を避け、人間関係とテクノロジーの境界を再認識することの重要性が説かれている。 (Source: Hacker News)</description>
+      <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask HN: 短くても情報密度の高いおすすめの本は？</title>
+      <link>https://news.ycombinator.com/item?id=51109767</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51109767</guid>
+      <description>[Score: 55] Hacker Newsにてページ数が少なくかつ情報密度が極めて高い良書を募る投稿が話題となった。 / 『The Machinery of Life』のような視覚的かつ濃密に生体システムを解説した書籍が例に挙げられた。 / K&amp;R『プログラミング言語C』やオライリーのポケット参照本など多岐にわたる推薦が集まっている。 (Source: Hacker News)</description>
+      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>インターネット激動の30年・300の出来事【全リスト】　創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る</title>
+      <link>https://internet.watch.impress.co.jp/docs/special/2165645.html</link>
+      <guid isPermaLink="false">https://internet.watch.impress.co.jp/docs/special/2165645.html</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 13:54:15 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 21:20:30 +0000</pubDate>
     </item>
     <item>
-      <title>中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）</title>
-      <link>https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/</link>
-      <guid isPermaLink="false">https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/</guid>
+      <title>Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/</link>
+      <guid isPermaLink="false">https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/</guid>
       <description>[Score: 50] (解析中にエラーが発生しました) (Source: はてなブックマーク)</description>
-      <pubDate>Mon, 28 Dec 2026 05:58:10 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 16:55:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
