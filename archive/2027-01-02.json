@@ -1,0 +1,720 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-02T11:36:15.166627+09:00",
+  "total_count": 42,
+  "success_count": 36,
+  "error_count": 6,
+  "gemini_model": "gemini-3.8-flash",
+  "articles": [
+    {
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "source": "Publickey",
+      "published": "2026-12-21T15:05:17+00:00",
+      "summary": "JetBrainsが既存の言語別IDE製品群の後継となる新環境「JetBrains Focus」を発表した。\n基本無料で全プログラミング言語に対応し、従来のプロジェクトやプラグインとの完全な互換性を維持する。\nAIエージェントを活用した開発フロー「JetBrains Air」などを標準搭載し、開発体験の再定義を目指す。",
+      "tags": [
+        "JetBrains",
+        "IDE",
+        "AI開発"
+      ],
+      "category": "プログラミング言語",
+      "score": 90,
+      "score_reason": "業界標準の開発ツール群が基本無料の一体型環境へ刷新され、AIネイティブな開発体験が標準化されるという大きな変革であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "source": "Publickey",
+      "published": "2026-12-21T02:30:23+00:00",
+      "summary": "JavaScript/TypeScriptランタイム「Bun 1.5」に、事前コンパイルを行うAOTコンパイラが搭載された。\n「bun compile」コマンドによりマシンコードへ変換し、ウォームアップ不要で起動速度が最大4.7倍高速化する。\nClaude Code等のコンパイルでもCPU・メモリ消費を約40%削減可能で、本番環境対応の品質を実現している。",
+      "tags": [
+        "Bun",
+        "TypeScript",
+        "コンパイラ"
+      ],
+      "category": "プログラミング言語",
+      "score": 86,
+      "score_reason": "JS/TSコードを直接マシンコードにコンパイルして起動速度とリソース効率を飛躍的に高める革新的な機能追加であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Git 2.98のハイライト",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "大規模リポジトリへのプッシュ高速化や共有リポジトリのパフォーマンス向上を含むGit 2.98が公開された。\nバージョン2.56.1から2.98へ番号をスキップし、次期メジャー版であるGit 3.0への布石を示唆している。\nGit 3.0ではSHA-256やreftableのデフォルト化、ビルド時のRust必須化など破壊的変更が予定されている。",
+      "tags": [
+        "Git",
+        "Rust",
+        "バージョン管理"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 85,
+      "score_reason": "Git 3.0に向けた大幅な変更とビルド要件へのRust導入など、開発者エコシステム全体への影響が大きいため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "GitHubのDNS再設計：よりシンプルで回復力のあるスタックの構築",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "インフラ規模拡大に伴い複雑化していたGitHubの内部DNSアーキテクチャ刷新の取り組みを紹介している。\nPowerDNSを採用してコンポーネントを統合し、各ホストがローカルキャッシュから解決できる構成へと簡素化した。\n本番トラフィックでの挙動比較検証を経て、障害切り分けが容易で高耐障害性な基盤を実現した。",
+      "tags": [
+        "DNS",
+        "インフラ",
+        "GitHub"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 84,
+      "score_reason": "大規模サービスにおける基幹インフラのDNS再設計と無停止運用の知見が詳細に共有されており実用価値が高いため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "データ分析AIエージェントがリクエスト間で自己学習できるとしたら？",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "GitHubが社内データ分析エージェント「Qubot」に導入した自己改善メカニズムを解説している。\nユーザーリクエスト処理とは非同期で稼働する2つの学習ループを構築し、過去ログから知見を蓄積している。\nトークン消費やノイズを抑制する原則を設けることで、難度の高い質問に対する回答精度向上を達成した。",
+      "tags": [
+        "GitHub",
+        "AIエージェント",
+        "データ分析"
+      ],
+      "category": "AI・機械学習",
+      "score": 83,
+      "score_reason": "AIエージェントが過去セッションから非同期に学習・自己改善する先進的なアーキテクチャと実践結果を示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2027 年は Applied AI と Anything Factory の元年になる",
+      "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+      "source": "Zenn",
+      "published": "2027-01-01T16:42:30+00:00",
+      "summary": "EKS上で稼働するAIエージェント群を活用し、自律的に開発や運用をこなすSoftware Factoryの実践例を解説している。\n人間がプロンプトを与える段階を脱し、エージェントが自らタスクを発見・遂行して人間は判断のみを担う仕組みを構築。\n長時間の自律実行ハーネスやMicroVMsサンドボックスなど、次世代の自律型エージェント運用基盤を提言している。",
+      "tags": [
+        "AIエージェント",
+        "LLM",
+        "DevOps"
+      ],
+      "category": "AI・機械学習",
+      "score": 82,
+      "score_reason": "自律型AIエージェントを日々の開発・本番運用ワークフローへ本格的に組み込む先進的なアーキテクチャと実践論を詳述している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた | DevelopersIO",
+      "url": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T08:06:12+00:00",
+      "summary": "FastAPI 0.169.0において公式にMCP（Model Context Protocol）サーバー機能がサポートされた。\n既存のFastAPI実装にわずか数行追加するだけで既存のAPIリソースをそのままMCPサーバー化できる。\nAmazon Bedrock AgentCore等との連携が容易になり、社内リソースのAIエージェント活用を加速する。",
+      "tags": [
+        "FastAPI",
+        "MCP",
+        "Python"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 82,
+      "score_reason": "広く利用されているFastAPIが公式にMCPをサポートしたことで、既存APIをAIエージェントへ統合するハードルが大幅に下がったため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "source": "Publickey",
+      "published": "2026-12-22T15:27:01+00:00",
+      "summary": "AWSが提供するサーバーレス分散DB「Amazon Aurora DSQL」に新機能が追加された。\n最大35日前までの任意時刻をナノ秒単位で指定可能なポイントインタイムリカバリに対応した。\n誤操作や不具合発生時の復旧、テスト環境の再現などを極めて高い精度で行える。",
+      "tags": [
+        "AWS",
+        "Amazon Aurora DSQL",
+        "データベース"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 82,
+      "score_reason": "分散データベースにおいてナノ秒単位の高精度なポイントインタイムリカバリを実現し、ミッションクリティカルな耐障害性向上に寄与するため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ニールス・プロヴォス氏インタビュー：bcrypt、ハニーポット、AIエージェント、そして障害の予見について",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "bcryptの共同開発者であるニールス・プロヴォス氏が自身のキャリアとセキュリティの変遷を語っている。\nAnthropicのAIモデルによって27年前に自身が記述したOpenBSDの脆弱性が発見された事例に触れている。\nAIを活用した脆弱性発見の進展と、AIエージェント自体の安全性確保という新たな課題について考察している。",
+      "tags": [
+        "セキュリティ",
+        "AI",
+        "暗号技術"
+      ],
+      "category": "セキュリティ",
+      "score": 82,
+      "score_reason": "著名セキュリティ技術者の視点から、AIによる過去コードの脆弱性発見という最新かつ重大な動向が語られているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "今年の生成AIのテーマは「局所と大域」である",
+      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+      "source": "Zenn",
+      "published": "2027-01-01T01:38:39+00:00",
+      "summary": "近年のAIエージェントの進化を振り返り、自律的な並列化と継続が進んだ先の課題として「局所と大域」を考察している。\n単一タスクの局所的な最適化が、プロダクトや組織全体の大域的なゴールにどう寄与するかを問い直す。\nAIの解空間の収束やエージェント連携の設計論を踏まえ、人間が持つ世界モデルの明示化と協調のあり方を論じる。",
+      "tags": [
+        "生成AI",
+        "AIエージェント",
+        "システム設計"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "生成AIと自律エージェントの急速な普及に伴う本質的な設計課題を「局所と大域」の視点から鋭く体系化している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "コーディングエージェント、自動化、そしてGitの内部構造：2026年の人気ブログ記事",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "GitHub Blogで特に読まれたコーディングエージェントの運用や開発自動化に関する記事を振り返っている。\n複数エージェントを同一リポジトリで運用する際の課題や、GitHub Copilot SDKを活用したワークフローを紹介している。\nAI活用の進展に伴い、基盤となるGitのアーキテクチャや基礎知識の重要性が再認識されている。",
+      "tags": [
+        "GitHub Copilot",
+        "AIエージェント",
+        "Git"
+      ],
+      "category": "AI・機械学習",
+      "score": 80,
+      "score_reason": "AIエージェントの本格運用に向けた技術動向と開発者向けプラットフォームの進化を包括的に示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "AIを使わずわずか18KiBのC言語コードで音声を検出する",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:54:03+00:00",
+      "hn_score": 154,
+      "hn_comments": 29,
+      "summary": "arXivにて、機械学習やAIモデルに依存せずわずか18KiBのC言語コードで音声区間検出（VAD）を実現する手法が提案された。\n計算資源が極めて限られる組み込み機器や超小型エッジデバイスにおける高効率な音声処理の可能性を提示している。\n軽量化とプライバシー保護を両立させ、低リソース環境での実用的な代替手段として注目される。",
+      "tags": [
+        "C言語",
+        "音声検出",
+        "エッジコンピューティング"
+      ],
+      "category": "プログラミング言語",
+      "score": 78,
+      "score_reason": "AI全盛の時代においてわずか18KiBの極小C言語コードで音声検出を達成する極めて実用性の高い工学的アプローチである。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "source": "Publickey",
+      "published": "2026-12-23T15:37:03+00:00",
+      "summary": "矢野経済研究所の調査により、国内企業の7割以上が生成AIを活用している実態が判明した。\n全社活用は30.4%、一部部署での活用は42.4%となり、3年前の約10%から急速に普及が進んだ。\nツールの単なる導入から、業務システムへ組み込んで全社的な成果を創出するフェーズへシフトしている。",
+      "tags": [
+        "生成AI",
+        "DX",
+        "市場調査"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 78,
+      "score_reason": "国内企業の生成AI活用が実験段階を終えて業務への本格導入フェーズに進展していることを定量的に示している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エージェント型コーディングベンチマークで31のローカルLLM量子化モデルを検証：動的2ビットが耐え、ツール呼び出しが破綻する境界線",
+      "url": "https://dev.to/boobytestudio/31-local-llm-quants-tested-on-agentic-coding-benchmarks-why-dynamic-2-bit-holds-up-and-where-tool-45g7",
+      "source": "Dev.to",
+      "published": "2027-01-02T02:23:47+00:00",
+      "summary": "31種のローカルLLM量子化構成を対象に、実環境における長期エージェント型コーディング性能を検証した。\n80〜200回の連続ツール呼び出し環境では、従来の静的評価と異なり量子化誤差が指数関数的に累積することが判明した。\n動的2ビット量子化の実用限界や、ツール呼び出し機能が破綻する境界線についての詳細なデータが示された。",
+      "tags": [
+        "LLM",
+        "量子化",
+        "AIエージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "ローカルLLMを実務的なコーディングエージェントとして運用する際の量子化耐性と限界を明らかにした実践的価値の高い検証であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ブラウザログをAIコーディングエージェントに貼り付けると機密情報が漏洩する理由と、ローカルファーストなChrome MV3＋読取専用MCPの構築",
+      "url": "https://dev.to/phng_h/why-pasting-browser-logs-into-ai-coding-agents-leaks-secrets-and-how-i-built-a-local-first-chrome-ak0",
+      "source": "Dev.to",
+      "published": "2027-01-02T02:22:04+00:00",
+      "summary": "AIコーディングエージェントにブラウザログを共有する際の情報漏洩リスクと課題を解説している。\n機密データを外部SaaSに送らず安全に扱うため、ローカルファーストなChrome MV3拡張機能と読取専用MCPサーバーを開発した。\n最小権限の設計や自動シークレットマスキングなど、安全な開発支援連携のアーキテクチャを提示している。",
+      "tags": [
+        "MCP",
+        "セキュリティ",
+        "Chrome拡張機能"
+      ],
+      "category": "セキュリティ",
+      "score": 78,
+      "score_reason": "AI開発ツール利用時の機密情報漏洩リスクに対し、ローカルファーストかつMCPを活用した実践的な解決策を提示しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "エージェントネイティブなコンプライアンスデータベース：EU AI法、DORA、GDPR下でのAIエージェント向け検証可能記録・消去・監視",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "EU AI法やGDPR、DORAなどの各種規制に適合するためのAIエージェント向け専用データベース基盤を提案。\nエージェントの行動履歴に対する検証可能な監査記録の保持や、法的に要求されるデータ消去機能を提供する。\n自律型AIエージェントを企業や金融システムに安全かつ合法的に導入するための基盤技術となる。",
+      "tags": [
+        "AIエージェント",
+        "コンプライアンス",
+        "EU AI法"
+      ],
+      "category": "AI・機械学習",
+      "score": 78,
+      "score_reason": "自律型エージェントの実用化に伴い喫緊の課題となっている厳格な法規制遵守を技術的に解決する重要な提案であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "source": "Zenn",
+      "published": "2027-01-01T14:43:55+00:00",
+      "summary": "コードベースを唯一の正（SSOT）とする現代の開発において、関数型ドメインモデリングの有用性を論じている。\n型システムと純粋関数でドメイン仕様を明示することで、AIエージェントが逸脱せず安全に実装できる制約を構築可能。\nTypeScriptモノレポによるSaaS開発の実例を挙げ、AI駆動開発時代にこそ堅牢なアーキテクチャ設計が重要であると説く。",
+      "tags": [
+        "関数型プログラミング",
+        "DDD",
+        "TypeScript"
+      ],
+      "category": "プログラミング言語",
+      "score": 76,
+      "score_reason": "AI駆動開発時代における型安全な関数型ドメイン設計の重要性と具体的な実践パターンを説いている。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "言語モデルにおける内省的自己報告の信頼性について",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "言語モデルが自身の内部状態や推論プロセスを説明する「自己報告（内省）」の信憑性を調査した論文。\nモデルが提示する説明が実際の計算プロセスを正確に反映しているか、単なる追認・後付けかを評価している。\nAIの説明可能性やアライメント、幻覚（ハルシネーション）防止における重大な課題に切り込んでいる。",
+      "tags": [
+        "LLM",
+        "説明可能性",
+        "AI安全性"
+      ],
+      "category": "AI・機械学習",
+      "score": 76,
+      "score_reason": "AIモデルの内部判断の透明性と信頼性を左右する本質的な問いを検証しており、安全性向上に欠かせない議論であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "source": "Zenn",
+      "published": "2027-01-01T00:14:42+00:00",
+      "summary": "AIの普及に伴うフリーランス案件の激減と買い手市場化の現状を分析している。\nフロントエンド等のクライアントサイドはAI代替が進みやすくレビューも省略されやすいと指摘する。\n生存戦略として、セキュリティやリスクの高いバックエンドの専門性を持ち上流工程を担う重要性を論じている。",
+      "tags": [
+        "キャリア",
+        "生成AI",
+        "バックエンド"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 75,
+      "score_reason": "AI台頭による開発市場の縮小傾向とエンジニアの今後のポジショニングを鋭く論考しており示唆に富む。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T22:31:33+00:00",
+      "summary": "メールサーバー構築を契機に、機能ごとに特化したAIエージェントを次々と立ち上げる実験が行われた。\n人事担当エージェントなどを含む50体規模に拡大し、単独の人間の管理能力の限界が浮き彫りになった。\n複数の自律型エージェントを連携させて組織的に運用する可能性と課題が語られている。",
+      "tags": [
+        "AIエージェント",
+        "マルチエージェント",
+        "生成AI"
+      ],
+      "category": "AI・機械学習",
+      "score": 75,
+      "score_reason": "自律型AIエージェントを大量に協調させて擬似組織を運用する実践的な試みであり、今後のエージェント運用の課題を浮き彫りにしている。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "source": "Zenn",
+      "published": "2027-01-01T01:32:34+00:00",
+      "summary": "1台のLinux VPSにT3 Codeを導入し、モバイルやPCからシームレスに利用できる個人用AI開発環境を構築した事例。\nCodexにコード生成を依頼しClaude Codeにレビューさせるなど、複数エージェントの役割分担と記憶共有を同一環境で実現。\n未コミット状態のコードや実行環境をVPS上に集約し、Tailscale経由で場所や端末を問わず作業を継続できる構成を紹介。",
+      "tags": [
+        "T3 Code",
+        "VPS",
+        "AIエージェント"
+      ],
+      "category": "バックエンド・インフラ",
+      "score": 74,
+      "score_reason": "VPSと複数のAIエージェントを組み合わせた実践的かつ柔軟な個人開発ワークスペースの構築手順を具体的に解説している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。",
+      "url": "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T05:29:44+00:00",
+      "summary": "Claude Codeが文脈や前提を共有せず唐突にユーザーへ質問してくる問題への対策を解説している。\n標準のAskUserQuestionを禁止し、前提や理由、推薦案を明確に提示するカスタムスキルを作成した。\nエージェントのレビューを経由させることで、開発者が判断しやすい親切な質問形式へと改善している。",
+      "tags": [
+        "Claude Code",
+        "プロンプトエンジニアリング",
+        "開発環境"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "Claude Code利用時のペインポイントをカスタムスキル定義で解消する実用的で再現性の高いハックである。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "なぜPythonテストは単体だと成功するのに全スイート実行で失敗するのか？",
+      "url": "https://dev.to/learningpathx/why-does-my-python-test-pass-alone-but-fail-in-the-full-suite-5320",
+      "source": "Dev.to",
+      "published": "2027-01-02T02:20:57+00:00",
+      "summary": "単体実行では成功するテストがテストスイート全体を実行すると失敗する原因と挙動を解説している。\n同一プロセス内での実行順序や環境変数の変更が後続テストに影響を与える状態リークの実例を示している。\nテスト間の不要な依存関係を防ぎ、独立性を担保するためのデバッグアプローチを提示している。",
+      "tags": [
+        "Python",
+        "テスト",
+        "デバッグ"
+      ],
+      "category": "プログラミング言語",
+      "score": 72,
+      "score_reason": "開発現場で頻繁に発生するテスト間の状態共有バグについて、再現手順とメカニズムを分かりやすく解説しているため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "SLMCoach: 効率的な小規模言語モデル推論のための複数ターン再利用を伴うコンテキスト適応型LM-Headキャッシング",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "小規模言語モデル（SLM）の推論効率を最大化する新手法「SLMCoach」が提案された。\nコンテキストに応じてLM-Headの計算結果を適応的にキャッシュし、対話ターン間での再利用を実現する。\nエッジデバイスや軽量環境における言語モデルの高速かつ低消費電力な推論処理に寄与する。",
+      "tags": [
+        "SLM",
+        "推論高速化",
+        "LLM"
+      ],
+      "category": "AI・機械学習",
+      "score": 72,
+      "score_reason": "端末上での小型言語モデル需要が高まる中、推論コスト削減と速度改善に直接つながる実用的なアプローチであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "「AIくささ」の指摘まとめ 2026年版",
+      "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T03:26:12+00:00",
+      "summary": "生成AIが作成した文章に漂う特有の違和感や「AIくささ」に関する指摘を幅広く収集・整理している。\n特定の英単語の極端な頻出傾向や構文の癖など、言語学的な観点も交えて体系化している。\nAIによる出力テキストの推敲スキル作成やプロンプト改善に役立つ具体的な知見を提供している。",
+      "tags": [
+        "生成AI",
+        "自然言語処理",
+        "プロンプト"
+      ],
+      "category": "AI・機械学習",
+      "score": 70,
+      "score_reason": "LLM特有の不自然な文体パターンを体系的に分類しており、生成テキストの品質向上に実用的な価値がある。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+      "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-31T07:45:36+00:00",
+      "summary": "OpenAIのエージェント「Dots」と開発特化CLI「Claude Code」の実践的な併用手法を紹介している。\n外部ツール連携やスマホからの日常タスク処理にはDotsを、深い資料作成や開発にはClaude Codeを割り当てている。\nそれぞれの強みを活かして個人の知識ベースやモノレポを運用するワークフローが示されている。",
+      "tags": [
+        "Claude",
+        "OpenAI",
+        "AIエージェント"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "用途が異なる複数の最新AIエージェントを組み合わせた実践的なパーソナル自動化事例として参考になる。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+      "url": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T13:56:18+00:00",
+      "summary": "生成AIの急激な進化に伴いエンジニア不要論が議論される現状について考察している。\nOAuth認証の脆弱性など基礎的なセキュリティや仕様を深く理解し回答できる能力が問われている。\n単なるコード出力はAIが担えるため、エンジニアにはより本質的な技術理解が求められると説く。",
+      "tags": [
+        "生成AI",
+        "エンジニアキャリア",
+        "認証・認可"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 68,
+      "score_reason": "AI台頭期におけるエンジニアの本質的なスキルセットと役割変化について実践的な視点から考察しているため。",
+      "analysis_status": "ok",
+      "is_hot": false,
+      "topic_group": 1,
+      "topic_size": 2
+    },
+    {
+      "title": "Akili: 制約された言語モデルメモリ下における事前曝露の認識",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "限られたメモリリソース環境下で言語モデルが過去に提示された情報を正確に識別する手法「Akili」が提案された。\nメモリ制限がある状況下でも、過去に学習または入力されたデータへの曝露履歴を効率的に追跡・認識する。\nモデルの記憶効率の最適化や継続的学習、データ帰属評価への貢献が期待される。",
+      "tags": [
+        "言語モデル",
+        "メモリ効率",
+        "機械学習"
+      ],
+      "category": "AI・機械学習",
+      "score": 68,
+      "score_reason": "制約付きリソース下でのモデルの記憶と認識精度に関する基礎研究として学術的価値があるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+      "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
+      "source": "Publickey",
+      "published": "2026-12-24T14:12:18+00:00",
+      "summary": "IT専門メディアPublickeyの2026年における年間PVトップ10記事が発表された。\n1位と2位にはWindowsへのUNIXコマンド移植やWSL上でのコンテナ対応など開発環境の刷新がランクインした。\nGoogleによるOS開発デモなどAIや基盤技術の進化に対するエンジニアの高い関心が反映されている。",
+      "tags": [
+        "Publickey",
+        "Windows",
+        "WSL"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 65,
+      "score_reason": "年間を通してITエンジニアから最も注目を集めた技術トレンドを一覧で振り返ることができるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年",
+      "url": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T15:45:40+00:00",
+      "summary": "就活での挫折を機に、1年間で100本以上のQiita投稿とハッカソン挑戦を重ねた学生の成長記録である。\n「AIの不確実性を設計で吸収する」視点を学び、AWS賞の受賞やSIer内定、業務委託獲得を達成した。\n技術力不足でもAIを活用しながら行動し続けることで道を切り拓いたプロセスを描いている。",
+      "tags": [
+        "キャリア",
+        "生成AI",
+        "就活"
+      ],
+      "category": "ビジネス・業界動向",
+      "score": 63,
+      "score_reason": "AI時代における初学者の学び方と能動的なアウトプットによるキャリア形成の実例として励みになる。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "菌類の電気パターンを評価する大規模言語モデルエージェントに対する科学調査プロトコルのモデル依存的影響",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "菌類が発生させる電気シグナルパターンを評価するLLMエージェントの挙動を検証した研究。\n設定する科学調査プロトコルの違いが、言語モデルの種類によって結果にどのような差を生むかを分析した。\n科学的探究におけるAIエージェントの信頼性やプロトコル設計の重要性を示している。",
+      "tags": [
+        "LLMエージェント",
+        "科学AI",
+        "バイオテクノロジー"
+      ],
+      "category": "AI・機械学習",
+      "score": 63,
+      "score_reason": "生体信号解析とAIエージェントの評価という学際的なテーマだが、応用範囲は現時点ではニッチであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
+      "url": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "Qiita",
+      "published": "2026-12-30T15:25:28+00:00",
+      "summary": "11ヶ月間で100本の技術記事を執筆し続けた筆者がその継続法と成果を振り返っている。\n日々のエラー解決や学びを言語化して発信することで、知識の定着と大幅な技術力向上を実現した。\n目標設定による継続の力と、個人開発を完遂できる自信へと結びついた過程を伝えている。",
+      "tags": [
+        "Qiita",
+        "アウトプット",
+        "学習記録"
+      ],
+      "category": "その他",
+      "score": 60,
+      "score_reason": "アウトプットの習慣化がエンジニアの技術力向上と自信につながる過程を具体的に示した良質な体験記である。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "1931年版『料理の喜び（Joy of Cooking）』のEPUBがスマートフォンや電子書籍リーダーで利用可能に",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "published": "2027-01-01T20:14:16+00:00",
+      "hn_score": 163,
+      "hn_comments": 52,
+      "summary": "Internet Archiveがパブリックドメイン入りした名著『The Joy of Cooking』など50作品の高品質EPUBを公開した。\n挿絵の忠実な再現に加え、文字サイズ変更や目次ナビゲーションなど電子書籍向けのアクセシビリティ機能を充実させている。\n読字障害者向けのDAISY形式なども用意され、オフライン環境でも歴史的な料理本を手軽に閲覧可能となっている。",
+      "tags": [
+        "EPUB",
+        "Internet Archive",
+        "アクセシビリティ"
+      ],
+      "category": "その他",
+      "score": 55,
+      "score_reason": "歴史的名著のパブリックドメイン化とアクセシブルな電子書籍形式での公開というデジタルアーカイブ活動の成果を示している。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "自作言語NevaarizeにおけるPython製ゴール監査スクリプトの自言語実装への移行",
+      "url": "https://dev.to/gtkrshnaaa/replacing-python-goal-audits-with-auditgoalsnva-in-nevaarize-programming-language-21j6",
+      "source": "Dev.to",
+      "published": "2027-01-02T02:23:32+00:00",
+      "summary": "開発中のプログラミング言語「Nevaarize」のリポジトリ監査ツールがPythonから自言語実装へ移行された。\n外部依存なしの単一バイナリによるリポジトリ監査を通じ、自言語のドッグフーディングを実践した。\n実用スクリプトの移植により、文字列処理やJSON整形、パス解決などの開発体験上の改善点が浮き彫りとなった。",
+      "tags": [
+        "Nevaarize",
+        "プログラミング言語自作",
+        "ドッグフーディング"
+      ],
+      "category": "プログラミング言語",
+      "score": 52,
+      "score_reason": "自作言語のドッグフーディングによるCLI開発体験改善の記録であり、特定プロジェクトに閉じた知見であるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published": "2027-01-01T14:12:19+00:00",
+      "hn_score": 291,
+      "hn_comments": 262,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "published": "2027-01-01T17:06:58+00:00",
+      "hn_score": 700,
+      "hn_comments": 235,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News",
+      "published": "2027-01-02T00:52:42+00:00",
+      "hn_score": 32,
+      "hn_comments": 14,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "source": "Hacker News",
+      "published": "2027-01-01T13:29:19+00:00",
+      "hn_score": 173,
+      "hn_comments": 99,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "Hacker News",
+      "published": "2026-12-28T19:09:21+00:00",
+      "hn_score": 126,
+      "hn_comments": 30,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "published": "2027-01-02T01:14:47+00:00",
+      "hn_score": 17,
+      "hn_comments": 2,
+      "summary": "(解析中にエラーが発生しました)",
+      "tags": [],
+      "category": "その他",
+      "score": 50,
+      "score_reason": "解析エラー: All retries exhausted",
+      "analysis_status": "error",
+      "is_hot": false
+    },
+    {
+      "title": "Nevaarize言語のprint関数内に重複した文字列アンエスケープ処理が潜んでいた理由",
+      "url": "https://dev.to/gtkrshnaaa/why-duplicate-string-unescaping-hid-inside-print-in-nevaarize-programming-language-14no",
+      "source": "Dev.to",
+      "published": "2027-01-02T02:23:16+00:00",
+      "summary": "自作言語「Nevaarize」において、printやwrite処理内に二重のエスケープ解除が存在したバグとその修正が解説された。\n生文字列リテラルの導入時、本来無効化されるべきエスケープがprint時に誤って解釈されたことで問題が表面化した。\nエスケープ処理を字句解析器（Lexer）に一元化することで、正規表現やパス文字列の意図しない改変を解消した。",
+      "tags": [
+        "Nevaarize",
+        "コンパイラ開発",
+        "バグ修正"
+      ],
+      "category": "プログラミング言語",
+      "score": 50,
+      "score_reason": "自作言語のコンパイラ設計におけるエスケープ処理の重複バグに関する知見であり、対象範囲がニッチであるため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    },
+    {
+      "title": "【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ",
+      "url": "https://goldennews.blog.jp/archives/52312043.html",
+      "source": "はてなブックマーク",
+      "published": "2027-01-01T23:21:35+00:00",
+      "summary": "Amazonの売れ筋ランキングにシェイクスピアの古典作品が突如としてランクインする現象が発生した。\n急上昇の理由を巡ってネット掲示板などで様々な推測や話題が交わされている。\nIT技術的な解説は含まれておらず、ネット上のトレンドを取り上げたまとめ記事である。",
+      "tags": [
+        "Amazon",
+        "電子書籍",
+        "ネットトレンド"
+      ],
+      "category": "その他",
+      "score": 15,
+      "score_reason": "IT技術との直接的な関連性が極めて低く、技術的新規性や業界への影響もほとんど認められないため。",
+      "analysis_status": "ok",
+      "is_hot": false
+    }
+  ]
+}
